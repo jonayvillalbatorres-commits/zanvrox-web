@@ -47,6 +47,7 @@ export async function submitContactLead({ type, payload, context }) {
   if (!response.ok || !data?.ok) {
     const error = new Error(data?.error || 'We could not submit your request. Please try again.');
     error.code = data?.code || 'CONTACT_LEAD_SUBMISSION_FAILED';
+    error.status = response.status;
     throw error;
   }
 
