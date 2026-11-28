@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { trackMetaStandardEvent } from '../../utils/metaPixel';
 import { Link } from 'react-router';
 import { submitBetaLead } from '../../utils/betaLead';
+import { reportFormFailure } from '../../utils/errorReporting';
 import {
   BETA_BUSINESS_TYPES,
   createBetaLeadInitialState,
@@ -88,6 +89,7 @@ export default function BetaForm({ formContent }) {
       setHasValidated(false);
     } catch (error) {
       console.error(error);
+      reportFormFailure('workforce_beta', error, error?.status);
       if (error?.fieldErrors) {
         setErrors(error.fieldErrors);
         focusFirstError(error.fieldErrors);

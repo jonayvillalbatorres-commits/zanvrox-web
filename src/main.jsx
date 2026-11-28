@@ -5,6 +5,9 @@ import './index.css';
 import App from './App.jsx';
 import { LanguageProvider } from './contexts/LanguageContext';
 import { trackMetaPageView } from './utils/metaPixel';
+import { installErrorReporting } from './utils/errorReporting';
+
+installErrorReporting();
 
 const META_PIXEL_ID = '4054508864854243';
 

@@ -48,6 +48,7 @@ export async function submitBetaLead({ payload }) {
       data?.error || 'We could not submit your application. Please try again.'
     );
     error.code = data?.code || 'BETA_LEAD_SUBMISSION_FAILED';
+    error.status = response.status;
     throw error;
   }
 

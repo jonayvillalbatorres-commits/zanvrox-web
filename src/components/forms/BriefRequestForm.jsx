@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { trackMetaStandardEvent } from '../../utils/metaPixel';
 import { submitContactLead } from '../../utils/contactLead';
+import { reportFormFailure } from '../../utils/errorReporting';
 import {
   createLeadInitialState,
   LEAD_TYPES,
@@ -61,6 +62,7 @@ export default function BriefRequestForm({ formContent, leadContext = null }) {
       setHasValidated(false);
     } catch (error) {
       console.error(error);
+      reportFormFailure('brief_request', error, error?.status);
       if (error?.fieldErrors) {
         setErrors(error.fieldErrors);
       }
