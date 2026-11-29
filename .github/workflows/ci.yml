@@ -1,0 +1,47 @@
+name: CI
+
+# Quality gate of the public site (zanvrox.com). Public repository: GitHub-
+# hosted runners are free here, so this does not use the zanvrox-erp minutes.
+# No secrets and a read-only token: pull requests from forks run the same
+# checks with nothing to steal. Vercel deploys separately; this job only
+# says whether a commit is fit to merge.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.22.0
+          cache: npm
+
+      - name: Install
+        run: npm ci --no-audit --no-fund
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Tests
+        run: npx vitest run
+
+      - name: Build
+        run: npm run build
+
+      - name: Production dependency audit
+        run: npm audit --omit=dev --audit-level=high

@@ -18,13 +18,17 @@ afterEach(() => {
 });
 
 describe('SiteHeader on the main zanvrox.com host', () => {
-  test('shows the corporate nav and the generic demo-workspace CTA', async () => {
+  test('shows the corporate nav and the CTA that opens the app', async () => {
     vi.stubGlobal('location', { hostname: 'zanvrox.com' });
     renderHeader();
 
     expect(await screen.findAllByRole('link', { name: 'ERP' })).not.toHaveLength(0);
     expect(screen.getAllByRole('link', { name: 'Workforce' }).length).toBeGreaterThan(0);
-    expect(screen.getAllByRole('link', { name: /open workspace/i }).length).toBeGreaterThan(0);
+    // The redesign (#3) renamed the header CTA from "Open workspace" to
+    // "Try ZANVROX"; it still opens the app's demo sign-in.
+    const appLinks = screen.getAllByRole('link', { name: /try zanvrox/i });
+    expect(appLinks.length).toBeGreaterThan(0);
+    expect(appLinks[0].getAttribute('href')).toContain('/login');
     expect(screen.queryByRole('link', { name: /request beta/i })).not.toBeInTheDocument();
   });
 });
