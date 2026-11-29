@@ -6,7 +6,9 @@ import App from './App.jsx';
 import MetaPixel from './components/analytics/MetaPixel';
 import { LanguageProvider } from './contexts/LanguageContext';
 import { installErrorReporting } from './utils/errorReporting';
+import { installStaleChunkRecovery } from './utils/staleChunkRecovery';
 
+installStaleChunkRecovery();
 installErrorReporting();
 
 createRoot(document.getElementById('root')).render(

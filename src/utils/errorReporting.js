@@ -7,7 +7,10 @@
 // Only technical facts are sent: error name, message, page path (no query
 // string), the form stage and the HTTP status or error code. Never form
 // contents, e-mail addresses, names, phone numbers or cookies. Errors from
-// third-party scripts (for example the Meta Pixel) are ignored.
+// third-party scripts (for example the Meta Pixel) are ignored, and so is the
+// missing-chunk error that the reload after a deploy is already fixing.
+
+import { isStaleChunkReloadInProgress } from "./staleChunkRecovery";
 
 const DEFAULT_INTAKE_URL =
   "https://tytvtctzgiinszjudtsy.supabase.co/functions/v1/client-error-intake";
@@ -32,6 +35,7 @@ export function reportWebError({
 }) {
   if (typeof window === "undefined" || import.meta.env.DEV) return;
   const text = String(message || name).slice(0, 500);
+  if (isStaleChunkReloadInProgress(text)) return;
   const key = `${kind}|${name}|${text}`;
   if (!text || seen.has(key) || sent >= MAX_REPORTS_PER_PAGE_LOAD) return;
   seen.add(key);
