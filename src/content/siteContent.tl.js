@@ -51,7 +51,7 @@ const siteContentTl = {
       ...base.pages.home,
       heroKicker: 'Ginawa para sa maliliit na negosyong Canadian',
       heroTitle: 'Buong negosyo mo. Sa wakas, nasa iisang lugar.',
-      heroSubtitle: 'Finance, employees, inventory, schedules, at operations — magkakaugnay sa isang simpleng system para mas kaunti ang oras sa software at mas marami sa pagpapatakbo ng negosyo.',
+      heroSubtitle: 'Pananalapi, mga empleyado, imbentaryo, iskedyul, at pagpapatakbo — magkakaugnay sa isang simpleng sistema para mas kaunti ang oras sa software at mas marami sa pagpapatakbo ng negosyo.',
       heroPrimaryCta: { label: 'Tingnan kung paano gumagana ang ZANVROX', path: '/#product-overview' },
       heroSecondaryCta: { label: 'Subukan ang ZANVROX', path: '/resources#demo-environment' },
       heroPreview: {
@@ -414,7 +414,7 @@ const siteContentTl = {
       heroTitle:
         'Patakbuhin ang negosyo mo mula sa iisang konektadong system.',
       heroSubtitle:
-        'Finance, inventory, purchasing, employees, reports, at operations — magkakaugnay para makita ng team mo ang nangyayari nang hindi palipat-lipat ng tools.',
+        'Pananalapi, imbentaryo, pagbili, mga empleyado, ulat, at pagpapatakbo — magkakaugnay para makita ng koponan mo ang nangyayari nang hindi palipat-lipat ng mga kasangkapan.',
       heroPrimaryCta: { label: 'Tingnan ang presyo', path: '/pricing' },
       heroSecondaryCta: {
         label: 'Subukan ang ZANVROX',
@@ -697,7 +697,7 @@ const siteContentTl = {
       ...base.pages.security,
       heroTitle: 'Seguridad na madaling maintindihan.',
       heroSubtitle:
-        'Malinaw na controls para sa access, tenant isolation, sensitibong actions, at auditability — walang malabong claims.',
+        'Malinaw na kontrol sa pag-access, paghihiwalay ng bawat organisasyon, sensitibong aksyon, at kakayahang ma-audit — walang malabong pahayag.',
       overview: {
         title: 'Buod ng seguridad',
         subtitle:
@@ -878,7 +878,7 @@ const siteContentTl = {
       ...base.pages.pricing,
       heroTitle: 'Simpleng presyo. Magsimula sa kailangan mo.',
       heroSubtitle:
-        'Piliin ang Workforce, ERP, o pareho. Malinaw na CAD pricing, walang nakatagong setup path, at puwedeng lumaki kasabay ng negosyo.',
+        'Piliin ang Workforce, ERP, o pareho. Malinaw na presyo sa CAD, walang nakatagong hakbang sa pagsisimula, at puwedeng lumaki kasabay ng negosyo.',
       pricingNote:
         'Nasa dolyar ng Canada ang mga presyo. Hindi kasama ang buwis. Maaaring mag-iba ang presyo para sa malalaking organisasyon o mataas na dami ng paggamit. Hiwalay na dagdag ang pasahod. Tinutulungan ng ZANVROX na ayusin ang mga daloy ng pananalapi, pasahod, at Workforce, ngunit hindi nito pinapalitan ang payo sa pagkuwenta, batas, o buwis.',
       upgradePath: {
@@ -1681,7 +1681,7 @@ const siteContentTl = {
       heroTitle:
         'Lahat ng kailangan para suriin ang ZANVROX.',
       heroSubtitle:
-        'Tingnan ang produkto, seguridad, demo, at magpasya kung bagay ang ZANVROX sa negosyo mo — nang hindi kailangang mag-book muna ng tawag.',
+        'Tingnan ang produkto, seguridad, demonstrasyon, at magpasya kung bagay ang ZANVROX sa negosyo mo — nang hindi kailangang mag-book muna ng tawag.',
       sections: [
         {
           title: 'Buod ng produkto at mga sanggunian sa pagsusuri',
@@ -1774,7 +1774,7 @@ const siteContentTl = {
       heroTitle:
         'Ginawa para gawing mas simple ang pagpapatakbo ng negosyo.',
       heroSubtitle:
-        'Pinag-uugnay ng ZANVROX ang finance, people, at operations para sa Canadian SMB teams na gusto ng mas kaunting kalat sa software at mas maraming control.',
+        'Pinag-uugnay ng ZANVROX ang pananalapi, mga tao, at pagpapatakbo para sa maliliit at katamtamang negosyo sa Canada na gusto ng mas kaunting kalat sa software at mas maraming kontrol.',
       heroPrimaryCta: { label: 'I-explore ang ZANVROX', path: '/erp' },
       heroSecondaryCta: { label: 'Makipag-ugnayan', path: '/contact' },
       heroPreview: {
@@ -1840,11 +1840,11 @@ const siteContentTl = {
       heroTitle:
         'Kailangan ng tulong sa pagdesisyon? Magsimula rito.',
       heroSubtitle:
-        'Subukan muna ang produkto, tingnan ang presyo, o magpadala ng partikular na tanong. Available ang guided walkthrough kapag gusto mo.',
+        'Subukan muna ang produkto, tingnan ang presyo, o magpadala ng partikular na tanong. Puwede ring magpagabay sa isang pagpapakita kapag gusto mo.',
       conversion: {
         title: 'Piliin ang susunod na hakbang na bagay sa iyo.',
         subtitle:
-          'Puwede mong i-explore ang ZANVROX nang mag-isa o humingi ng tulong anumang oras. Walang hindi kailangang sales call.',
+          'Puwede mong i-explore ang ZANVROX nang mag-isa o humingi ng tulong anumang oras. Walang hindi kailangang tawag para magbenta.',
         cards: [
           {
             title: 'Panoorin ang buod ng produkto',
