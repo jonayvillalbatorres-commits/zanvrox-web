@@ -168,7 +168,7 @@ export function Products({ copy }) {
               <span className="tag">{it.tag}</span>
               <div className="product-heading"><img src={PRODUCT_LOGOS[it.key]} alt="" width="64" height="64"/><h3>{it.name}</h3></div>
               <p>{it.body}</p>
-              {it.key === 'workforce' && <StoreButtons language={language} compact />}
+              {it.key === 'workforce' && <StoreButtons language={language} />}
               <span className="product-status">{it.development ? c.inDevelopment.status : ""}</span><SiteLink className="product-link" href={PRODUCT_SITES[it.key]}>{c.ui.exploreProduct}</SiteLink>
             </article>
           ))}

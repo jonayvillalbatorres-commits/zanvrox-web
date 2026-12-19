@@ -88,7 +88,7 @@
 .zx-corp .product .tag { font-size: 11px; text-transform: uppercase; letter-spacing: .14em; color: #b0c9df; position: relative; z-index: 2; }
 .zx-corp .product h3 { font-size: 36px; margin-top: 20px; z-index: 2; position: relative; }
 .zx-corp .product p { color: #c3cfda; max-width: 360px; margin-top: 15px; z-index: 2; position: relative; }
-.zx-corp .product a { margin-top: auto; padding-top: 25px; font-size: 14px; font-weight: 600; z-index: 2; position: relative; }
+.zx-corp .product > a { margin-top: auto; padding-top: 25px; font-size: 14px; font-weight: 600; z-index: 2; position: relative; }
 .zx-corp .pattern { position: absolute; width: 250px; height: 250px; right: -55px; bottom: -45px; border: 1px solid #ffffff32; border-radius: 36px; transform: rotate(-24deg); background: repeating-linear-gradient(0deg, transparent 0 20px, #ffffff0e 20px 21px), repeating-linear-gradient(90deg, transparent 0 20px, #ffffff0e 20px 21px); }
 .zx-corp .pattern::after { content: ''; position: absolute; inset: 35px; border: 1px solid #ffffff36; border-radius: 25px; }
 .zx-corp .dark { background: #0b131f; color: white; }
@@ -309,6 +309,7 @@
 .zx-corp .wf-intro .wf-downloads h3 { margin: 0; }
 .zx-corp .wf-downloads .zx-store { margin: 0; padding-block: 11px; }
 .zx-corp #workforce-portfolio .wf-intro { flex-wrap: wrap; align-items: center; }
-.zx-corp .product .zx-store-buttons { position: relative; z-index: 4; margin-top: 18px; }
-.zx-corp .product .zx-store-buttons a { display: inline-flex; align-items: center; padding: 9px 13px; margin: 0; min-height: 44px; border: 1px solid #a0d2db80; border-radius: 9px; color: white; background: #08171e; }
-.zx-corp .product .zx-store-buttons a:hover, .zx-corp .product .zx-store-buttons a:focus-visible { background: #1c505b; outline: 2px solid #a0d2db; }
+.zx-corp .product .zx-store { position: relative; z-index: 4; margin-top: 18px; background: transparent; }
+@media (max-width: 650px) {
+  .zx-corp .product .zx-store { width: calc(100% + 12px); }
+}
