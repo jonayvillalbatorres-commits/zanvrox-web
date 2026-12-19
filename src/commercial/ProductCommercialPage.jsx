@@ -8,7 +8,7 @@ import { TrialForm } from '../corporate/components/Forms';
 import { SiteLink } from '../corporate/components/CorporateChrome';
 import SeoManager from '../components/seo/SeoManager';
 import { CONTACT_PROMOS, createContactDemoLink } from '../utils/contactDemo';
-import { billingCopy, guidedDemo, subscriptionsPaused } from './billingCopy';
+import { billingCopy, exploreErp, subscriptionsPaused } from './billingCopy';
 import StoreButtons from './StoreButtons';
 import { organizationSchema, softwareSchema, workforceSoftwareSchema } from '../content/schema';
 import { Screenshot, ImageViewer } from './Components';
@@ -122,7 +122,7 @@ export function Plans({ product }) {
               )}
               {product === 'erp' && plan.monthlyCad !== null && (
                 <SiteLink className="plan-trial-link" href={`${productHome(product)}#trial`}>
-                  {guidedDemo(language)}
+                  {exploreErp(language)}
                 </SiteLink>
               )}
             </article>
@@ -141,7 +141,7 @@ function ErpTrial() {
       <span id="demo-environment" aria-hidden="true" />
       <div className="commercial-wrap trial-panel zx-corp">
         <h2>
-          {guidedDemo(language)} · ZANVROX ERP
+          {exploreErp(language)} · ZANVROX ERP
         </h2>
         <TrialForm
           copy={copy}

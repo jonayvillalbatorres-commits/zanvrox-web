@@ -1588,9 +1588,9 @@ const siteContentEn = {
         title: 'Evaluation workspace',
         subtitle:
           'A browser-based workspace for initial product review with fictional sample data.',
-        accessTitle: 'Guided demo access',
+        accessTitle: 'Explore the ERP',
         accessIntro:
-          'Open the workspace, create a buyer account, and the guided demo workspace will be provisioned automatically.',
+          'The 60-minute self-service demo is currently unavailable. You can explore the ERP screenshots below.',
         emailLabel: 'Workspace user',
         emailValue: 'Use your work email',
         passwordLabel: 'Access code',

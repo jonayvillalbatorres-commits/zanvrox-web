@@ -1713,9 +1713,9 @@ const siteContentTl = {
         title: 'Kapaligiran ng pagsusuri',
         subtitle:
           'Kapaligirang gumagana sa browser para sa paunang pagsusuri ng produkto gamit ang kathang-isip na halimbawang datos.',
-        accessTitle: 'Pinagsasaluhang pagpasok sa pagsusuri',
+        accessTitle: 'Tuklasin ang ERP',
         accessIntro:
-          'May pinagsasaluhang pagpasok para sa maagang pagsusuri ng produkto. Maaaring makipag-ugnayan sa ZANVROX ang mga pangkat na nangangailangan ng mas malalim o mas nakabalangkas na pagsusuri.',
+          'Hindi pa magagamit ang 60 minutong pagsubok. Tingnan ang mga larawan ng ERP.',
         emailLabel: 'Gumagamit ng kapaligiran',
         emailValue: 'Use your work email',
         passwordLabel: 'Kodigo sa pagpasok',

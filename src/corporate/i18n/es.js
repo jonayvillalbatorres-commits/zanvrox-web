@@ -145,7 +145,7 @@ export default {
     sent: 'Si esta dirección puede recibir correo, tu enlace privado va en camino. Funciona una sola vez y tus 60 minutos empiezan solo cuando pulses Empezar en la página.',
     errorEmail: 'Introduce un correo electrónico válido.',
     errorRateLimited: 'Demasiadas solicitudes desde esta conexión. Inténtalo más tarde.',
-    errorUnavailable: 'El acceso automático a demos aún no está disponible. Escríbenos a support@zanvrox.com y organizaremos una demo guiada.',
+    errorUnavailable: 'La demo automática de 60 minutos aún no está disponible. Puedes ver las capturas del ERP.',
     errorNetwork: 'No hemos podido conectar con el servidor. Revisa tu conexión e inténtalo de nuevo.',
   },
   demoStart: {

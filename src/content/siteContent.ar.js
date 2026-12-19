@@ -1544,8 +1544,9 @@ const siteContentAr = {
       demoEnvironment: {
         title: 'مساحة التقييم',
         subtitle: 'مساحة عمل عبر المتصفح لمراجعة المنتج الأولية ببيانات عينة خيالية.',
-        accessTitle: 'وصول العرض الموجه',
-        accessIntro: 'افتح مساحة العمل، أنشئ حساب مشتري، وسيتم توفير مساحة العرض الموجه تلقائيا.',
+        accessTitle: 'استكشف ERP',
+        accessIntro:
+          'العرض الذاتي لمدة 60 دقيقة غير متاح حاليًا. يمكنك مشاهدة لقطات شاشة ERP.',
         emailLabel: 'مستخدم مساحة العمل',
         emailValue: 'Use your work email',
         passwordLabel: 'رمز الوصول',

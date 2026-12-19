@@ -144,7 +144,7 @@ export default {
     sent: '如果该地址可以接收邮件，您的私人链接已在发送途中。链接仅可使用一次，您的 60 分钟仅在您于页面上点击“开始”时计时。',
     errorEmail: '请输入有效的电子邮件地址。',
     errorRateLimited: '此连接的请求过多，请稍后再试。',
-    errorUnavailable: '自动演示访问尚未开放。请发送邮件至 support@zanvrox.com，我们将为您安排引导式演示。',
+    errorUnavailable: '60 分钟自助演示暂未开放。您可以查看 ERP 截图。',
     errorNetwork: '无法连接到服务器。请检查网络后重试。',
   },
   demoStart: {

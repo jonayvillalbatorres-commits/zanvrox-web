@@ -145,7 +145,7 @@ export default {
     sent: 'Kung nakakatanggap ng email ang address na ito, papunta na ang iyong pribadong link. Isang beses lang itong gumagana, at magsisimula lang ang iyong 60 minuto kapag pinindot mo ang Simulan sa page.',
     errorEmail: 'Maglagay ng wastong email address.',
     errorRateLimited: 'Masyadong maraming request mula sa koneksyong ito. Subukan muli mamaya.',
-    errorUnavailable: 'Hindi pa available ang awtomatikong demo access. Sumulat sa support@zanvrox.com at mag-aayos kami ng guided demo.',
+    errorUnavailable: 'Hindi pa magagamit ang 60 minutong pagsubok. Tingnan ang mga larawan ng ERP.',
     errorNetwork: 'Hindi maabot ang aming server. Suriin ang iyong koneksyon at subukan muli.',
   },
   demoStart: {

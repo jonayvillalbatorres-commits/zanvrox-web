@@ -1146,8 +1146,9 @@ const siteContentZh = {
       demoEnvironment: {
         title: '评估工作区',
         subtitle: '用于初步产品评估的浏览器工作区，包含虚构样例数据。',
-        accessTitle: '共享评估访问',
-        accessIntro: '共享访问适合早期产品评估。若团队需要更深入或更结构化的评估，可联系 ZANVROX。',
+        accessTitle: '探索 ERP',
+        accessIntro:
+          '60 分钟自助演示暂未开放。您可以查看 ERP 截图。',
         emailLabel: '工作区用户',
         emailValue: 'Use your work email',
         passwordLabel: '访问码',

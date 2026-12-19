@@ -21,9 +21,15 @@ const paused = {
 };
 export const subscriptionsPaused = (language) => paused[language] || paused.en;
 
-const guidedDemoLabels = {
-  en: 'Guided demo', es: 'Demo guiada', fr: 'Démo guidée', de: 'Geführte Demo',
-  pt: 'Demonstração guiada', zh: '专人演示', ar: 'عرض توضيحي بإرشاد مختص',
-  pa: 'ਗਾਈਡ ਨਾਲ ਡੈਮੋ', tl: 'Demo na may gabay',
+const exploreLabels = {
+  en: 'Explore the ERP',
+  es: 'Explorar el ERP',
+  fr: 'Découvrir l’ERP',
+  de: 'ERP entdecken',
+  pt: 'Explorar o ERP',
+  zh: '探索 ERP',
+  ar: 'استكشف ERP',
+  pa: 'ERP ਦੇਖੋ',
+  tl: 'Tuklasin ang ERP',
 };
-export const guidedDemo = (language) => guidedDemoLabels[language] || guidedDemoLabels.en;
+export const exploreErp = language => exploreLabels[language] || exploreLabels.en;
