@@ -13,10 +13,16 @@ footer .zx-social-links a {
   border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
   border-radius: 50%;
 }
+footer .zx-social-links .zx-instagram {
+  box-sizing: border-box;
+  padding: 3px;
+  border-radius: 28%;
+  background: radial-gradient(circle at 28% 105%, #ffdc80 0%, #fcaf45 16%, #f77737 30%, #fd1d1d 43%, #e1306c 57%, #c13584 69%, #833ab4 84%, #405de6 100%);
+}
 footer .zx-social-links a:hover,
 footer .zx-social-links a:focus-visible {
   color: #fff;
-  background: #126998;
+  background: #ffffff12;
   border-color: #70cfff;
 }
 footer .zx-social-links a:focus-visible {
