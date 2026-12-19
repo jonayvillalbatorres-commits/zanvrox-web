@@ -23,7 +23,7 @@ export function readDemoConfig(env) {
   return {
     hashSecret: base.hashSecret,
     privacyUrl: base.privacyUrl,
-    allowedOrigins: base.allowedOrigins,
+    allowedOrigins: [...base.allowedOrigins, 'https://erp.zanvrox.com'],
     siteUrl: (env.DEMO_SITE_URL || 'https://zanvrox.com').replace(/\/$/, ''),
     // Long-lived key for the consumption ledger. Rotating it forgets who already
     // had a demo; never reuse QUOTE_HASH_SECRET.
@@ -121,9 +121,9 @@ export function createDemoAccessHandler(resolve = resolveDemoRuntime) {
           const url=new URL(header(req,'referer') || header(req,'origin'));
           const domain=url.hostname.split('.')[0];
           productContext=['erp','workforce'].includes(domain) ? domain : /^\/erp(?:\/|$)/.test(url.pathname)?'erp':/^\/workforce(?:\/|$)/.test(url.pathname)?'workforce':'';
-        } catch { /* Corporate requests may choose either individual product. */ }
+        } catch { /* The ERP-only restriction also applies without a referrer. */ }
         const requested=String(body.request?.product || '').toLowerCase();
-        if(productContext && requested!==productContext)return send(res,400,{ok:false,code:'INVALID_INPUT',fieldErrors:{product:'context'}});
+        if(requested !== 'erp' || (productContext && requested !== productContext))return send(res,400,{ok:false,code:'INVALID_INPUT',fieldErrors:{product:'context'}});
 
         return send(res, 200, markSimulated(runtime, await runtime.service.request(body.request, { ip: clientIp(req), userAgent: header(req, 'user-agent') })));
       }

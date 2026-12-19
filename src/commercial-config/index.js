@@ -65,8 +65,8 @@ export const ERP_PLANS = Object.freeze({
     introMonths: 12,
     afterCad: 129,
     afterAnnualCad: 1290,
-    workforceRule: 'eligible_plan_discount',
-    workforceDiscountPercent: 50,
+    workforceRule: 'standalone_standard_price',
+    workforceDiscountPercent: 0,
   }),
   operations: Object.freeze({
     ...fixedPlan({ slug: 'operations', name: 'Operations', monthlyCad: 189, annualCad: 1890 }),
@@ -74,6 +74,8 @@ export const ERP_PLANS = Object.freeze({
     afterCad: 249,
     afterAnnualCad: 2490,
     workforceRule: 'included_for_covered_scope',
+    workforceEmployeeLimit: WORKFORCE_PLANS.team.employeeLimit,
+    workforceLocationLimit: 1,
     workforceDiscountPercent: null,
   }),
   enterprise: Object.freeze({
@@ -81,7 +83,7 @@ export const ERP_PLANS = Object.freeze({
     name: 'Enterprise',
     pricingKind: 'custom',
     currency: 'CAD',
-    workforceRule: 'custom',
+    workforceRule: 'included_by_contract',
   }),
 });
 

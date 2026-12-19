@@ -444,7 +444,7 @@ const siteContentZh = {
         cta: { label: '查看 Workforce 定价', path: '/workforce/pricing' },
       },
       differenceNote:
-        'ZANVROX ERP 与 ZANVROX Workforce 独立销售、独立计价。符合条件的 ERP 计划可享受 Workforce 折扣或包含权益 — 详情请见 ERP 定价页面。',
+        'Finance / Business — Workforce 需单独订购。 Operations — 包含 Workforce，限一个地点，最多 25 名员工。 Enterprise — 按合同约定包含 Workforce。',
     },
     pricing: {
       heroTitle: '简单定价，从你真正需要的开始。',
@@ -468,11 +468,11 @@ const siteContentZh = {
       bundleOffers: {
         operationsIncluded: {
           title: 'Operations 已包含 ZANVROX Workforce',
-          body: '在你的 ERP 订阅所覆盖的员工与地点范围内，已包含 ZANVROX Workforce，该范围内无需单独支付 Workforce 费用。',
+          body: '包含 Workforce，限一个地点，最多 25 名员工。',
         },
-        businessDiscount: {
-          title: 'Business 计划享 Workforce 50%优惠',
-          body: 'Business ERP 客户可就其符合条件的 ZANVROX Workforce 独立计划享受 50%优惠。',
+        businessStandalone: {
+          title: 'Business · Workforce',
+          body: 'Workforce 需单独订购。',
         },
         financeStandalone: {
           title: 'Finance 与 Workforce 可独立购买',
@@ -631,7 +631,7 @@ const siteContentZh = {
             {
               question: '已经在使用 ZANVROX ERP？',
               answer:
-                'Operations 计划为该 ERP 订阅覆盖的员工和门店包含 ZANVROX Workforce。Business 计划可为符合条件的 Workforce 独立方案享受 50% 折扣。详情请见 ERP 定价页面。',
+                'Finance / Business — Workforce 需单独订购。 Operations — 包含 Workforce，限一个地点，最多 25 名员工。 Enterprise — 按合同约定包含 Workforce。',
             },
           ],
         },
@@ -699,15 +699,13 @@ const siteContentZh = {
             monthly: {
               kind: 'fixed',
               amount: 99,
-              badge: 'Workforce 50%',
               note: '包含 24 小时优先电子邮件支持。',
             },
             annual: {
               kind: 'fixed',
               amount: 99,
-              badge: 'Workforce 50%',
               note: '基础订阅按年计费为 CAD 990。',
-              secondaryNote: 'Business ERP 客户可就其符合条件的 Workforce 独立计划享受 50%优惠。',
+              secondaryNote: 'Workforce 需单独订购。',
             },
             included: [
               '包含 Finance 的全部内容',
@@ -717,7 +715,6 @@ const siteContentZh = {
               '地点',
               '运营仪表板',
               '标准运营管理',
-              'ZANVROX Workforce 50%优惠（独立计划）',
               '优先电子邮件支持（24 小时）',
             ],
             ctaLabel: '查看 Business',
@@ -739,7 +736,7 @@ const siteContentZh = {
               amount: 189,
               badge: '已包含 Workforce',
               note: '基础订阅按年计费为 CAD 1,890。',
-              secondaryNote: '在你的 ERP 订阅所覆盖的员工与地点范围内，已包含 ZANVROX Workforce。',
+              secondaryNote: '包含 Workforce，限一个地点，最多 25 名员工。',
             },
             included: [
               '包含 Business 的全部内容',
@@ -799,7 +796,7 @@ const siteContentZh = {
             { label: '审批与治理', values: [false, true, true, true] },
             { label: '多地点部署', values: [false, false, true, true] },
             { label: '集成', values: [false, false, false, true] },
-            { label: 'ZANVROX Workforce', values: ['Add-on', '50%', '已包含', '定制'] },
+            { label: 'ZANVROX Workforce', values: ['单独订购', '单独订购', '包含 Workforce，限一个地点，最多 25 名员工。', '按合同约定包含 Workforce。'] },
             {
               label: '支持等级',
               values: ['电子邮件 / 48h', '优先电子邮件 / 24h', '优先电子邮件 / 24h', '直接通道'],
@@ -881,7 +878,7 @@ const siteContentZh = {
           {
             question: 'ERP 计划中是否包含 Workforce？',
             answer:
-              'Operations 在其 ERP 订阅所覆盖的员工与地点范围内已包含 ZANVROX Workforce。Business 不包含 Workforce，但可就符合条件的 Workforce 独立计划享受 50%优惠。Finance 不包含 Workforce。',
+              'Finance / Business — Workforce 需单独订购。 Operations — 包含 Workforce，限一个地点，最多 25 名员工。 Enterprise — 按合同约定包含 Workforce。',
           },
           {
             question: '可以不购买 ERP，只购买 Workforce 吗？',
