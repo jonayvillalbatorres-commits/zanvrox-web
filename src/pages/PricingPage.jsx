@@ -1,4 +1,8 @@
-import { Link } from 'react-router';
+import {SiteLink} from '../corporate/components/CorporateChrome';
+import {useLocalization} from '../corporate/useLocalization';
+import {COMMERCIAL_PRICES} from '../commercial/prices';
+import {CurrencyNotice} from '../commercial/ProductCommercialPage';
+import {useProductCopy,interpolate} from '../commercial/copy';
 import SeoManager from '../components/seo/SeoManager';
 import PageHero from '../components/sections/PageHero';
 import Card from '../components/ui/Card';
@@ -19,7 +23,7 @@ function ProductCard({ product }) {
       <p className="text-xs font-semibold uppercase tracking-[0.14em] text-zx-accent">
         {product.eyebrow}
       </p>
-      <h3 className="mt-3 font-heading text-2xl font-semibold text-zx-text">{product.title}</h3>
+      <h2 className="mt-3 font-heading text-2xl font-semibold text-zx-text">{product.title}</h2>
       <p className="mt-2 text-sm text-zx-text-muted">{product.body}</p>
       <div className="mt-5 flex flex-wrap gap-2">
         {(product.bullets || []).map((bullet) => (
@@ -30,9 +34,9 @@ function ProductCard({ product }) {
       </div>
       {product.cta ? (
         <div className="mt-6 pt-2">
-          <Link to={product.cta.path} className="zx-button zx-button-primary w-full justify-center">
+          <SiteLink href={product.cta.path} className="zx-button zx-button-primary w-full justify-center">
             {product.cta.label}
-          </Link>
+          </SiteLink>
         </div>
       ) : null}
     </Card>
@@ -40,20 +44,24 @@ function ProductCard({ product }) {
 }
 
 export default function PricingPage() {
-  const { content } = useLanguage();
-  const hub = content?.pages?.pricingHub || {};
-  const upgradePath = content?.pages?.pricing?.upgradePath;
+  const { content,language } = useLanguage();
+  const c=useProductCopy(language);const loc=useLocalization();
+  const previous=content?.pages?.pricingHub || {};
+  const hub={...previous,heroTitle:['de','pt'].includes(language)?`${c.ui.products} · ${c.ui.plans}`:previous.heroTitle,heroSubtitle:['de','pt'].includes(language)?'ZANVROX ERP & Workforce':previous.heroSubtitle,
+    erpCard:{eyebrow:'ZANVROX ERP',title:c.erp.hero.heading,body:c.erp.hero.lead,bullets:COMMERCIAL_PRICES.erp.map(p=>p.name),cta:{path:'/erp/pricing',label:c.ui.seePlans}},
+    workforceCard:{eyebrow:'ZANVROX Workforce',title:c.workforce.hero.heading,body:c.workforce.hero.lead,bullets:COMMERCIAL_PRICES.workforce.map(p=>p.name),cta:{path:'/workforce/pricing',label:c.ui.seePlans}},differenceNote:c.erp.faq[0].answer};
+  const upgradePath={eyebrow:c.ui.plans,title:c.plans.heading,subtitle:'ZANVROX ERP & Workforce',steps:[{name:'Workforce',body:`${loc.money(COMMERCIAL_PRICES.workforce[0].monthlyCad)} – ${loc.money(COMMERCIAL_PRICES.workforce[2].monthlyCad)} / ${c.plans.month}`},...COMMERCIAL_PRICES.erp.map(plan=>({name:plan.name,body:plan.monthlyCad===null?c.plans.consult:`${loc.money(plan.monthlyCad)} / ${c.plans.month} · ${c.plans.firstYear}. ${interpolate(c.plans.then,{price:loc.money(plan.afterCad)})} / ${c.plans.month}`}))]};
 
   return (
     <>
       <SeoManager
-        meta={content?.seo?.pricing}
+        meta={{...content?.seo?.pricing,title:hub.heroTitle,description:hub.heroSubtitle,languages:["en","es","fr","de","pt","zh","ar","pa","tl"]}}
         schema={[organizationSchema, websiteSchema, softwareSchema, workforceSoftwareSchema]}
       />
-      <PageHero title={hub.heroTitle} subtitle={hub.heroSubtitle} preview={{ type: 'invoices' }} />
+      <PageHero title={hub.heroTitle} subtitle={hub.heroSubtitle} preview={null} />
 
       <section className="section-shell pb-16">
-        <div className="grid gap-6 md:grid-cols-2">
+        <CurrencyNotice/><div className="grid gap-6 md:grid-cols-2">
           <ProductCard product={hub.erpCard} />
           <ProductCard product={hub.workforceCard} />
         </div>

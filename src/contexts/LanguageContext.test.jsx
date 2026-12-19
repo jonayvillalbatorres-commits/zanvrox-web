@@ -1,6 +1,6 @@
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { getCachedContent } from '../content';
+import { loadContent } from '../content';
 import { LanguageProvider, useLanguage } from './LanguageContext';
 
 function LanguageProbe() {
@@ -19,7 +19,8 @@ function LanguageProbe() {
 describe('LanguageProvider', () => {
   test('switches language and updates document locale state', async () => {
     const user = userEvent.setup();
-    const frenchContent = getCachedContent('fr');
+    // The real French copy (a synchronous read before loading is the English fallback).
+    const frenchContent = await loadContent('fr');
 
     render(
       <LanguageProvider>
@@ -37,7 +38,7 @@ describe('LanguageProvider', () => {
     expect(
       await screen.findByRole('heading', { name: frenchContent.pages.home.heroTitle })
     ).toBeInTheDocument();
-    expect(document.documentElement.lang).toBe('fr');
+    expect(document.documentElement.lang).toBe('fr-CA');
     expect(document.documentElement.dir).toBe('ltr');
   });
 });

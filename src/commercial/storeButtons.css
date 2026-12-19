@@ -1,0 +1,39 @@
+/* Store links (StoreButtons.jsx). Both links are exactly 44 px high (Apple minimum 40 px, Google 28 px).
+   The gap and the margins keep at least 1/4 of that height (11 px) clear around each badge.
+   The Apple badge is never recoloured, cropped or stretched: fixed height, width from its own ratio. */
+.zx-store {
+  margin-top: 22px;
+}
+.zx-store-title {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.zx-store.dark .zx-store-title {
+  color: #dce6ef;
+}
+.zx-store.light .zx-store-title {
+  color: #1d2b39;
+}
+.zx-store-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.zx-store .zx-store-badge {
+  display: inline-flex;
+  flex: none;
+  line-height: 0;
+  border-radius: 8px;
+}
+.zx-store .zx-store-badge img {
+  display: block;
+  width: auto;
+  height: 44px;
+  max-width: none;
+}
+.zx-store .zx-store-badge:focus-visible {
+  outline: 3px solid #5aa9e6;
+  outline-offset: 2px;
+}

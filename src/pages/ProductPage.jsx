@@ -6,15 +6,26 @@ import ProductPreview from '../components/ui/ProductPreview';
 import SectionHeading from '../components/ui/SectionHeading';
 import { organizationSchema, softwareSchema, websiteSchema } from '../content/schema';
 import { useLanguage } from '../contexts/LanguageContext';
-import taxDashboardImage from '../assets/screens/tax-dashboard.png';
+import { useProductCopy } from '../commercial/copy';
 
-const IMAGE_BY_KEY = {
-  taxDashboard: taxDashboardImage,
+// ERP detail (/erp, erp.zanvrox.com/product). Real approved screenshots
+// replace the illustrated mockups; ids match capturas/erp in the inventory.
+const SCREEN_BY_KEY = { taxDashboard: '12' };
+const SCREEN_BY_PREVIEW = { reports: '03', inventory: '08', production: '11', warehouse: '09' };
+const SCREEN_FILES = {
+  '03': 'capturas/erp/03-reports.webp',
+  '08': 'capturas/erp/08-inventory.webp',
+  '09': 'capturas/erp/09-warehouse.webp',
+  '11': 'capturas/erp/11-production.webp',
+  '12': 'capturas/erp/12-taxes.webp',
 };
+const screenFor = (item) => SCREEN_BY_KEY[item?.imageKey] || SCREEN_BY_PREVIEW[item?.previewType || item?.type];
 
 export default function ProductPage() {
-  const { content } = useLanguage();
+  const { content, language } = useLanguage();
   const page = content?.pages?.product || {};
+  const screens = useProductCopy(language).erp.screens;
+  const heroScreen = '09';
 
   return (
     <>
@@ -30,7 +41,9 @@ export default function ProductPage() {
         secondaryCta={page.heroSecondaryCta}
         preview={{
           title: page.heroPreview?.title,
-          type: page.heroPreview?.type || 'inventory',
+          type: 'warehouse',
+          imageSrc: `/products/${SCREEN_FILES[heroScreen]}`,
+          imageAlt: screens[heroScreen]?.caption,
           caption: page.heroPreview?.caption,
           callouts: page.heroPreview?.callouts || [],
         }}
@@ -55,8 +68,9 @@ export default function ProductPage() {
             <Card key={item.title} className="overflow-hidden">
               <ProductPreview
                 type={item.previewType}
-                imageSrc={IMAGE_BY_KEY[item.imageKey]}
-                imageAlt={item.imageAlt || item.title}
+                imageSrc={screenFor(item) ? `/products/${SCREEN_FILES[screenFor(item)]}` : undefined}
+                imageAlt={screens[screenFor(item)]?.caption || item.imageAlt || item.title}
+                loading="lazy"
               />
               <h3 className="mt-5 font-heading text-xl font-semibold text-zx-text">{item.title}</h3>
               <p className="mt-2 text-sm text-zx-text-muted">{item.body}</p>

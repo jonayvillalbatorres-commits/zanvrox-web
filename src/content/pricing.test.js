@@ -13,17 +13,17 @@ describe('pricing amounts', () => {
   const erpTiers = pricing.erp.tiers;
   const workforceTiers = pricing.workforce.tiers;
 
-  test('ERP Finance is CAD 179/month', () => {
+  test('ERP Finance is CAD 49/month', () => {
     expect(findTier(erpTiers, 'finance').monthly.amount).toBe(ERP_PLANS.finance.monthlyCad);
     expect(findTier(erpTiers, 'finance').annual.totalAmount).toBe(ERP_PLANS.finance.annualCad);
   });
 
-  test('ERP Business is CAD 349/month', () => {
+  test('ERP Business is CAD 99/month', () => {
     expect(findTier(erpTiers, 'business').monthly.amount).toBe(ERP_PLANS.business.monthlyCad);
     expect(findTier(erpTiers, 'business').annual.totalAmount).toBe(ERP_PLANS.business.annualCad);
   });
 
-  test('ERP Operations is CAD 649/month', () => {
+  test('ERP Operations is CAD 189/month', () => {
     expect(findTier(erpTiers, 'operations').monthly.amount).toBe(ERP_PLANS.operations.monthlyCad);
     expect(findTier(erpTiers, 'operations').annual.totalAmount).toBe(
       ERP_PLANS.operations.annualCad
@@ -56,7 +56,7 @@ describe('pricing amounts', () => {
     expect(pricing.onboardingPackage.maximumCad).toBe(GUIDED_IMPLEMENTATION.maximumCad);
   });
 
-  test('Workforce Starter is CAD 29/month per location', () => {
+  test('Workforce Starter is CAD 19.99/month per location', () => {
     expect(findTier(workforceTiers, 'workforce-starter').monthly.amount).toBe(
       WORKFORCE_PLANS.starter.monthlyCad
     );
@@ -65,13 +65,13 @@ describe('pricing amounts', () => {
     );
   });
 
-  test('Workforce Team is CAD 49/month per location', () => {
+  test('Workforce Team is CAD 39.99/month per location', () => {
     expect(findTier(workforceTiers, 'workforce-team').monthly.amount).toBe(
       WORKFORCE_PLANS.team.monthlyCad
     );
   });
 
-  test('Workforce Business is CAD 79/month per location', () => {
+  test('Workforce Business is CAD 69.99/month per location', () => {
     expect(findTier(workforceTiers, 'workforce-business').monthly.amount).toBe(
       WORKFORCE_PLANS.business.monthlyCad
     );
@@ -82,7 +82,7 @@ describe('pricing amounts', () => {
       .filter((tier) => tier.monthly.kind === 'fixed')
       .forEach((tier) => {
         expect(tier.annual.amount).toBe(tier.monthly.amount);
-        expect(tier.annual.totalAmount).toBe(tier.monthly.amount * 10);
+        expect(tier.annual.totalAmount).toBe(Math.round(tier.monthly.amount * 100) * 10 / 100);
         expect(tier.annual.badge).toBe('2 months free');
       });
   });
@@ -96,19 +96,19 @@ describe('pricing amounts', () => {
     expect(pricing.erp.annualDisplayMode).toBeUndefined();
   });
 
-  test('ERP annual pricing equals 11 months of the monthly rate (one month free)', () => {
+  test('ERP annual pricing equals 10 months of the monthly rate (two months free)', () => {
     erpTiers
       .filter((tier) => tier.monthly.kind === 'fixed')
       .forEach((tier) => {
         const annualTotalNumbers = tier.annual.note
           .match(/\d[\d,]*/g)
           .map((n) => Number(n.replace(/,/g, '')));
-        expect(annualTotalNumbers).toContain(tier.monthly.amount * 11);
+        expect(annualTotalNumbers).toContain(tier.monthly.amount * 10);
       });
   });
 
-  test('ERP annual billing toggle stays at one month free (not two)', () => {
-    expect(pricing.erp.billingToggle.annualBadge).toBe('1 month free');
+  test('ERP annual billing toggle shows two months free', () => {
+    expect(pricing.erp.billingToggle.annualBadge).toBe('2 months free');
   });
 
   test('Workforce annual billing toggle stays at two months free', () => {

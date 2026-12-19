@@ -1,9 +1,12 @@
+import {useLanguage} from '../../contexts/LanguageContext';
+import { useProductCopy } from '../../commercial/copy';
 import { Link } from 'react-router';
 import StatusBadge from '../ui/StatusBadge';
 import ProductPreview from '../ui/ProductPreview';
 import { resolvePublicAppLink } from '../../utils/publicApp';
 
 export default function PageHero({ title, subtitle, primaryCta, secondaryCta, kicker, preview }) {
+  const {language}=useLanguage();const ui=useProductCopy(language).ui;
   const renderCta = (cta, variantClass) => {
     if (!cta?.path) return null;
 
@@ -28,7 +31,7 @@ export default function PageHero({ title, subtitle, primaryCta, secondaryCta, ki
   return (
     <section className="section-shell pt-6 sm:pt-10 lg:pt-14">
       <div className="hero-grid">
-        <div className="grid gap-10 lg:grid-cols-[0.92fr_1.08fr] lg:items-center lg:gap-14">
+        <div className={preview === null ? 'grid gap-10' : 'grid gap-10 lg:grid-cols-[0.92fr_1.08fr] lg:items-center lg:gap-14'}>
           <div className="space-y-7">
             {kicker ? (
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-zx-accent">
@@ -47,12 +50,12 @@ export default function PageHero({ title, subtitle, primaryCta, secondaryCta, ki
             )}
           </div>
 
-          <aside className="reveal-up">
+          {preview === null ? null : <aside className="reveal-up">
             <div className="zx-product-stage relative overflow-hidden rounded-[1.75rem] border border-zx-border bg-zx-surface-strong p-3 shadow-panel backdrop-blur-lg sm:p-5">
               <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-zx-accent/20 to-transparent" />
               <div className="relative z-10">
                 <p className="text-xs font-semibold uppercase tracking-[0.16em] text-zx-accent">
-                  {preview?.title || 'Product Preview'}
+                  {preview?.title || (preview?.imageSrc?ui.screenshotTag:ui.illustrative)}
                 </p>
                 <div className="mt-3">
                   <ProductPreview
@@ -62,7 +65,7 @@ export default function PageHero({ title, subtitle, primaryCta, secondaryCta, ki
                   />
                 </div>
                 <p className="mt-3 text-xs uppercase tracking-[0.14em] text-zx-text-muted">
-                  {preview?.caption || 'Live inside the ERP'}
+                  {preview?.caption || (preview?.imageSrc?ui.screenshotTag:ui.illustrative)}
                 </p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   {(preview?.callouts || []).map((callout) => (
@@ -71,7 +74,7 @@ export default function PageHero({ title, subtitle, primaryCta, secondaryCta, ki
                 </div>
               </div>
             </div>
-          </aside>
+          </aside>}
         </div>
       </div>
     </section>

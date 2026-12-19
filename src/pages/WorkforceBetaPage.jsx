@@ -1,22 +1,26 @@
+import { useProductCopy } from '../commercial/copy';
 import BetaForm from '../components/forms/BetaForm';
 import SeoManager from '../components/seo/SeoManager';
 import PageHero from '../components/sections/PageHero';
 import Card from '../components/ui/Card';
-import { organizationSchema } from '../content/schema';
+import { organizationSchema, workforceSoftwareSchema } from '../content/schema';
 import { useLanguage } from '../contexts/LanguageContext';
 
+const BETA_SCHEMA = [organizationSchema, workforceSoftwareSchema];
+
 export default function WorkforceBetaPage() {
-  const { content } = useLanguage();
+  const { content, language } = useLanguage();
+  const productText = useProductCopy(language);
   const page = content?.pages?.workforceBeta || {};
 
   return (
     <>
-      <SeoManager meta={content?.seo?.workforceBeta} schema={organizationSchema} />
+      <SeoManager meta={content?.seo?.workforceBeta} schema={BETA_SCHEMA} />
       <PageHero
         kicker={page.heroKicker}
         title={page.heroTitle}
         subtitle={page.heroSubtitle}
-        preview={{ type: 'workforce' }}
+        preview={{ imageSrc:'/products/capturas/workforce/06-manager-dashboard.webp',imageAlt:productText.workforce.screens['06'].caption }}
       />
 
       <section className="section-shell">

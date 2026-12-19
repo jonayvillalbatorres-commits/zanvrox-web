@@ -39,6 +39,7 @@ export default function ProductPreview({
   type = 'accounting',
   imageSrc,
   imageAlt = 'Product preview',
+  loading = 'eager',
 }) {
   const PreviewComponent = PREVIEW_COMPONENTS[type] || AccountingPreview;
   const label = PREVIEW_LABELS[type] || PREVIEW_LABELS.accounting;
@@ -62,7 +63,7 @@ export default function ProductPreview({
           width={1600}
           height={960}
           className="h-auto w-full object-cover"
-          loading="eager"
+          loading={loading}
           decoding="async"
         />
       ) : (

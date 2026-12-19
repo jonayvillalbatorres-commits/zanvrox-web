@@ -1,0 +1,406 @@
+{
+  "ZANVROX WORKFORCE FOR RESTAURANTS": {
+    "de": "ZANVROX WORKFORCE FÜR RESTAURANTS",
+    "pt": "ZANVROX WORKFORCE PARA RESTAURANTES"
+  },
+  "Built for the reality of restaurant shifts.": {
+    "de": "Für den Alltag im Restaurantbetrieb.",
+    "pt": "Feito para a realidade dos turnos em restaurantes."
+  },
+  "Clock-ins, schedules, timesheets and daily tasks without spreadsheets, paper timesheets or disconnected tools.": {
+    "de": "Zeiterfassung, Dienstpläne, Stundenzettel und tägliche Aufgaben ohne Tabellen, Papier oder getrennte Werkzeuge.",
+    "pt": "Ponto, escalas, folhas de horas e tarefas diárias sem planilhas, papel ou ferramentas desconectadas."
+  },
+  "Start with Workforce": {
+    "de": "Mit Workforce starten",
+    "pt": "Começar com Workforce"
+  },
+  "See Workforce pricing": {
+    "de": "Workforce-Preise ansehen",
+    "pt": "Ver preços do Workforce"
+  },
+  "Shift preview": {
+    "de": "Schichtübersicht",
+    "pt": "Prévia do turno"
+  },
+  "Built for restaurant teams": {
+    "de": "Für Restaurantteams",
+    "pt": "Feito para equipes de restaurantes"
+  },
+  "Clock in / out": {
+    "de": "Ein- und ausstempeln",
+    "pt": "Registrar entrada e saída"
+  },
+  "Daily tasks and checklists": {
+    "de": "Tägliche Aufgaben und Checklisten",
+    "pt": "Tarefas diárias e listas de verificação"
+  },
+  "A restaurant shift, start to finish": {
+    "de": "Eine Restaurantschicht von Anfang bis Ende",
+    "pt": "Um turno no restaurante, do início ao fim"
+  },
+  "Before, during, and after every shift": {
+    "de": "Vor, während und nach jeder Schicht",
+    "pt": "Antes, durante e depois de cada turno"
+  },
+  "The same app follows the shift from schedule to timesheet.": {
+    "de": "Dieselbe App begleitet die Schicht vom Dienstplan bis zum Stundenzettel.",
+    "pt": "O mesmo aplicativo acompanha o turno, da escala à folha de horas."
+  },
+  "Before the shift": {
+    "de": "Vor der Schicht",
+    "pt": "Antes do turno"
+  },
+  "Schedule": {
+    "de": "Dienstplan",
+    "pt": "Escala"
+  },
+  "Open shifts": {
+    "de": "Offene Schichten",
+    "pt": "Turnos abertos"
+  },
+  "Employee visibility": {
+    "de": "Übersicht für Mitarbeitende",
+    "pt": "Visibilidade para funcionários"
+  },
+  "During the shift": {
+    "de": "Während der Schicht",
+    "pt": "Durante o turno"
+  },
+  "Location-aware clock-in": {
+    "de": "Standortbezogene Zeiterfassung",
+    "pt": "Registro de ponto com localização"
+  },
+  "Breaks": {
+    "de": "Pausen",
+    "pt": "Pausas"
+  },
+  "Tasks": {
+    "de": "Aufgaben",
+    "pt": "Tarefas"
+  },
+  "Checklists": {
+    "de": "Checklisten",
+    "pt": "Listas de verificação"
+  },
+  "Shift notes": {
+    "de": "Schichtnotizen",
+    "pt": "Notas do turno"
+  },
+  "After the shift": {
+    "de": "Nach der Schicht",
+    "pt": "Depois do turno"
+  },
+  "Clock-out": {
+    "de": "Ausstempeln",
+    "pt": "Registrar saída"
+  },
+  "Worked hours": {
+    "de": "Geleistete Stunden",
+    "pt": "Horas trabalhadas"
+  },
+  "Timesheet": {
+    "de": "Stundenzettel",
+    "pt": "Folha de horas"
+  },
+  "Manager review": {
+    "de": "Prüfung durch Verantwortliche",
+    "pt": "Revisão pelo responsável"
+  },
+  "Manager": {
+    "de": "Verantwortliche",
+    "pt": "Responsável"
+  },
+  "Who is working": {
+    "de": "Wer arbeitet",
+    "pt": "Quem está trabalhando"
+  },
+  "Outstanding tasks": {
+    "de": "Offene Aufgaben",
+    "pt": "Tarefas pendentes"
+  },
+  "Corrections": {
+    "de": "Korrekturen",
+    "pt": "Correções"
+  },
+  "Timesheet approval": {
+    "de": "Freigabe der Stundenzettel",
+    "pt": "Aprovação da folha de horas"
+  },
+  "Need more than workforce management?": {
+    "de": "Mehr als Personalorganisation nötig?",
+    "pt": "Precisa de mais do que gestão da equipe?"
+  },
+  "Connect Workforce with the full ZANVROX ERP for finance, inventory, purchasing and business operations.": {
+    "de": "Verbinde Workforce mit ZANVROX ERP für Finanzen, Lager, Einkauf und Betriebsabläufe.",
+    "pt": "Conecte Workforce ao ZANVROX ERP para finanças, estoque, compras e operações."
+  },
+  "Explore ZANVROX ERP": {
+    "de": "ZANVROX ERP entdecken",
+    "pt": "Explorar ZANVROX ERP"
+  },
+  "Bring Workforce to your restaurant": {
+    "de": "Workforce für dein Restaurant",
+    "pt": "Leve Workforce ao seu restaurante"
+  },
+  "Restaurants are part of the Canada small-business beta. Apply free, or start with Workforce today.": {
+    "de": "Restaurants gehören zur kanadischen Kleinbetriebs-Beta. Kostenlos bewerben oder heute mit Workforce starten.",
+    "pt": "Restaurantes fazem parte da beta para pequenas empresas do Canadá. Candidate-se gratuitamente ou comece com Workforce hoje."
+  },
+  "CANADA-WIDE SMALL BUSINESS BETA": {
+    "de": "KANADAWEITE BETA FÜR KLEINBETRIEBE",
+    "pt": "BETA PARA PEQUENAS EMPRESAS EM TODO O CANADÁ"
+  },
+  "Test ZANVROX Workforce with your real team before our public launch.": {
+    "de": "Teste ZANVROX Workforce vor dem öffentlichen Start mit deinem eigenen Team.",
+    "pt": "Teste ZANVROX Workforce com sua equipe antes do lançamento público."
+  },
+  "We are inviting selected restaurants across Canada, cafés, bars, retail stores, small shops, and small warehouses to test Workforce during real shifts.": {
+    "de": "Wir laden ausgewählte Restaurants, Cafés, Bars, Einzelhändler, kleine Geschäfte und Lager in ganz Kanada ein, Workforce im Schichtalltag zu testen.",
+    "pt": "Convidamos restaurantes selecionados em todo o Canadá, cafés, bares, lojas, pequenos comércios e depósitos a testar Workforce em turnos reais."
+  },
+  "14-day beta": {
+    "de": "14-tägige Beta",
+    "pt": "Beta de 14 dias"
+  },
+  "No purchase commitment": {
+    "de": "Keine Kaufverpflichtung",
+    "pt": "Sem compromisso de compra"
+  },
+  "6 months free after launch": {
+    "de": "6 Monate kostenlos nach dem Start",
+    "pt": "6 meses grátis após o lançamento"
+  },
+  "How the beta works": {
+    "de": "So funktioniert die Beta",
+    "pt": "Como funciona a beta"
+  },
+  "This is the initial audience for the beta, not a limit on who ZANVROX Workforce is built for.": {
+    "de": "Dies ist die erste Zielgruppe der Beta und keine Einschränkung des Einsatzbereichs von ZANVROX Workforce.",
+    "pt": "Este é o público inicial da beta, não uma limitação de quem pode usar ZANVROX Workforce."
+  },
+  "Use the app with a manager and employees, tell us what works and what needs improvement, and help us prepare for public launch.": {
+    "de": "Nutze die App mit Verantwortlichen und Mitarbeitenden, gib uns Rückmeldung und hilf bei der Vorbereitung des öffentlichen Starts.",
+    "pt": "Use o aplicativo com responsáveis e funcionários, conte o que funciona e o que precisa melhorar e ajude a preparar o lançamento."
+  },
+  "Selected businesses that complete the beta receive six months of ZANVROX Workforce free after public launch.": {
+    "de": "Ausgewählte Betriebe, die die Beta abschließen, erhalten nach dem öffentlichen Start sechs Monate ZANVROX Workforce kostenlos.",
+    "pt": "Empresas selecionadas que concluírem a beta recebem seis meses de ZANVROX Workforce grátis após o lançamento público."
+  },
+  "Beta terms": {
+    "de": "Beta-Bedingungen",
+    "pt": "Condições da beta"
+  },
+  "Commercial terms for the Canada Small Business Beta, stated plainly.": {
+    "de": "Die Geschäftsbedingungen der kanadischen Kleinbetriebs-Beta verständlich erklärt.",
+    "pt": "Condições comerciais da beta para pequenas empresas do Canadá, explicadas com clareza."
+  },
+  "14-day beta period": {
+    "de": "14 Tage Beta-Test",
+    "pt": "Período beta de 14 dias"
+  },
+  "No cost during the beta": {
+    "de": "Keine Kosten während der Beta",
+    "pt": "Sem custo durante a beta"
+  },
+  "Selected participants that complete the beta receive 6 months of ZANVROX Workforce free after public launch": {
+    "de": "Ausgewählte Teilnehmende, die die Beta abschließen, erhalten nach dem öffentlichen Start 6 Monate ZANVROX Workforce kostenlos",
+    "pt": "Participantes selecionados que concluírem a beta recebem 6 meses de ZANVROX Workforce grátis após o lançamento público"
+  },
+  "After the 6 free months, you choose a Workforce plan": {
+    "de": "Nach den 6 kostenlosen Monaten wählst du einen Workforce-Tarif",
+    "pt": "Após os 6 meses grátis, você escolhe um plano Workforce"
+  },
+  "No automatic renewal or charge from the beta without your consent": {
+    "de": "Keine automatische Verlängerung oder Abbuchung aus der Beta ohne deine Zustimmung",
+    "pt": "Sem renovação automática ou cobrança pela beta sem seu consentimento"
+  },
+  "Apply for the beta": {
+    "de": "Für die Beta bewerben",
+    "pt": "Candidatar-se à beta"
+  },
+  "Tell us about your business in Canada. We will review your application and follow up by email.": {
+    "de": "Erzähle uns von deinem Betrieb in Kanada. Wir prüfen deine Bewerbung und melden uns per E-Mail.",
+    "pt": "Conte sobre sua empresa no Canadá. Analisaremos sua candidatura e entraremos em contato por e-mail."
+  },
+  "Business name": {
+    "de": "Firmenname",
+    "pt": "Nome da empresa"
+  },
+  "Business type": {
+    "de": "Betriebsart",
+    "pt": "Tipo de empresa"
+  },
+  "Contact name": {
+    "de": "Kontaktperson",
+    "pt": "Nome do contato"
+  },
+  "Business email": {
+    "de": "Geschäftliche E-Mail",
+    "pt": "E-mail comercial"
+  },
+  "City": {
+    "de": "Stadt",
+    "pt": "Cidade"
+  },
+  "Number of employees": {
+    "de": "Anzahl der Mitarbeitenden",
+    "pt": "Número de funcionários"
+  },
+  "Number of locations": {
+    "de": "Anzahl der Standorte",
+    "pt": "Número de unidades"
+  },
+  "Current time tracking method": {
+    "de": "Aktuelle Zeiterfassung",
+    "pt": "Método atual de controle de ponto"
+  },
+  "How many employees could participate?": {
+    "de": "Wie viele Mitarbeitende könnten teilnehmen?",
+    "pt": "Quantos funcionários poderiam participar?"
+  },
+  "Optional message": {
+    "de": "Optionale Nachricht",
+    "pt": "Mensagem opcional"
+  },
+  "I agree to be contacted by ZANVROX regarding the Workforce beta.": {
+    "de": "Ich stimme zu, dass ZANVROX mich zur Workforce-Beta kontaktiert.",
+    "pt": "Concordo em receber contato da ZANVROX sobre a beta do Workforce."
+  },
+  "Select your business type": {
+    "de": "Betriebsart auswählen",
+    "pt": "Selecione o tipo de empresa"
+  },
+  "Restaurant": {
+    "de": "Restaurant",
+    "pt": "Restaurante"
+  },
+  "Café": {
+    "de": "Café",
+    "pt": "Café"
+  },
+  "Bar": {
+    "de": "Bar",
+    "pt": "Bar"
+  },
+  "Retail store": {
+    "de": "Einzelhandelsgeschäft",
+    "pt": "Loja de varejo"
+  },
+  "Small shop or local business": {
+    "de": "Kleines Geschäft oder lokaler Betrieb",
+    "pt": "Pequena loja ou comércio local"
+  },
+  "Small warehouse": {
+    "de": "Kleines Lager",
+    "pt": "Pequeno depósito"
+  },
+  "Other small business": {
+    "de": "Anderer Kleinbetrieb",
+    "pt": "Outra pequena empresa"
+  },
+  "e.g. Maple Street Market": {
+    "de": "z. B. Maple Street Market",
+    "pt": "Ex.: Maple Street Market"
+  },
+  "Your full name": {
+    "de": "Dein vollständiger Name",
+    "pt": "Seu nome completo"
+  },
+  "e.g. Toronto": {
+    "de": "z. B. Toronto",
+    "pt": "Ex.: Toronto"
+  },
+  "e.g. 12": {
+    "de": "z. B. 12",
+    "pt": "Ex.: 12"
+  },
+  "e.g. 1": {
+    "de": "z. B. 1",
+    "pt": "Ex.: 1"
+  },
+  "e.g. Paper timesheets, spreadsheet, POS built-in": {
+    "de": "z. B. Papierstundenzettel, Tabelle oder Kassensystem",
+    "pt": "Ex.: folha em papel, planilha ou sistema de caixa"
+  },
+  "e.g. 5": {
+    "de": "z. B. 5",
+    "pt": "Ex.: 5"
+  },
+  "Anything else we should know?": {
+    "de": "Was sollten wir noch wissen?",
+    "pt": "Há algo mais que devemos saber?"
+  },
+  "Enter your business name (2-120 characters).": {
+    "de": "Firmennamen eingeben (2–120 Zeichen).",
+    "pt": "Informe o nome da empresa (2–120 caracteres)."
+  },
+  "Select your business type.": {
+    "de": "Betriebsart auswählen.",
+    "pt": "Selecione o tipo de empresa."
+  },
+  "Enter a contact name (2-120 characters).": {
+    "de": "Kontaktperson eingeben (2–120 Zeichen).",
+    "pt": "Informe o nome do contato (2–120 caracteres)."
+  },
+  "Enter a valid business email.": {
+    "de": "Gültige geschäftliche E-Mail eingeben.",
+    "pt": "Informe um e-mail comercial válido."
+  },
+  "Enter your city (2-120 characters).": {
+    "de": "Stadt eingeben (2–120 Zeichen).",
+    "pt": "Informe a cidade (2–120 caracteres)."
+  },
+  "Enter a valid number of employees (1-10000).": {
+    "de": "Gültige Mitarbeiterzahl eingeben (1–10000).",
+    "pt": "Informe um número válido de funcionários (1–10000)."
+  },
+  "Enter a valid number of locations (1-1000).": {
+    "de": "Gültige Standortzahl eingeben (1–1000).",
+    "pt": "Informe um número válido de unidades (1–1000)."
+  },
+  "Tell us your current time tracking method.": {
+    "de": "Aktuelle Methode der Zeiterfassung angeben.",
+    "pt": "Informe o método atual de controle de ponto."
+  },
+  "Enter a valid number of participating employees.": {
+    "de": "Gültige Zahl teilnehmender Mitarbeitender eingeben.",
+    "pt": "Informe um número válido de funcionários participantes."
+  },
+  "The number of participants cannot exceed the number of employees.": {
+    "de": "Die Teilnehmerzahl darf die Mitarbeiterzahl nicht überschreiten.",
+    "pt": "O número de participantes não pode superar o de funcionários."
+  },
+  "Keep the message under 2000 characters.": {
+    "de": "Die Nachricht muss unter 2000 Zeichen bleiben.",
+    "pt": "A mensagem deve ter menos de 2000 caracteres."
+  },
+  "Consent is required to apply for the beta.": {
+    "de": "Für die Beta-Bewerbung ist die Zustimmung erforderlich.",
+    "pt": "O consentimento é necessário para candidatar-se à beta."
+  },
+  "Spam protection triggered.": {
+    "de": "Spamschutz ausgelöst.",
+    "pt": "Proteção contra spam acionada."
+  },
+  "Please take a moment before submitting.": {
+    "de": "Bitte vor dem Absenden einen Moment warten.",
+    "pt": "Aguarde um momento antes de enviar."
+  },
+  "Privacy Policy": {
+    "de": "Datenschutzerklärung",
+    "pt": "Política de Privacidade"
+  },
+  "Submitting...": {
+    "de": "Wird gesendet …",
+    "pt": "Enviando..."
+  },
+  "Thank you. We will review your application and contact you with private testing instructions if your business is selected.": {
+    "de": "Vielen Dank. Wir prüfen deine Bewerbung und senden bei Auswahl eine Anleitung für den privaten Test.",
+    "pt": "Obrigado. Analisaremos sua candidatura e, se sua empresa for selecionada, enviaremos instruções para o teste privado."
+  },
+  "We could not submit your application. Please try again.": {
+    "de": "Deine Bewerbung konnte nicht gesendet werden. Bitte erneut versuchen.",
+    "pt": "Não foi possível enviar sua candidatura. Tente novamente."
+  }
+}

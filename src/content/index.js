@@ -1,17 +1,11 @@
+import { SECONDARY_COPY_LANGUAGES, applySecondaryProductCopy, loadSecondaryProductCopy, secondaryProductCopyReady } from './secondaryProductCopy';
+import { CORPORATE_LANGUAGES } from '../corporate/i18n/languages';
 import siteContentEn from './siteContent.en';
 import { applyCanonicalCommercialFacts } from './applyCanonicalCommercialFacts';
 import { applyWorkforceProductEnhancements } from './applyWorkforceProductEnhancements';
 import { applyWorkforceBetaCampaign } from './workforceBetaCampaign';
 
-export const ERP_LANGUAGE_SET = [
-  { code: 'en', label: 'English', flag: 'CA', primary: true, erpLocale: 'en-CA' },
-  { code: 'fr', label: 'Français', flag: 'CA', primary: true, erpLocale: 'fr-CA' },
-  { code: 'es', label: 'Español', flag: 'ES', primary: false, erpLocale: 'es-ES' },
-  { code: 'zh', label: '中文', flag: 'CN', primary: false, erpLocale: 'zh-CN' },
-  { code: 'pa', label: 'Punjabi', flag: 'IN', primary: false, erpLocale: 'pa-IN' },
-  { code: 'ar', label: 'العربية', flag: 'SA', primary: false, erpLocale: 'ar' },
-  { code: 'tl', label: 'Filipino', flag: 'PH', primary: false, erpLocale: 'tl-PH' },
-];
+export const ERP_LANGUAGE_SET = CORPORATE_LANGUAGES.map(l=>({...l,erpLocale:l.htmlLang,primary:['en','fr'].includes(l.code)}));
 
 const CONTENT_BY_LANGUAGE = {
   en: siteContentEn,
@@ -46,6 +40,14 @@ const ALIASES = {
   'tl-ph': 'tl',
   'fil-ph': 'tl',
 };
+
+// Languages offered by the corporate site (src/corporate) that have no ERP /
+// Workforce page copy yet. They are valid preferences; the commercial pages
+// render their English content for them.
+export const CORPORATE_ONLY_LANGUAGES = Object.freeze(['de', 'pt']);
+const isKnownLanguage = (code) =>
+  Boolean(CONTENT_BY_LANGUAGE[code] || LOADERS_BY_LANGUAGE[code]) ||
+  CORPORATE_ONLY_LANGUAGES.includes(code);
 
 const isObject = (value) => value && typeof value === 'object' && !Array.isArray(value);
 
@@ -87,16 +89,22 @@ export const normalizeLanguageCode = (value) => {
     .trim()
     .toLowerCase();
   if (!raw) return 'en';
-  if (CONTENT_BY_LANGUAGE[raw] || LOADERS_BY_LANGUAGE[raw]) return raw;
-  return ALIASES[raw] || 'en';
+  if (isKnownLanguage(raw)) return raw;
+  if (ALIASES[raw]) return ALIASES[raw];
+  const base = raw.split(/[-_]/)[0];
+  if (isKnownLanguage(base)) return base;
+  return ALIASES[base] || 'en';
 };
 
 export const detectBrowserLanguage = () => {
   if (typeof navigator === 'undefined') return 'en';
-  const candidates = [navigator.language, ...(navigator.languages || [])];
+  const candidates = [...(navigator.languages || []), navigator.language].filter(Boolean);
   for (const candidate of candidates) {
-    const normalized = normalizeLanguageCode(candidate);
-    if (CONTENT_BY_LANGUAGE[normalized] || LOADERS_BY_LANGUAGE[normalized]) return normalized;
+    const raw = String(candidate).trim().toLowerCase();
+    const base = raw.split(/[-_]/)[0];
+    if (isKnownLanguage(raw) || ALIASES[raw] || isKnownLanguage(base) || ALIASES[base]) {
+      return normalizeLanguageCode(raw);
+    }
   }
   return 'en';
 };
@@ -109,13 +117,13 @@ export const getCachedContent = (languageCode) => {
 
   const english = CONTENT_BY_LANGUAGE.en;
   const localized = CONTENT_BY_LANGUAGE[normalized] || english;
-  const merged = applyWorkforceBetaCampaign(
+  const merged = applySecondaryProductCopy(applyWorkforceBetaCampaign(
     applyWorkforceProductEnhancements(
       applyCanonicalCommercialFacts(normalized === 'en' ? english : deepMerge(english, localized)),
       normalized
     ),
     normalized
-  );
+  ),normalized);
 
   if (normalized !== 'en' && import.meta.env.DEV) {
     const missing = collectMissingKeys(english, localized);
@@ -124,7 +132,12 @@ export const getCachedContent = (languageCode) => {
     }
   }
 
-  mergeCache.set(normalized, merged);
+  // Only cache a complete result. Before a language file has loaded this is
+  // the English fallback; caching it under that language would make
+  // loadContent() return English for the rest of the visit.
+  const languageReady = normalized === 'en' || Boolean(CONTENT_BY_LANGUAGE[normalized]) || !LOADERS_BY_LANGUAGE[normalized];
+  const secondaryReady = !SECONDARY_COPY_LANGUAGES.includes(normalized) || secondaryProductCopyReady();
+  if (languageReady && secondaryReady) mergeCache.set(normalized, merged);
   return merged;
 };
 
@@ -132,6 +145,7 @@ export const loadContent = async (languageCode) => {
   const normalized = normalizeLanguageCode(languageCode);
   if (mergeCache.has(normalized)) return mergeCache.get(normalized);
   if (normalized === 'en') return getCachedContent('en');
+  if (SECONDARY_COPY_LANGUAGES.includes(normalized)) await loadSecondaryProductCopy();
 
   if (!CONTENT_BY_LANGUAGE[normalized] && LOADERS_BY_LANGUAGE[normalized]) {
     const module = await LOADERS_BY_LANGUAGE[normalized]();

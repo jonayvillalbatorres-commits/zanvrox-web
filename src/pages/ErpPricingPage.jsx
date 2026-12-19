@@ -85,6 +85,7 @@ export default function ErpPricingPage() {
               pricing={erp}
               language={language}
               billingPeriod={billingPeriod}
+              headingLevel={2}
             />
           ))}
         </div>

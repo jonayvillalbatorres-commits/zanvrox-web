@@ -1,0 +1,8 @@
+scripts/seo/single-host.xml text eol=lf
+public/sitemaps/*.xml text eol=lf
+public/robots/*.txt text eol=lf
+public/prototypes/*.html text eol=lf
+src/commercial/data/*.html text eol=lf
+src/commercial/prototypeTranslation.js text eol=lf
+docs/launch/vercel.launch.json text eol=lf
+scripts/prototypes/*.mjs text eol=lf

@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { trackMetaStandardEvent } from '../../utils/metaPixel';
+import { TRACKED_EVENTS, trackEvent } from '../../utils/tagManager';
 import { Link } from 'react-router';
 import { submitBetaLead } from '../../utils/betaLead';
 import { reportFormFailure } from '../../utils/errorReporting';
@@ -83,6 +84,7 @@ export default function BetaForm({ formContent }) {
     try {
       await submitBetaLead({ payload: form });
       trackMetaStandardEvent('Lead', { content_name: 'workforce_beta' });
+      trackEvent(TRACKED_EVENTS.trialRequest, { product: 'workforce', form_name: 'workforce_beta' });
       setSubmitted(true);
       setForm(createBetaLeadInitialState());
       setErrors({});

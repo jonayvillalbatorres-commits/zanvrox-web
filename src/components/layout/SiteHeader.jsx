@@ -5,16 +5,6 @@ import { createDemoWorkspaceUrl, createWorkforceLoginUrl } from '../../utils/pub
 import { isWorkforceHost } from '../../utils/workforceHost';
 
 const PRIMARY_LANGUAGE_CODES = ['en', 'fr'];
-const FLAG_COUNTRY_BY_LANGUAGE = {
-  en: 'ca',
-  fr: 'ca',
-  es: 'es',
-  zh: 'cn',
-  pa: 'in',
-  ar: 'sa',
-  tl: 'ph',
-};
-
 export default function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [languageMenuOpen, setLanguageMenuOpen] = useState(false);
@@ -37,11 +27,6 @@ export default function SiteHeader() {
   );
   const isSecondaryLanguageActive = !PRIMARY_LANGUAGE_CODES.includes(language);
   const globeActive = languageMenuOpen || isSecondaryLanguageActive;
-
-  const getFlagSrc = (code) => {
-    const countryCode = FLAG_COUNTRY_BY_LANGUAGE[code] || 'ca';
-    return `https://flagcdn.com/w40/${countryCode}.png`;
-  };
 
   useEffect(() => {
     if (!languageMenuOpen) return undefined;
@@ -80,7 +65,7 @@ export default function SiteHeader() {
 
         <button
           type="button"
-          className="zx-button zx-button-secondary px-3 py-2 md:hidden"
+          className="zx-button zx-button-secondary px-3 py-2 lg:hidden"
           onClick={() => setOpen((value) => !value)}
           aria-expanded={open}
           aria-label="Toggle navigation"
@@ -88,7 +73,7 @@ export default function SiteHeader() {
           {labels.menu || 'Menu'}
         </button>
 
-        <nav className="mx-4 hidden min-w-0 flex-1 items-center justify-center gap-1 md:flex">
+        <nav className="mx-4 hidden min-w-0 flex-1 items-center justify-center gap-1 lg:flex">
           {navItems.map((item) => (
             <NavLink
               key={item.path}
@@ -107,18 +92,11 @@ export default function SiteHeader() {
           ))}
         </nav>
 
-        <div className="hidden shrink-0 items-center gap-1.5 md:flex">
+        <div className="hidden shrink-0 items-center gap-1.5 lg:flex">
           <div
             className="relative flex h-10 items-center gap-0.5 rounded-full border border-zx-border bg-white/70 px-1 py-1"
             ref={languageMenuRef}
           >
-            <img
-              src={getFlagSrc('ca')}
-              alt="Canada"
-              className="ml-1 mr-1 h-3.5 w-5 rounded-[2px] object-cover"
-              loading="lazy"
-              decoding="async"
-            />
             {primaryLanguages.map((option, index) => (
               <div key={option.code} className="flex items-center gap-1">
                 <button
@@ -166,13 +144,6 @@ export default function SiteHeader() {
                         : 'text-zx-text-muted hover:bg-zx-surface-strong hover:text-zx-text'
                     }`}
                   >
-                    <img
-                      src={getFlagSrc(option.code)}
-                      alt={`Flag ${option.label}`}
-                      className="h-4 w-6 rounded-[2px] object-cover"
-                      loading="lazy"
-                      decoding="async"
-                    />
                     <span dir="auto">{option.label}</span>
                   </button>
                 ))}
@@ -214,7 +185,7 @@ export default function SiteHeader() {
       </div>
 
       {open ? (
-        <nav className="border-t border-zx-border bg-zx-bg px-4 pb-4 pt-2 backdrop-blur md:hidden">
+        <nav className="border-t border-zx-border bg-zx-bg px-4 pb-4 pt-2 backdrop-blur lg:hidden">
           <div className="grid gap-1">
             {navItems.map((item) => (
               <NavLink
@@ -246,13 +217,6 @@ export default function SiteHeader() {
                       option.code === language ? 'bg-zx-accent text-zx-bg' : 'text-zx-text-muted'
                     }`}
                   >
-                    <img
-                      src={getFlagSrc(option.code)}
-                      alt={`Flag ${option.label}`}
-                      className="h-3.5 w-5 rounded-[2px] object-cover"
-                      loading="lazy"
-                      decoding="async"
-                    />
                     <span dir="auto">{option.label}</span>
                   </button>
                 ))}

@@ -36,9 +36,10 @@ describe('SeoManager', () => {
     const alternateLinks = Array.from(
       document.head.querySelectorAll('link[data-zx-hreflang="true"]')
     );
-    expect(alternateLinks).toHaveLength(8);
+    // /pricing has copy in all nine languages (DE/PT included): 9 + x-default.
+    expect(alternateLinks).toHaveLength(10);
     expect(alternateLinks.map((link) => link.getAttribute('hreflang'))).toEqual(
-      expect.arrayContaining(['en-CA', 'fr-CA', 'es', 'zh-CN', 'pa-IN', 'ar', 'tl-PH', 'x-default'])
+      expect.arrayContaining(['en-CA','es','fr-CA','de','pt','zh-CN','ar','pa','fil','x-default'])
     );
   });
 });

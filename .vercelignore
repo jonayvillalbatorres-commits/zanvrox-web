@@ -1,0 +1,7 @@
+# Owner-supplied design references: never upload to Vercel.
+_reference/
+supabase/
+# Local secrets and backups: never upload (CLI preview deploys).
+.env*
+*.key
+*.zxbak

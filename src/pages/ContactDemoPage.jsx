@@ -9,6 +9,7 @@ import SectionHeading from '../components/ui/SectionHeading';
 import { normalizeLanguageCode } from '../content';
 import { organizationSchema, softwareSchema, websiteSchema } from '../content/schema';
 import { useLanguage } from '../contexts/LanguageContext';
+import { COMMERCIAL_PRICES } from '../commercial/prices';
 import { BILLING_PERIODS, CONTACT_PROMOS, getContactDemoContext } from '../utils/contactDemo';
 
 export default function ContactDemoPage() {
@@ -36,7 +37,7 @@ export default function ContactDemoPage() {
     const nextLanguage = normalizeLanguageCode(params.get('lang'));
 
     if (params.get('lang') && nextLanguage !== language) {
-      setLanguage(nextLanguage);
+      setLanguage(nextLanguage, { source: 'url' });
     }
   }, [language, location.search, setLanguage]);
 
@@ -44,7 +45,9 @@ export default function ContactDemoPage() {
     const context = getContactDemoContext(location.search);
     const isWorkforcePlan = context.plan.startsWith('workforce-');
     const pricingSection = isWorkforcePlan ? pricingPage.workforce || {} : pricingPage.erp || {};
-    const selectedPlan = (pricingSection.tiers || []).find((tier) => tier.slug === context.plan);
+    const product = isWorkforcePlan ? 'workforce' : 'erp';
+    const slug = context.plan.replace(/^workforce-/, '');
+    const selectedPlan = COMMERCIAL_PRICES[product].find((tier) => tier.slug === slug);
     const promoLabel =
       context.promo === CONTACT_PROMOS.workforceAnnual
         ? pricingPage.workforce?.launchOfferLabel
@@ -54,7 +57,7 @@ export default function ContactDemoPage() {
 
     return {
       ...context,
-      planLabel: selectedPlan?.name || '',
+      planLabel: selectedPlan ? `${isWorkforcePlan ? 'Workforce' : 'ERP'} · ${selectedPlan.name}` : '',
       billingLabel:
         context.billing === BILLING_PERIODS.annual
           ? pricingSection.billingToggle?.annual
@@ -124,7 +127,7 @@ export default function ContactDemoPage() {
       </section>
 
       {leadContext.hasSelection ? (
-        <section className="section-shell">
+        <section id="selected-plan" className="section-shell scroll-mt-28">
           <Card>
             <SectionHeading
               title={pricingContext?.title || 'Selected pricing context'}

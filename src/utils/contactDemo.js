@@ -5,7 +5,7 @@ export const BILLING_PERIODS = {
 
 export const CONTACT_PROMOS = {
   workforceAnnual: 'workforce-annual-2-months-free',
-  erpAnnual: 'erp-annual-1-month-free',
+  erpAnnual: 'erp-annual-2-months-free',
 };
 
 const KNOWN_PROMOS = new Set(Object.values(CONTACT_PROMOS));
