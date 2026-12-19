@@ -1,4 +1,4 @@
-import { guidedDemo } from '../../commercial/billingCopy';
+import { exploreErp } from '../../commercial/billingCopy';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { useProductCopy, PRODUCT_LOGOS } from '../../commercial/copy';
 import { DEMO_ACCESS_LIVE, PRODUCT_SITES } from '../config';
@@ -223,7 +223,7 @@ export function Work({ copy, language }) {
               </div>
               <div className="wf-actions">
                 <a className="btn" href="#trial">
-                  {DEMO_ACCESS_LIVE ? w.erpCta : guidedDemo(language)}
+                  {DEMO_ACCESS_LIVE ? w.erpCta : exploreErp(language)}
                 </a>
                 <SiteLink href={PRODUCT_SITES.erp} className="wf-site">
                   {w.erpSite}
@@ -238,7 +238,7 @@ export function Work({ copy, language }) {
         <div className="wf-request" id="trial">
           <div>
             <span className="eyebrow">{DEMO_ACCESS_LIVE ? t.eyebrow : 'ZANVROX'}</span>
-            <h3>{DEMO_ACCESS_LIVE ? t.title : guidedDemo(language)}</h3>
+            <h3>{DEMO_ACCESS_LIVE ? t.title : exploreErp(language)}</h3>
             {DEMO_ACCESS_LIVE && <p>{t.body}</p>}
           </div>
           <TrialForm copy={copy} language={language} product="ERP" tourHref="#erp-portfolio" />

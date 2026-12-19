@@ -145,7 +145,7 @@ export default {
     sent: 'Wenn diese Adresse E-Mails empfangen kann, ist Ihr privater Link unterwegs. Er funktioniert einmal, und Ihre 60 Minuten beginnen erst, wenn Sie auf der Seite auf Starten drücken.',
     errorEmail: 'Geben Sie eine gültige E-Mail-Adresse ein.',
     errorRateLimited: 'Zu viele Anfragen von dieser Verbindung. Bitte versuchen Sie es später erneut.',
-    errorUnavailable: 'Der automatische Demo-Zugang ist noch nicht verfügbar. Schreiben Sie an support@zanvrox.com, dann vereinbaren wir eine geführte Demo.',
+    errorUnavailable: 'Die 60-minütige Demo ist derzeit nicht verfügbar. Sehen Sie sich die ERP-Screenshots an.',
     errorNetwork: 'Unser Server ist nicht erreichbar. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.',
   },
   demoStart: {

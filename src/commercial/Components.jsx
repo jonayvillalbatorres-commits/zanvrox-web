@@ -1,4 +1,4 @@
-import { guidedDemo } from './billingCopy';
+import { exploreErp } from './billingCopy';
 import { useEffect, useRef, useState } from 'react';
 import { SiteLink, CorporateFooter } from '../corporate/components/CorporateChrome';
 import { useLanguage } from '../contexts/LanguageContext';
@@ -85,7 +85,7 @@ export function ProductHeader({ product }) {
           </label>
           {product === 'erp' && (
             <SiteLink className="header-trial" href={`${home}#trial`}>
-              {guidedDemo(language)}
+              {exploreErp(language)}
             </SiteLink>
           )}
           <SiteLink className="corporate-return" href={corporateHome()}>

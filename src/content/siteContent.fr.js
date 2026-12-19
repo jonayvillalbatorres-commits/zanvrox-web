@@ -1360,9 +1360,9 @@ const siteContentFr = {
         title: 'Espace d evaluation',
         subtitle:
           'Un espace navigateur pour une premiere revue produit avec des donnees d exemple fictives.',
-        accessTitle: 'Acces d evaluation partage',
+        accessTitle: 'Découvrir l’ERP',
         accessIntro:
-          'Un acces partage est disponible pour une premiere revue produit. Les equipes qui ont besoin d une evaluation plus profonde ou plus structuree peuvent contacter ZANVROX.',
+          'La démo en libre-service de 60 minutes est indisponible. Découvrez les captures d’écran de l’ERP.',
         emailLabel: 'Utilisateur de l espace',
         emailValue: 'Use your work email',
         passwordLabel: 'Code d acces',

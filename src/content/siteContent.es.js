@@ -1377,9 +1377,9 @@ const siteContentEs = {
         title: 'Espacio de evaluación',
         subtitle:
           'Un espacio basado en navegador para revisión inicial del producto con datos ficticios de muestra.',
-        accessTitle: 'Acceso compartido de evaluación',
+        accessTitle: 'Explorar el ERP',
         accessIntro:
-          'El acceso compartido está disponible para revisión temprana del producto. Los equipos que necesiten una evaluación más profunda o más estructurada pueden contactar a ZANVROX.',
+          'La demo automática de 60 minutos aún no está disponible. Puedes ver las capturas del ERP.',
         emailLabel: 'Usuario del espacio',
         emailValue: 'Use your work email',
         passwordLabel: 'Código de acceso',
