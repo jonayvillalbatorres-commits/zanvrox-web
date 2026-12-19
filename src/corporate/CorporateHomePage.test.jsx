@@ -123,6 +123,9 @@ describe('ZANVROX Technologies corporate home (V7)', () => {
     const row = container.querySelector('#workforce-portfolio .wf-downloads');
     expect(row.querySelector('h3')).toHaveTextContent('ZANVROX Workforce');
     expect([...row.querySelectorAll('a')].map(a => a.dataset.store)).toEqual(['app_store', 'google_play']);
+    const badges = [...container.querySelectorAll('#products .workforce [data-store] img')];
+    expect(badges).toHaveLength(2);
+    expect(badges.map(img => img.src)).toEqual([...row.querySelectorAll('[data-store] img')].map(img => img.src));
     const picker = container.querySelector('#trial select[name="trial-product"]');
     expect(picker).toHaveValue('ERP');
     expect(container.querySelector('#trial')).not.toHaveTextContent(/guided demo|support@/i);
