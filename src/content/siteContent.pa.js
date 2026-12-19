@@ -795,7 +795,7 @@ const siteContentPa = {
         cta: { label: 'Workforce ਕੀਮਤਾਂ ਵੇਖੋ', path: '/workforce/pricing' },
       },
       differenceNote:
-        'ZANVROX ERP ਅਤੇ ZANVROX Workforce ਵੱਖਰੇ ਤੌਰ ਤੇ ਵੇਚੇ ਅਤੇ ਕੀਮਤ ਕੀਤੇ ਜਾਂਦੇ ਹਨ। ਯੋਗ ERP ਯੋਜਨਾਵਾਂ ਵਿੱਚ Workforce ਛੋਟ ਜਾਂ ਸ਼ਮੂਲੀਅਤ ਸ਼ਾਮਲ ਹੈ — ਵੇਰਵਿਆਂ ਲਈ ERP ਕੀਮਤਾਂ ਵੇਖੋ।',
+        'ਵਿੱਤ / ਕਾਰੋਬਾਰ — Workforce ਵੱਖਰੇ ਤੌਰ ’ਤੇ ਖਰੀਦੋ। ਕਾਰਜ-ਚਲਾਣ — ਇੱਕ ਥਾਂ ’ਤੇ 25 ਕਰਮਚਾਰੀਆਂ ਤੱਕ ਲਈ Workforce ਸ਼ਾਮਲ ਹੈ। ਵੱਡੀ ਸੰਸਥਾ — ਇਕਰਾਰਨਾਮੇ ਅਨੁਸਾਰ Workforce ਸ਼ਾਮਲ ਹੈ।',
     },
     pricing: {
       heroTitle: 'ਸਧਾਰਣ ਕੀਮਤਾਂ। ਜੋ ਲੋੜ ਹੈ, ਉਸ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ।',
@@ -820,11 +820,11 @@ const siteContentPa = {
       bundleOffers: {
         operationsIncluded: {
           title: 'ਕਾਰਜ-ਚਲਾਣ ਵਿੱਚ ZANVROX Workforce ਸ਼ਾਮਲ ਹੈ',
-          body: 'ਤੁਹਾਡੀ ERP ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰਮਚਾਰੀਆਂ ਅਤੇ ਸਥਾਨਾਂ ਲਈ ZANVROX Workforce ਸ਼ਾਮਲ ਹੈ। ਉਸ ਘੇਰੇ ਲਈ ਕੋਈ ਵੱਖਰੀ Workforce ਫੀਸ ਨਹੀਂ।',
+          body: 'ਇੱਕ ਥਾਂ ’ਤੇ 25 ਕਰਮਚਾਰੀਆਂ ਤੱਕ ਲਈ Workforce ਸ਼ਾਮਲ ਹੈ।',
         },
-        businessDiscount: {
-          title: "ਕਾਰੋਬਾਰ ਨਾਲ Workforce 'ਤੇ 50% ਛੋਟ",
-          body: "ਕਾਰੋਬਾਰ ERP ਗਾਹਕਾਂ ਨੂੰ ਆਪਣੇ ਯੋਗ ZANVROX Workforce ਵੱਖਰੀ ਯੋਜਨਾ 'ਤੇ 50% ਛੋਟ ਮਿਲਦੀ ਹੈ।",
+        businessStandalone: {
+          title: 'ਕਾਰੋਬਾਰ · Workforce',
+          body: 'Workforce ਵੱਖਰੇ ਤੌਰ ’ਤੇ ਖਰੀਦੋ।',
         },
         financeStandalone: {
           title: "ਵਿੱਤ ਅਤੇ Workforce, ਵੱਖਰੇ ਤੌਰ 'ਤੇ",
@@ -994,7 +994,7 @@ const siteContentPa = {
             {
               question: 'ਕੀ ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ ZANVROX ERP ਵਰਤ ਰਹੇ ਹੋ?',
               answer:
-                'ਕਾਰਜ-ਚਲਾਣ ਯੋਜਨਾ ਵਿੱਚ ਉਸ ERP ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਦੁਆਰਾ ਕਵਰ ਕੀਤੇ ਕਰਮਚਾਰੀਆਂ ਅਤੇ ਟਿਕਾਣਿਆਂ ਲਈ ZANVROX Workforce ਸ਼ਾਮਲ ਹੈ। ਕਾਰੋਬਾਰ ਯੋਗ ਸੁਤੰਤਰ Workforce ਯੋਜਨਾ ਤੇ 50% ਛੋਟ ਦਾ ਹੱਕਦਾਰ ਹੈ। ਵੇਰਵਿਆਂ ਲਈ ERP ਕੀਮਤਾਂ ਵੇਖੋ।',
+                'ਵਿੱਤ / ਕਾਰੋਬਾਰ — Workforce ਵੱਖਰੇ ਤੌਰ ’ਤੇ ਖਰੀਦੋ। ਕਾਰਜ-ਚਲਾਣ — ਇੱਕ ਥਾਂ ’ਤੇ 25 ਕਰਮਚਾਰੀਆਂ ਤੱਕ ਲਈ Workforce ਸ਼ਾਮਲ ਹੈ। ਵੱਡੀ ਸੰਸਥਾ — ਇਕਰਾਰਨਾਮੇ ਅਨੁਸਾਰ Workforce ਸ਼ਾਮਲ ਹੈ।',
             },
           ],
         },
@@ -1065,16 +1065,14 @@ const siteContentPa = {
             monthly: {
               kind: 'fixed',
               amount: 99,
-              badge: "Workforce 'ਤੇ 50% ਛੋਟ",
               note: '24h ਜਵਾਬ ਵਾਲੀ ਤਰਜੀਹੀ ਈਮੇਲ ਸਹਾਇਤਾ ਸ਼ਾਮਲ ਹੈ।',
             },
             annual: {
               kind: 'fixed',
               amount: 99,
-              badge: "Workforce 'ਤੇ 50% ਛੋਟ",
               note: 'ਮੂਲ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਲਈ ਸਾਲਾਨਾ CAD 990 ਬਿਲ ਹੁੰਦਾ ਹੈ।',
               secondaryNote:
-                "ਕਾਰੋਬਾਰ ERP ਗਾਹਕਾਂ ਨੂੰ ਆਪਣੇ ਯੋਗ Workforce ਵੱਖਰੀ ਯੋਜਨਾ 'ਤੇ 50% ਛੋਟ ਮਿਲਦੀ ਹੈ।",
+                'Workforce ਵੱਖਰੇ ਤੌਰ ’ਤੇ ਖਰੀਦੋ।',
             },
             included: [
               'ਵਿੱਤ ਦੀ ਹਰ ਚੀਜ਼',
@@ -1084,7 +1082,6 @@ const siteContentPa = {
               'ਸਥਾਨ',
               'ਕਾਰਜਕਾਰੀ ਡੈਸ਼ਬੋਰਡ',
               'ਮਿਆਰੀ ਕਾਰਜਕਾਰੀ ਪ੍ਰਬੰਧਨ',
-              "ZANVROX Workforce 'ਤੇ 50% ਛੋਟ (ਵੱਖਰੀ ਯੋਜਨਾ)",
               'ਤਰਜੀਹੀ ਈਮੇਲ ਸਹਾਇਤਾ (24h)',
             ],
             ctaLabel: 'ਕਾਰੋਬਾਰ ਵੇਖੋ',
@@ -1107,7 +1104,7 @@ const siteContentPa = {
               badge: 'Workforce ਸ਼ਾਮਲ',
               note: 'ਮੂਲ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਲਈ ਸਾਲਾਨਾ CAD 1,890 ਬਿਲ ਹੁੰਦਾ ਹੈ।',
               secondaryNote:
-                'ਤੁਹਾਡੀ ERP ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰਮਚਾਰੀਆਂ ਅਤੇ ਸਥਾਨਾਂ ਲਈ ZANVROX Workforce ਸ਼ਾਮਲ ਹੈ।',
+                'ਇੱਕ ਥਾਂ ’ਤੇ 25 ਕਰਮਚਾਰੀਆਂ ਤੱਕ ਲਈ Workforce ਸ਼ਾਮਲ ਹੈ।',
             },
             included: [
               'ਕਾਰੋਬਾਰ ਦੀ ਹਰ ਚੀਜ਼',
@@ -1169,7 +1166,7 @@ const siteContentPa = {
             { label: 'ਮਨਜ਼ੂਰੀਆਂ ਅਤੇ ਨਿਯੰਤਰਣ-ਪ੍ਰਬੰਧ', values: [false, true, true, true] },
             { label: 'ਕਈ ਸਥਾਨਾਂ ਦਾ ਲਾਗੂਕਰਨ', values: [false, false, true, true] },
             { label: 'ਜੁੜਾਅ', values: [false, false, false, true] },
-            { label: 'ZANVROX Workforce', values: ['ਵਾਧੂ ਸੇਵਾ', '50% ਛੋਟ', 'ਸ਼ਾਮਲ', 'ਲੋੜ ਅਨੁਸਾਰ'] },
+            { label: 'ZANVROX Workforce', values: ['ਵੱਖਰਾ', 'ਵੱਖਰਾ', 'ਇੱਕ ਥਾਂ ’ਤੇ 25 ਕਰਮਚਾਰੀਆਂ ਤੱਕ ਲਈ Workforce ਸ਼ਾਮਲ ਹੈ।', 'ਇਕਰਾਰਨਾਮੇ ਅਨੁਸਾਰ Workforce ਸ਼ਾਮਲ ਹੈ।'] },
             {
               label: 'ਸਹਾਇਤਾ ਪੱਧਰ',
               values: ['ਈਮੇਲ / 48h', 'ਤਰਜੀਹੀ ਈਮੇਲ / 24h', 'ਤਰਜੀਹੀ ਈਮੇਲ / 24h', 'ਸਿੱਧੀ ਲਾਈਨ'],
@@ -1257,7 +1254,7 @@ const siteContentPa = {
           {
             question: 'ਕੀ ERP ਯੋਜਨਾਵਾਂ ਵਿੱਚ Workforce ਸ਼ਾਮਲ ਹੈ?',
             answer:
-              "ਕਾਰਜ-ਚਲਾਣ ਵਿੱਚ ਉਸ ERP ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਦੇ ਕਰਮਚਾਰੀਆਂ ਅਤੇ ਸਥਾਨਾਂ ਲਈ ZANVROX Workforce ਸ਼ਾਮਲ ਹੈ। ਕਾਰੋਬਾਰ ਵਿੱਚ Workforce ਸ਼ਾਮਲ ਨਹੀਂ ਪਰ ਯੋਗ Workforce ਵੱਖਰੀ ਯੋਜਨਾ 'ਤੇ 50% ਛੋਟ ਮਿਲਦੀ ਹੈ। ਵਿੱਤ ਵਿੱਚ Workforce ਸ਼ਾਮਲ ਨਹੀਂ ਹੈ।",
+              'ਵਿੱਤ / ਕਾਰੋਬਾਰ — Workforce ਵੱਖਰੇ ਤੌਰ ’ਤੇ ਖਰੀਦੋ। ਕਾਰਜ-ਚਲਾਣ — ਇੱਕ ਥਾਂ ’ਤੇ 25 ਕਰਮਚਾਰੀਆਂ ਤੱਕ ਲਈ Workforce ਸ਼ਾਮਲ ਹੈ। ਵੱਡੀ ਸੰਸਥਾ — ਇਕਰਾਰਨਾਮੇ ਅਨੁਸਾਰ Workforce ਸ਼ਾਮਲ ਹੈ।',
           },
           {
             question: 'ਕੀ ਮੈਂ ERP ਤੋਂ ਬਿਨਾਂ Workforce ਖਰੀਦ ਸਕਦਾ ਹਾਂ?',

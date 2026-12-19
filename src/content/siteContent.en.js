@@ -313,7 +313,7 @@ const siteContentEn = {
           },
           {
             name: 'Business',
-            body: 'Priority email support, 24h response, 50% off Workforce standalone.',
+            body: 'Priority email support, 24h response.',
           },
           {
             name: 'Operations',
@@ -803,7 +803,7 @@ const siteContentEn = {
         cta: { label: 'View Workforce pricing', path: '/workforce/pricing' },
       },
       differenceNote:
-        'ZANVROX ERP and ZANVROX Workforce are sold and priced independently. Eligible ERP plans include a Workforce discount or inclusion — see ERP pricing for bundle details.',
+        'Finance / Business — Workforce is sold separately. Operations — Includes Workforce for up to 25 employees at one location. Enterprise — Workforce included as agreed in your contract.',
     },
     pricing: {
       heroTitle: 'Simple pricing. Start with what you need.',
@@ -828,11 +828,11 @@ const siteContentEn = {
       bundleOffers: {
         operationsIncluded: {
           title: 'Operations includes ZANVROX Workforce',
-          body: 'ZANVROX Workforce included for the employees and locations covered by your ERP subscription. No separate Workforce fee for that scope.',
+          body: 'Includes Workforce for up to 25 employees at one location.',
         },
-        businessDiscount: {
-          title: '50% off Workforce with Business',
-          body: 'Business ERP customers receive 50% off their eligible ZANVROX Workforce standalone plan.',
+        businessStandalone: {
+          title: 'Business · Workforce',
+          body: 'Workforce is sold separately.',
         },
         financeStandalone: {
           title: 'Finance and Workforce, independently',
@@ -1008,7 +1008,7 @@ const siteContentEn = {
             {
               question: 'Already using ZANVROX ERP?',
               answer:
-                'Operations includes ZANVROX Workforce for the employees and locations covered by that ERP subscription. Business qualifies for 50% off an eligible Workforce standalone plan. See ERP pricing for details.',
+                'Finance / Business — Workforce is sold separately. Operations — Includes Workforce for up to 25 employees at one location. Enterprise — Workforce included as agreed in your contract.',
             },
           ],
         },
@@ -1080,16 +1080,14 @@ const siteContentEn = {
             monthly: {
               kind: 'fixed',
               amount: 99,
-              badge: '50% off Workforce',
               note: 'Includes priority email support with 24h response.',
             },
             annual: {
               kind: 'fixed',
               amount: 99,
-              badge: '50% off Workforce',
               note: 'Billed annually at CAD 990 for the base subscription.',
               secondaryNote:
-                'Business ERP customers receive 50% off their eligible Workforce standalone plan.',
+                'Workforce is sold separately.',
             },
             included: [
               'Everything in Finance',
@@ -1099,7 +1097,6 @@ const siteContentEn = {
               'Locations',
               'Operational dashboards',
               'Standard operational management',
-              '50% off ZANVROX Workforce (standalone plan)',
               'Priority email support (24h)',
             ],
             ctaLabel: 'Review Business',
@@ -1122,7 +1119,7 @@ const siteContentEn = {
               badge: 'Workforce included',
               note: 'Billed annually at CAD 1,890 for the base subscription.',
               secondaryNote:
-                'ZANVROX Workforce included for the employees and locations covered by your ERP subscription.',
+                'Includes Workforce for up to 25 employees at one location.',
             },
             included: [
               'Everything in Business',
@@ -1184,7 +1181,7 @@ const siteContentEn = {
             { label: 'Approvals and governance', values: [false, true, true, true] },
             { label: 'Multi-location rollout', values: [false, false, true, true] },
             { label: 'Integrations', values: [false, false, false, true] },
-            { label: 'ZANVROX Workforce', values: ['Add-on', '50% off', 'Included', 'Custom'] },
+            { label: 'ZANVROX Workforce', values: ['Separate', 'Separate', 'Includes Workforce for up to 25 employees at one location.', 'Workforce included as agreed in your contract.'] },
             {
               label: 'Support tier',
               values: [
@@ -1274,7 +1271,7 @@ const siteContentEn = {
           {
             question: 'Is Workforce included in the ERP plans?',
             answer:
-              'Operations includes ZANVROX Workforce for the employees and locations covered by that ERP subscription. Business does not include Workforce but qualifies for 50% off an eligible Workforce standalone plan. Finance does not include Workforce.',
+              'Finance / Business — Workforce is sold separately. Operations — Includes Workforce for up to 25 employees at one location. Enterprise — Workforce included as agreed in your contract.',
           },
           {
             question: 'Can I buy Workforce without the ERP?',

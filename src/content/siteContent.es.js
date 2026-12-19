@@ -550,7 +550,7 @@ const siteContentEs = {
         cta: { label: 'Ver precios de Workforce', path: '/workforce/pricing' },
       },
       differenceNote:
-        'ZANVROX ERP y ZANVROX Workforce se venden y cobran de forma independiente. Los planes ERP elegibles incluyen un descuento o inclusión de Workforce — consulta los precios de ERP para ver el detalle de los paquetes.',
+        'Finance / Business — Workforce se contrata por separado. Operations — Incluye Workforce para hasta 25 empleados en una ubicación. Enterprise — Workforce incluido según contrato.',
     },
     pricing: {
       heroTitle: 'Precios sencillos. Empieza por lo que necesitas.',
@@ -575,11 +575,11 @@ const siteContentEs = {
       bundleOffers: {
         operationsIncluded: {
           title: 'Operaciones incluye ZANVROX Workforce',
-          body: 'ZANVROX Workforce incluido para los empleados y ubicaciones cubiertos por tu suscripción ERP. Sin coste adicional de Workforce para ese alcance.',
+          body: 'Incluye Workforce para hasta 25 empleados en una ubicación.',
         },
-        businessDiscount: {
-          title: '50% de descuento en Workforce con Negocio',
-          body: 'Los clientes de ERP Negocio reciben un 50% de descuento en su plan independiente elegible de ZANVROX Workforce.',
+        businessStandalone: {
+          title: 'Business · Workforce',
+          body: 'Workforce se contrata por separado.',
         },
         financeStandalone: {
           title: 'Finanzas y Workforce, de forma independiente',
@@ -756,7 +756,7 @@ const siteContentEs = {
             {
               question: '¿Ya usas ZANVROX ERP?',
               answer:
-                'Operations incluye ZANVROX Workforce para los empleados y locales cubiertos por esa suscripción ERP. Business da derecho a un 50% de descuento en un plan Workforce independiente elegible. Consulta los precios de ERP para más detalle.',
+                'Finance / Business — Workforce se contrata por separado. Operations — Incluye Workforce para hasta 25 empleados en una ubicación. Enterprise — Workforce incluido según contrato.',
             },
           ],
         },
@@ -830,16 +830,14 @@ const siteContentEs = {
             monthly: {
               kind: 'fixed',
               amount: 99,
-              badge: '50% de descuento en Workforce',
               note: 'Incluye soporte prioritario por correo con respuesta en 24 h.',
             },
             annual: {
               kind: 'fixed',
               amount: 99,
-              badge: '50% de descuento en Workforce',
               note: 'Facturado anualmente a CAD 990 por la suscripción base.',
               secondaryNote:
-                'Los clientes de ERP Negocio reciben un 50% de descuento en su plan independiente elegible de Workforce.',
+                'Workforce se contrata por separado.',
             },
             included: [
               'Todo lo incluido en Finanzas',
@@ -849,7 +847,6 @@ const siteContentEs = {
               'Ubicaciones',
               'Paneles operativos',
               'Gestión operativa estándar',
-              '50% de descuento en ZANVROX Workforce (plan independiente)',
               'Soporte prioritario por correo (24 h)',
             ],
             ctaLabel: 'Revisar Negocio',
@@ -873,7 +870,7 @@ const siteContentEs = {
               badge: 'Workforce incluido',
               note: 'Facturado anualmente a CAD 1,890 por la suscripción base.',
               secondaryNote:
-                'ZANVROX Workforce incluido para los empleados y ubicaciones cubiertos por tu suscripción ERP.',
+                'Incluye Workforce para hasta 25 empleados en una ubicación.',
             },
             included: [
               'Todo lo incluido en Negocio',
@@ -937,7 +934,7 @@ const siteContentEs = {
             { label: 'Integraciones', values: [false, false, false, true] },
             {
               label: 'ZANVROX Workforce',
-              values: ['Complemento', '50% de descuento', 'Incluido', 'Personalizado'],
+              values: ['Por separado', 'Por separado', 'Incluye Workforce para hasta 25 empleados en una ubicación.', 'Workforce incluido según contrato.'],
             },
             {
               label: 'Nivel de soporte',
@@ -1036,7 +1033,7 @@ const siteContentEs = {
           {
             question: '¿Workforce está incluido en los planes ERP?',
             answer:
-              'Operaciones incluye ZANVROX Workforce para los empleados y ubicaciones cubiertos por esa suscripción ERP. Negocio no incluye Workforce, pero califica para un 50% de descuento en un plan independiente elegible de Workforce. Finanzas no incluye Workforce.',
+              'Finance / Business — Workforce se contrata por separado. Operations — Incluye Workforce para hasta 25 empleados en una ubicación. Enterprise — Workforce incluido según contrato.',
           },
           {
             question: '¿Puedo comprar Workforce sin el ERP?',

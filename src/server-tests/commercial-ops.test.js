@@ -123,6 +123,16 @@ describe('POST /api/demo-access', () => {
     spy.mockRestore();
   });
 
+  test('only ERP can request demo provisioning', async () => {
+    const runtime = resolveDemoRuntime({ QUOTE_LOCAL_MODE: '1' });
+    expect(runtime.config.allowedOrigins).toContain('https://erp.zanvrox.com');
+    for (const product of ['workforce', 'both']) {
+      const res = mockRes();
+      await createDemoAccessHandler(() => runtime)(req({ action: 'request', request: { product } }), res);
+      expect(res.body.fieldErrors.product).toBe('context');
+    }
+  });
+
   test('rejects foreign origins, wrong methods and unknown actions', async () => {
     const runtime = resolveDemoRuntime({ QUOTE_LOCAL_MODE: '1' });
     const handler = createDemoAccessHandler(() => runtime);

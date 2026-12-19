@@ -36,10 +36,14 @@ describe('pricing amounts', () => {
     expect(operations.included).toContain('ZANVROX Workforce included');
   });
 
-  test('ERP Business shows a 50% off Workforce badge', () => {
-    const business = findTier(erpTiers, 'business');
-    expect(business.monthly.badge).toBe('50% off Workforce');
-    expect(business.included).toContain('50% off ZANVROX Workforce (standalone plan)');
+  test('Workforce is separate for Finance and Business and capped for Operations', () => {
+    for (const slug of ['finance', 'business']) {
+      const tier = findTier(erpTiers, slug);
+      expect(tier.workforceDiscountPercent).toBe(0);
+      expect(tier.workforceRule).toBe('standalone_standard_price');
+      expect(tier.included.join(' ')).not.toMatch(/workforce/i);
+    }
+    expect(findTier(erpTiers, 'operations')).toMatchObject({ workforceEmployeeLimit: 25, workforceLocationLimit: 1 });
   });
 
   test('ERP Enterprise stays a custom-priced plan, not a fourth standard tier', () => {
@@ -123,7 +127,7 @@ describe('pricing amounts', () => {
     const bundleText = JSON.stringify(pricing.bundleOffers);
     expect(bundleText).not.toMatch(/finance[^.]*25%\s*off/i);
     expect(bundleText).not.toMatch(/unlimited workforce/i);
-    expect(bundleText).toMatch(/50% off/i);
-    expect(bundleText).toMatch(/included for the employees and locations/i);
+    expect(bundleText).not.toMatch(/50% off/i);
+    expect(bundleText).toMatch(/25 employees at one location/i);
   });
 });

@@ -872,7 +872,7 @@ const siteContentTl = {
         cta: { label: 'Tingnan ang presyo ng Workforce', path: '/workforce/pricing' },
       },
       differenceNote:
-        'Hiwalay na ibinebenta at pinepresyuhan ang ZANVROX ERP at ZANVROX Workforce. Ang mga karapat-dapat na plano ng ERP ay may diskuwento o kasamang Workforce — tingnan ang presyo ng ERP para sa detalye.',
+        'Pundasyong Pinansyal / Negosyo — Hiwalay ang bayad sa Workforce. Operasyon — Kasama ang Workforce para sa hanggang 25 empleyado sa isang lokasyon. Pasadya — Kasama ang Workforce ayon sa kontrata.',
     },
     pricing: {
       ...base.pages.pricing,
@@ -898,11 +898,11 @@ const siteContentTl = {
       bundleOffers: {
         operationsIncluded: {
           title: 'Kasama sa Operasyon ang ZANVROX Workforce',
-          body: 'Kasama ang ZANVROX Workforce para sa mga empleyado at lokasyong saklaw ng iyong subscription sa ERP. Walang hiwalay na bayad sa Workforce para sa saklaw na iyon.',
+          body: 'Kasama ang Workforce para sa hanggang 25 empleyado sa isang lokasyon.',
         },
-        businessDiscount: {
-          title: '50% diskuwento sa Workforce kapag may Negosyo',
-          body: 'Ang mga kliyente ng Negosyo sa ERP ay may 50% diskuwento sa kanilang karapat-dapat na hiwalay na plano ng ZANVROX Workforce.',
+        businessStandalone: {
+          title: 'Negosyo · Workforce',
+          body: 'Hiwalay ang bayad sa Workforce.',
         },
         financeStandalone: {
           title: 'Pundasyong Pinansyal at Workforce, hiwalay',
@@ -1080,7 +1080,7 @@ const siteContentTl = {
             {
               question: 'Gumagamit ka na ba ng ZANVROX ERP?',
               answer:
-                'Kasama sa Operasyon ang ZANVROX Workforce para sa mga empleyado at lokasyong saklaw ng subscription na iyon sa ERP. Karapat-dapat ang Negosyo sa 50% diskuwento sa hiwalay na plano ng Workforce. Tingnan ang presyo ng ERP para sa detalye.',
+                'Pundasyong Pinansyal / Negosyo — Hiwalay ang bayad sa Workforce. Operasyon — Kasama ang Workforce para sa hanggang 25 empleyado sa isang lokasyon. Pasadya — Kasama ang Workforce ayon sa kontrata.',
             },
           ],
         },
@@ -1154,16 +1154,14 @@ const siteContentTl = {
             monthly: {
               kind: 'fixed',
               amount: 99,
-              badge: '50% diskuwento sa Workforce',
               note: 'Kasama ang pangunahing tulong sa elektronikong liham na may tugon sa 24h.',
             },
             annual: {
               kind: 'fixed',
               amount: 99,
-              badge: '50% diskuwento sa Workforce',
               note: 'Sinisingil taun-taon sa CAD 990 para sa batayang subscription.',
               secondaryNote:
-                'May 50% diskuwento ang mga kliyente ng Negosyo sa ERP sa kanilang karapat-dapat na hiwalay na plano ng Workforce.',
+                'Hiwalay ang bayad sa Workforce.',
             },
             included: [
               'Lahat ng nasa Pundasyong Pinansyal',
@@ -1173,7 +1171,6 @@ const siteContentTl = {
               'Mga lokasyon',
               'Mga dashboard ng operasyon',
               'Karaniwang pamamahala ng operasyon',
-              '50% diskuwento sa ZANVROX Workforce (hiwalay na plano)',
               'Pangunahing tulong sa elektronikong liham (24h)',
             ],
             ctaLabel: 'Suriin ang Negosyo',
@@ -1197,7 +1194,7 @@ const siteContentTl = {
               badge: 'Kasama ang Workforce',
               note: 'Sinisingil taun-taon sa CAD 1,890 para sa batayang subscription.',
               secondaryNote:
-                'Kasama ang ZANVROX Workforce para sa mga empleyado at lokasyong saklaw ng iyong subscription sa ERP.',
+                'Kasama ang Workforce para sa hanggang 25 empleyado sa isang lokasyon.',
             },
             included: [
               'Lahat ng nasa Negosyo',
@@ -1261,7 +1258,7 @@ const siteContentTl = {
             { label: 'Pagsasama', values: [false, false, false, true] },
             {
               label: 'ZANVROX Workforce',
-              values: ['Dagdag', '50% diskuwento', 'Kasama', 'Pasadya'],
+              values: ['Hiwalay', 'Hiwalay', 'Kasama ang Workforce para sa hanggang 25 empleyado sa isang lokasyon.', 'Kasama ang Workforce ayon sa kontrata.'],
             },
             {
               label: 'Antas ng tulong',
@@ -1363,7 +1360,7 @@ const siteContentTl = {
           {
             question: 'Kasama ba ang Workforce sa mga plano ng ERP?',
             answer:
-              'Kasama ang ZANVROX Workforce sa Operasyon para sa mga empleyado at lokasyong saklaw ng subscription na iyon sa ERP. Hindi kasama ang Workforce sa Negosyo ngunit karapat-dapat ito sa 50% diskuwento sa isang karapat-dapat na hiwalay na plano ng Workforce. Hindi kasama ang Workforce sa Pundasyong Pinansyal.',
+              'Pundasyong Pinansyal / Negosyo — Hiwalay ang bayad sa Workforce. Operasyon — Kasama ang Workforce para sa hanggang 25 empleyado sa isang lokasyon. Pasadya — Kasama ang Workforce ayon sa kontrata.',
           },
           {
             question: 'Maaari ko bang bilhin ang Workforce nang walang ERP?',

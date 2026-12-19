@@ -1,12 +1,12 @@
 import { guidedDemo } from '../../commercial/billingCopy';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { useProductCopy, PRODUCT_LOGOS } from '../../commercial/copy';
-import { PRODUCT_SITES } from '../config';
+import { DEMO_ACCESS_LIVE, PRODUCT_SITES } from '../config';
 import { ERP_SHOTS, WORKFORCE_SHOTS } from '../data/portfolio';
 import { MANAGED_FROM_MONTHLY, STUDIO_PRICING } from '../data/studioPricing';
 import { format } from '../i18n';
 import { ErpGallery, WorkforceGallery } from './Gallery';
-import { QuoteForm } from './Forms';
+import { QuoteForm, TrialForm } from './Forms';
 import { SiteLink } from './CorporateChrome';
 import StoreButtons from '../../commercial/StoreButtons';
 
@@ -168,6 +168,7 @@ export function Products({ copy }) {
               <span className="tag">{it.tag}</span>
               <div className="product-heading"><img src={PRODUCT_LOGOS[it.key]} alt="" width="64" height="64"/><h3>{it.name}</h3></div>
               <p>{it.body}</p>
+              {it.key === 'workforce' && <StoreButtons language={language} compact />}
               <span className="product-status">{it.development ? c.inDevelopment.status : ""}</span><SiteLink className="product-link" href={PRODUCT_SITES[it.key]}>{c.ui.exploreProduct}</SiteLink>
             </article>
           ))}
@@ -179,6 +180,7 @@ export function Products({ copy }) {
 
 export function Work({ copy, language }) {
   const w = copy.work;
+  const t = copy.trial;
   return (
     <section className="section" id="work">
       <div className="wrap">
@@ -220,9 +222,9 @@ export function Work({ copy, language }) {
                 <p>{w.erpBody2}</p>
               </div>
               <div className="wf-actions">
-                <SiteLink className="btn" href={`${PRODUCT_SITES.erp}#trial`}>
-                  {guidedDemo(language)}
-                </SiteLink>
+                <a className="btn" href="#trial">
+                  {DEMO_ACCESS_LIVE ? w.erpCta : guidedDemo(language)}
+                </a>
                 <SiteLink href={PRODUCT_SITES.erp} className="wf-site">
                   {w.erpSite}
                 </SiteLink>
@@ -231,6 +233,15 @@ export function Work({ copy, language }) {
             <ErpGallery shots={ERP_SHOTS} labels={w.erpShots} brand="ZANVROX ERP" dialogCopy={w.dialog} />
             <p className="wf-note">{w.erpNote}</p>
           </article>
+        </div>
+
+        <div className="wf-request" id="trial">
+          <div>
+            <span className="eyebrow">{DEMO_ACCESS_LIVE ? t.eyebrow : 'ZANVROX'}</span>
+            <h3>{DEMO_ACCESS_LIVE ? t.title : guidedDemo(language)}</h3>
+            {DEMO_ACCESS_LIVE && <p>{t.body}</p>}
+          </div>
+          <TrialForm copy={copy} language={language} product="ERP" tourHref="#erp-portfolio" />
         </div>
       </div>
     </section>

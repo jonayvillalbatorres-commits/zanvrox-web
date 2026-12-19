@@ -46,6 +46,8 @@ const withErpFacts = (tier) => {
       freeMonths: COMMERCIAL_POLICIES.erp.annualFreeMonths,
     },
     workforceRule: plan.workforceRule,
+    workforceEmployeeLimit: plan.workforceEmployeeLimit,
+    workforceLocationLimit: plan.workforceLocationLimit,
     workforceDiscountPercent: plan.workforceDiscountPercent,
   };
 };
@@ -64,7 +66,7 @@ export const applyCanonicalCommercialFacts = (content) => {
     );
     normalizedSupportTiers.splice(financeIndex + 1, 0, {
       name: ERP_PLANS.business.name,
-      body: 'Priority email support, 24h response, and 50% off eligible Workforce standalone.',
+      body: 'Priority email support, 24h response.',
     });
   }
 

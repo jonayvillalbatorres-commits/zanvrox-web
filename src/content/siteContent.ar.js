@@ -763,7 +763,7 @@ const siteContentAr = {
         cta: { label: 'عرض أسعار Workforce', path: '/workforce/pricing' },
       },
       differenceNote:
-        'يُباع ZANVROX ERP وZANVROX Workforce وتُحدد أسعارهما بشكل مستقل. تشمل خطط ERP المؤهلة خصمًا أو شمولًا لـ Workforce — راجع أسعار ERP للاطلاع على تفاصيل العروض المجمعة.',
+        'Finance / Business — يتطلب Workforce اشتراكًا منفصلًا. Operations — يشمل Workforce لما يصل إلى 25 موظفًا في موقع واحد. Enterprise — يشمل Workforce حسب العقد.',
     },
     pricing: {
       heroTitle: 'أسعار بسيطة. ابدأ بما تحتاجه.',
@@ -787,11 +787,11 @@ const siteContentAr = {
       bundleOffers: {
         operationsIncluded: {
           title: 'يشمل Operations ZANVROX Workforce',
-          body: 'ZANVROX Workforce مشمول للموظفين والمواقع المغطاة باشتراك ERP الخاص بك. لا رسوم Workforce منفصلة لهذا النطاق.',
+          body: 'يشمل Workforce لما يصل إلى 25 موظفًا في موقع واحد.',
         },
-        businessDiscount: {
-          title: 'خصم 50% على Workforce مع Business',
-          body: 'يحصل عملاء Business ERP على خصم 50% على خطة ZANVROX Workforce المستقلة المؤهلة.',
+        businessStandalone: {
+          title: 'Business · Workforce',
+          body: 'يتطلب Workforce اشتراكًا منفصلًا.',
         },
         financeStandalone: {
           title: 'Finance وWorkforce، بشكل مستقل',
@@ -962,7 +962,7 @@ const siteContentAr = {
             {
               question: 'هل تستخدم ZANVROX ERP بالفعل؟',
               answer:
-                'تشمل خطة Operations ZANVROX Workforce للموظفين والمواقع المشمولة بذلك الاشتراك في ERP. تحصل خطة Business على خصم 50% على خطة Workforce المستقلة المؤهلة. راجع أسعار ERP لمزيد من التفاصيل.',
+                'Finance / Business — يتطلب Workforce اشتراكًا منفصلًا. Operations — يشمل Workforce لما يصل إلى 25 موظفًا في موقع واحد. Enterprise — يشمل Workforce حسب العقد.',
             },
           ],
         },
@@ -1031,16 +1031,14 @@ const siteContentAr = {
             monthly: {
               kind: 'fixed',
               amount: 99,
-              badge: 'خصم 50% على Workforce',
               note: 'يشمل دعم بريد إلكتروني ذا أولوية باستجابة خلال 24 ساعة.',
             },
             annual: {
               kind: 'fixed',
               amount: 99,
-              badge: 'خصم 50% على Workforce',
               note: 'يفوتر سنويا بقيمة CAD 990 للاشتراك الأساسي.',
               secondaryNote:
-                'يحصل عملاء Business ERP على خصم 50% على خطة Workforce المستقلة المؤهلة.',
+                'يتطلب Workforce اشتراكًا منفصلًا.',
             },
             included: [
               'كل ما في Finance',
@@ -1050,7 +1048,6 @@ const siteContentAr = {
               'المواقع',
               'لوحات المعلومات التشغيلية',
               'إدارة تشغيلية قياسية',
-              'خصم 50% على ZANVROX Workforce (خطة مستقلة)',
               'دعم بريد إلكتروني أولوية (24 ساعة)',
             ],
             ctaLabel: 'مراجعة Business',
@@ -1073,7 +1070,7 @@ const siteContentAr = {
               badge: 'Workforce مشمول',
               note: 'يفوتر سنويا بقيمة CAD 1,890 للاشتراك الأساسي.',
               secondaryNote:
-                'ZANVROX Workforce مشمول للموظفين والمواقع المغطاة باشتراك ERP الخاص بك.',
+                'يشمل Workforce لما يصل إلى 25 موظفًا في موقع واحد.',
             },
             included: [
               'كل ما في Business',
@@ -1135,7 +1132,7 @@ const siteContentAr = {
             { label: 'الموافقات والحوكمة', values: [false, true, true, true] },
             { label: 'Rollout متعدد المواقع', values: [false, false, true, true] },
             { label: 'التكاملات', values: [false, false, false, true] },
-            { label: 'ZANVROX Workforce', values: ['إضافة', 'خصم 50%', 'مشمول', 'مخصص'] },
+            { label: 'ZANVROX Workforce', values: ['منفصل', 'منفصل', 'يشمل Workforce لما يصل إلى 25 موظفًا في موقع واحد.', 'يشمل Workforce حسب العقد.'] },
             {
               label: 'مستوى الدعم',
               values: [
@@ -1225,7 +1222,7 @@ const siteContentAr = {
           {
             question: 'هل Workforce مشمول في خطط ERP؟',
             answer:
-              'يشمل Operations ZANVROX Workforce للموظفين والمواقع المغطاة بذلك الاشتراك في ERP. لا يشمل Business خطة Workforce لكنه مؤهل لخصم 50% على خطة Workforce المستقلة. لا يشمل Finance خطة Workforce.',
+              'Finance / Business — يتطلب Workforce اشتراكًا منفصلًا. Operations — يشمل Workforce لما يصل إلى 25 موظفًا في موقع واحد. Enterprise — يشمل Workforce حسب العقد.',
           },
           {
             question: 'هل يمكنني شراء Workforce دون ERP؟',
