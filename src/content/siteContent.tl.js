@@ -1994,9 +1994,10 @@ const siteContentTl = {
     legal: {
       privacy: {
         title: 'Patakaran sa Pagkapribado',
-        updated: 'Disyembre 15, 2026',
+        updated: 'Disyembre 19, 2026',
         updatedLabel: 'Huling in-update',
         paragraphs: [
+          'Para sa mga tanong o reklamo, sumulat sa opisyal ng pagkapribado ng ZANVROX Technologies Inc. sa support@zanvrox.com. Maaaring iproseso ng ilang provider ang datos sa labas ng Canada, kabilang ang Estados Unidos. Kung hindi pa rin malutas ang isyu, kumonsulta sa kinauukulang ahensiya sa priv.gc.ca o, sa Québec, sa cai.gouv.qc.ca.',
           'Ipinapaliwanag ng patakarang ito kung paano pinangangasiwaan ng ZANVROX ang personal na impormasyon sa website na ito at sa mga app na ZANVROX ERP at ZANVROX Workforce (Manager at Employee, sa web, sa Android at sa iOS). Ang impormasyong inilalagay ng isang kumpanya tungkol sa sarili nitong mga tauhan ay pinangangasiwaan para sa kumpanyang iyon at ayon sa mga tagubilin nito.',
           'Kinokolekta ng ZANVROX ang impormasyon sa pakikipag-ugnayan ng negosyo na isinumite sa website na ito para sa pagsusuri ng produkto, pag-iskedyul ng pagpapakita, mga aplikasyon sa beta, at mga kahilingan para sa dokumentasyon.',
           'Pinoproseso namin ang isinumiteng datos para lamang sa layunin ng pagbebenta at pagtatasa ng produkto.',

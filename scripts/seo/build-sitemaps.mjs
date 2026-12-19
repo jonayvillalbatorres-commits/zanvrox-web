@@ -3,7 +3,7 @@
 //   node scripts/seo/build-sitemaps.mjs          write public/sitemaps/*, public/robots/*
 //   node scripts/seo/build-sitemaps.mjs --check  exit 1 if the files are stale
 // They are only used once Vercel rewrites /sitemap.xml and /robots.txt per host
-// (docs/domain-architecture.md). Until then public/sitemap.xml (also generated here: every
+// (docs/domain-architecture.md). Until then scripts/seo/single-host.xml (also generated here: every
 // indexable page on zanvrox.com with long paths) stays in use.
 // hreflang lists only the languages each page really has (pageLanguages in seoLinks.js).
 // Vyralzo and GloryLeap are in development and noindex: their sitemaps list no URL.
@@ -32,7 +32,7 @@ export function sitemapXml(site) {
   return urlset(sitemapPaths(site).map((path) => urlEntry(`${SITE_ORIGINS[site]}${path}`, product ? longPathFor(site, path) || path : path)));
 }
 
-// Pre-launch sitemap (public/sitemap.xml): one host, long paths, every indexable page.
+// Pre-launch sitemap (scripts/seo/single-host.xml): one host, long paths, every indexable page.
 export function singleHostSitemapXml() {
   const paths = ['/', ...Object.keys(PRODUCT_PATHS.erp), ...Object.keys(PRODUCT_PATHS.workforce), '/pricing', ...SHARED_PATHS];
   return urlset(paths.map((path) => urlEntry(`${SITE_ORIGINS.corporate}${path}`, path)));
@@ -42,7 +42,7 @@ export const robotsTxt = (site) =>
   `User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /demo/\n\nSitemap: ${SITE_ORIGINS[site]}/sitemap.xml\n`;
 
 const files = Object.fromEntries([
-  ['public/sitemap.xml', singleHostSitemapXml()],
+  ['scripts/seo/single-host.xml', singleHostSitemapXml()],
   ...['corporate','erp','workforce','vyralzo','gloryleap'].flatMap((site) => [
     [`public/sitemaps/${site}.xml`, sitemapXml(site)],
     [`public/robots/${site}.txt`, robotsTxt(site)],

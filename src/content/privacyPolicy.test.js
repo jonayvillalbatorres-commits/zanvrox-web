@@ -8,6 +8,9 @@ describe('privacy policy (website sections)', () => {
   test.each(LANGUAGES)('%s lists retention, providers and storage facts', async (code) => {
     const privacy = (await loadContent(code)).pages.legal.privacy;
     const text = privacy.paragraphs.join(' ');
+    expect(text).toContain('ZANVROX Technologies Inc.');
+    expect(text).toContain('priv.gc.ca');
+    expect(text).toContain('cai.gouv.qc.ca');
     expect(text).toContain('180');
     expect(text).toContain('90');
     expect(text).toMatch(/Supabase/);

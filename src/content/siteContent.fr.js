@@ -1755,9 +1755,10 @@ const siteContentFr = {
     legal: {
       privacy: {
         title: 'Politique de confidentialite',
-        updated: '15 décembre 2026',
+        updated: '19 décembre 2026',
         updatedLabel: 'Derniere mise a jour',
         paragraphs: [
+          'Pour toute question ou plainte, écrivez à la personne responsable de la protection des renseignements personnels de ZANVROX Technologies Inc. à support@zanvrox.com. Certains fournisseurs peuvent traiter des données hors du Canada, notamment aux États-Unis. Si la question demeure sans réponse, consultez l’autorité compétente sur priv.gc.ca ou, au Québec, sur cai.gouv.qc.ca.',
           'Cette politique explique comment ZANVROX traite les renseignements personnels sur ce site Web et dans les applications ZANVROX ERP et ZANVROX Workforce (Manager et Employee, sur le Web, sur Android et sur iOS). Les renseignements qu’une entreprise saisit sur son propre personnel sont traités pour le compte de cette entreprise et selon ses instructions.',
           'ZANVROX recueille les coordonnées professionnelles soumises sur ce site Web pour l’évaluation du produit, la planification de démonstrations, les candidatures au programme bêta et les demandes de documentation.',
           'Nous traitons les données soumises uniquement à des fins de vente et de qualification du produit.',

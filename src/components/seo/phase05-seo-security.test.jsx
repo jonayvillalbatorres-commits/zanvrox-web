@@ -113,10 +113,10 @@ describe('page languages', () => {
 
 describe('static SEO files', () => {
   test('robots.txt keeps API and demo links out; sitemap lists each page in the languages it has', () => {
-    const robotsTxt = read('public/robots.txt');
+    const robotsTxt = read('public/robots/corporate.txt');
     expect(robotsTxt).toMatch(/^Disallow: \/api\/$/m);
     expect(robotsTxt).toMatch(/^Disallow: \/demo\/$/m);
-    const sitemap = read('public/sitemap.xml');
+    const sitemap = read('scripts/seo/single-host.xml');
     const entry = (path) => sitemap.split('<url>').find((u) => u.includes(`<loc>https://zanvrox.com${path}</loc>`)) || '';
     const count = (path) => (entry(path).match(/hreflang="/g) || []).length;
     expect(count('/')).toBe(10); // 9 languages + x-default

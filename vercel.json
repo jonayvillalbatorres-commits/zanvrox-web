@@ -21,6 +21,126 @@
   ],
   "rewrites": [
     {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "zanvrox.com"
+        }
+      ],
+      "destination": "/sitemaps/corporate.xml"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zanvrox.com"
+        }
+      ],
+      "destination": "/sitemaps/corporate.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "zanvrox.com"
+        }
+      ],
+      "destination": "/robots/corporate.txt"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zanvrox.com"
+        }
+      ],
+      "destination": "/robots/corporate.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "erp.zanvrox.com"
+        }
+      ],
+      "destination": "/sitemaps/erp.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "erp.zanvrox.com"
+        }
+      ],
+      "destination": "/robots/erp.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "workforce.zanvrox.com"
+        }
+      ],
+      "destination": "/sitemaps/workforce.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "workforce.zanvrox.com"
+        }
+      ],
+      "destination": "/robots/workforce.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "vyralzo.zanvrox.com"
+        }
+      ],
+      "destination": "/sitemaps/vyralzo.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "vyralzo.zanvrox.com"
+        }
+      ],
+      "destination": "/robots/vyralzo.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "gloryleap.zanvrox.com"
+        }
+      ],
+      "destination": "/sitemaps/gloryleap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "gloryleap.zanvrox.com"
+        }
+      ],
+      "destination": "/robots/gloryleap.txt"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
@@ -109,6 +229,602 @@
           "value": "camera=(), geolocation=(), microphone=(), payment=(), usb=(), browsing-topics=()"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/erp/overview",
+      "has": [
+        {
+          "type": "host",
+          "value": "zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/erp/overview",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/erp/overview",
+      "has": [
+        {
+          "type": "host",
+          "value": "erp.zanvrox.com"
+        }
+      ],
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/erp/overview",
+      "has": [
+        {
+          "type": "host",
+          "value": "vyralzo.zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/erp/overview",
+      "has": [
+        {
+          "type": "host",
+          "value": "gloryleap.zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/erp/overview",
+      "has": [
+        {
+          "type": "host",
+          "value": "workforce.zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/erp",
+      "has": [
+        {
+          "type": "host",
+          "value": "zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/product",
+      "permanent": true
+    },
+    {
+      "source": "/erp",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/product",
+      "permanent": true
+    },
+    {
+      "source": "/erp",
+      "has": [
+        {
+          "type": "host",
+          "value": "erp.zanvrox.com"
+        }
+      ],
+      "destination": "/product",
+      "permanent": true
+    },
+    {
+      "source": "/erp",
+      "has": [
+        {
+          "type": "host",
+          "value": "vyralzo.zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/product",
+      "permanent": true
+    },
+    {
+      "source": "/erp",
+      "has": [
+        {
+          "type": "host",
+          "value": "gloryleap.zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/product",
+      "permanent": true
+    },
+    {
+      "source": "/erp",
+      "has": [
+        {
+          "type": "host",
+          "value": "workforce.zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/product",
+      "permanent": true
+    },
+    {
+      "source": "/erp/pricing",
+      "has": [
+        {
+          "type": "host",
+          "value": "zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/erp/pricing",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/erp/pricing",
+      "has": [
+        {
+          "type": "host",
+          "value": "erp.zanvrox.com"
+        }
+      ],
+      "destination": "/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/erp/pricing",
+      "has": [
+        {
+          "type": "host",
+          "value": "vyralzo.zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/erp/pricing",
+      "has": [
+        {
+          "type": "host",
+          "value": "gloryleap.zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/erp/pricing",
+      "has": [
+        {
+          "type": "host",
+          "value": "workforce.zanvrox.com"
+        }
+      ],
+      "destination": "https://erp.zanvrox.com/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/vyralzo",
+      "has": [
+        {
+          "type": "host",
+          "value": "zanvrox.com"
+        }
+      ],
+      "destination": "https://vyralzo.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/vyralzo",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zanvrox.com"
+        }
+      ],
+      "destination": "https://vyralzo.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/vyralzo",
+      "has": [
+        {
+          "type": "host",
+          "value": "vyralzo.zanvrox.com"
+        }
+      ],
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/vyralzo",
+      "has": [
+        {
+          "type": "host",
+          "value": "erp.zanvrox.com"
+        }
+      ],
+      "destination": "https://vyralzo.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/vyralzo",
+      "has": [
+        {
+          "type": "host",
+          "value": "gloryleap.zanvrox.com"
+        }
+      ],
+      "destination": "https://vyralzo.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/vyralzo",
+      "has": [
+        {
+          "type": "host",
+          "value": "workforce.zanvrox.com"
+        }
+      ],
+      "destination": "https://vyralzo.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/gloryleap",
+      "has": [
+        {
+          "type": "host",
+          "value": "zanvrox.com"
+        }
+      ],
+      "destination": "https://gloryleap.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/gloryleap",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zanvrox.com"
+        }
+      ],
+      "destination": "https://gloryleap.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/gloryleap",
+      "has": [
+        {
+          "type": "host",
+          "value": "gloryleap.zanvrox.com"
+        }
+      ],
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/gloryleap",
+      "has": [
+        {
+          "type": "host",
+          "value": "erp.zanvrox.com"
+        }
+      ],
+      "destination": "https://gloryleap.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/gloryleap",
+      "has": [
+        {
+          "type": "host",
+          "value": "vyralzo.zanvrox.com"
+        }
+      ],
+      "destination": "https://gloryleap.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/gloryleap",
+      "has": [
+        {
+          "type": "host",
+          "value": "workforce.zanvrox.com"
+        }
+      ],
+      "destination": "https://gloryleap.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/workforce",
+      "has": [
+        {
+          "type": "host",
+          "value": "zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/workforce",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/workforce",
+      "has": [
+        {
+          "type": "host",
+          "value": "workforce.zanvrox.com"
+        }
+      ],
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/workforce",
+      "has": [
+        {
+          "type": "host",
+          "value": "erp.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/workforce",
+      "has": [
+        {
+          "type": "host",
+          "value": "vyralzo.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/workforce",
+      "has": [
+        {
+          "type": "host",
+          "value": "gloryleap.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/restaurants",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/restaurants",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "workforce.zanvrox.com"
+        }
+      ],
+      "destination": "/restaurants",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "erp.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/restaurants",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "vyralzo.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/restaurants",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/restaurants",
+      "has": [
+        {
+          "type": "host",
+          "value": "gloryleap.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/restaurants",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/beta",
+      "has": [
+        {
+          "type": "host",
+          "value": "zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/beta",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/beta",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/beta",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/beta",
+      "has": [
+        {
+          "type": "host",
+          "value": "workforce.zanvrox.com"
+        }
+      ],
+      "destination": "/beta",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/beta",
+      "has": [
+        {
+          "type": "host",
+          "value": "erp.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/beta",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/beta",
+      "has": [
+        {
+          "type": "host",
+          "value": "vyralzo.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/beta",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/beta",
+      "has": [
+        {
+          "type": "host",
+          "value": "gloryleap.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/beta",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/pricing",
+      "has": [
+        {
+          "type": "host",
+          "value": "zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/pricing",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/pricing",
+      "has": [
+        {
+          "type": "host",
+          "value": "workforce.zanvrox.com"
+        }
+      ],
+      "destination": "/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/pricing",
+      "has": [
+        {
+          "type": "host",
+          "value": "erp.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/pricing",
+      "has": [
+        {
+          "type": "host",
+          "value": "vyralzo.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/workforce/pricing",
+      "has": [
+        {
+          "type": "host",
+          "value": "gloryleap.zanvrox.com"
+        }
+      ],
+      "destination": "https://workforce.zanvrox.com/pricing",
+      "permanent": true
     }
   ]
 }

@@ -1479,9 +1479,10 @@ const siteContentZh = {
     legal: {
       privacy: {
         title: '隐私政策',
-        updated: '2026年12月15日',
+        updated: '2026年12月19日',
         updatedLabel: '最后更新',
         paragraphs: [
+          '如有疑问或投诉，请通过 support@zanvrox.com 联系 ZANVROX Technologies Inc. 的隐私负责人。部分服务商可能在加拿大境外（包括美国）处理数据。如果问题仍未解决，请访问 priv.gc.ca 咨询相关机构，在魁北克省也可访问 cai.gouv.qc.ca。',
           '本政策说明 ZANVROX 如何在本网站以及 ZANVROX ERP 和 ZANVROX Workforce 应用（Manager 和 Employee，网页版、Android 版和 iOS 版）中处理个人信息。企业录入的关于其员工的信息，由 ZANVROX 代表该企业并按其指示处理。',
           'ZANVROX 收集通过本网站提交的企业联系信息，用于产品评估、演示安排、测试版申请和文档请求。',
           '我们仅出于销售和产品资格评估目的处理提交的数据。',

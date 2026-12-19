@@ -1,4 +1,4 @@
-public/sitemap.xml text eol=lf
+scripts/seo/single-host.xml text eol=lf
 public/sitemaps/*.xml text eol=lf
 public/robots/*.txt text eol=lf
 public/prototypes/*.html text eol=lf

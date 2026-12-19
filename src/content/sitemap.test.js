@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 
 const PUBLIC_DIR = resolve(dirname(fileURLToPath(import.meta.url)), '../../public');
-const sitemap = readFileSync(resolve(PUBLIC_DIR, 'sitemap.xml'), 'utf8');
+const sitemap = readFileSync(resolve(PUBLIC_DIR, '../scripts/seo/single-host.xml'), 'utf8');
 const vercelConfig = JSON.parse(readFileSync(resolve(PUBLIC_DIR, '../vercel.json'), 'utf8'));
 
 const REQUIRED_ROUTES = [
