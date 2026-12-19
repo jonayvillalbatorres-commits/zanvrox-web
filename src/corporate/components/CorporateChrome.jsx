@@ -4,10 +4,17 @@ import { useLanguage } from '../../contexts/LanguageContext';
 import { useLocalization } from '../useLocalization';
 import { Link } from 'react-router';
 import { LEGAL_LINKS, PRODUCT_SITES } from '../config';
+import { PRODUCT_LOGOS } from '../../commercial/copy';
 import { CORPORATE_LANGUAGES } from '../i18n';
 import { REGION_CURRENCIES } from '../../utils/localization';
 
 const LOGO = '/logo-zanvrox.png';
+const FOOTER_PRODUCTS = [
+  ['erp', 'ZANVROX ERP'],
+  ['workforce', 'ZANVROX Workforce'],
+  ['vyralzo', 'Vyralzo'],
+  ['gloryleap', 'GloryLeap'],
+];
 
 export function SiteLink({ href, children, ...rest }) {
   const { language, automaticLanguage } = useLanguage();
@@ -130,10 +137,14 @@ export function CorporateFooter({ product, copy, language, region, onRegionChang
           </div>
         </div>
         <div className="footlegal">
-          <SiteLink href={PRODUCT_SITES.erp}>ZANVROX ERP</SiteLink>
-          <SiteLink href={PRODUCT_SITES.workforce}>ZANVROX Workforce</SiteLink>
-          <SiteLink href={PRODUCT_SITES.vyralzo}>Vyralzo</SiteLink>
-          <SiteLink href={PRODUCT_SITES.gloryleap}>GloryLeap</SiteLink>
+          <div className="footer-products">
+            {FOOTER_PRODUCTS.map(([key, name]) => (
+              <SiteLink key={key} href={PRODUCT_SITES[key]}>
+                <span>{name}</span>
+                <img src={PRODUCT_LOGOS[key]} alt="" width="52" height="52" loading="lazy" />
+              </SiteLink>
+            ))}
+          </div>
           {LEGAL_LINKS.map((l) => (
             <SiteLink key={l.key} href={l.path}>
               {copy.footer.legal[l.key]}

@@ -4,6 +4,8 @@ import { MemoryRouter } from 'react-router';
 import { vi } from 'vitest';
 import { LanguageProvider } from '../contexts/LanguageContext';
 import CorporateHomePage from './CorporateHomePage';
+import { PRODUCT_LOGOS } from '../commercial/copy';
+import { PRODUCT_SITES } from './config';
 
 const renderPage = () =>
   render(
@@ -115,6 +117,16 @@ describe('ZANVROX Technologies corporate home (V7)', () => {
     const card = await screen.findByTestId('price-customErp');
     await userEvent.click(within(card).getByRole('link'));
     expect(screen.getByRole('combobox', { name: 'Project type' })).toHaveValue('Custom ERP');
+  });
+
+  test('each footer app name and its matching logo share the product link', async () => {
+    renderPage();
+    const footer = await screen.findByRole('contentinfo');
+    for (const [key, name] of Object.entries({ erp: 'ZANVROX ERP', workforce: 'ZANVROX Workforce', vyralzo: 'Vyralzo', gloryleap: 'GloryLeap' })) {
+      const link = within(footer).getByRole('link', { name });
+      expect(link.href).toContain(PRODUCT_SITES[key]);
+      expect(link.querySelector('img')).toHaveAttribute('src', PRODUCT_LOGOS[key]);
+    }
   });
 
   test('Workforce links to stores in both sections and only ERP offers a demo', async () => {

@@ -120,6 +120,14 @@
 .zx-corp .footer p { color: #8999aa; font-size: 12px; margin-top: 32px; border-top: 1px solid #ffffff19; padding-top: 20px; }
 .zx-corp .footer .footlegal { display: flex; gap: 18px; flex-wrap: wrap; font-size: 12px; margin-top: 18px; color: #8999aa; }
 .zx-corp .footer .footlegal a:hover { color: #fff; }
+.zx-corp .footer .footlegal { align-items: flex-start; }
+.zx-corp .footer-products { display: grid; grid-template-columns: repeat(4, auto); gap: 18px 24px; }
+.zx-corp .footer .footer-products a { display: grid; grid-template-rows: 1fr auto; justify-items: center; text-align: center; gap: 5px; }
+.zx-corp .footer-products span { display: grid; align-content: center; min-height: 44px; }
+.zx-corp .footer-products img { width: 52px; height: 52px; object-fit: contain; border-radius: 10px; }
+@media (max-width: 540px) {
+  .zx-corp .footer-products { width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+}
 .zx-corp .region-row { padding-block: 0 24px; }
 .zx-corp .region-row label { font-size: .8rem; margin-inline-end: 6px; }
 .zx-corp .region-row select { background: transparent; color: inherit; border: 1px solid #78899a; border-radius: 6px; padding: 6px; max-width: 240px; }
