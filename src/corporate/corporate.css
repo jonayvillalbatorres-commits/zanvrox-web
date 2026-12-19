@@ -121,7 +121,7 @@
 .zx-corp .footer .footlegal { display: flex; gap: 18px; flex-wrap: wrap; font-size: 12px; margin-top: 18px; color: #8999aa; }
 .zx-corp .footer .footlegal a:hover { color: #fff; }
 .zx-corp .footer .footlegal { align-items: flex-start; }
-.zx-corp .footer-products { display: grid; grid-template-columns: repeat(4, auto); gap: 18px 24px; }
+.zx-corp .footer-products { display: grid; width: min(100%, 552px); grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 16px; }
 .zx-corp .footer .footer-products a { display: grid; grid-template-rows: 1fr auto; justify-items: center; text-align: center; gap: 5px; }
 .zx-corp .footer-products span { display: grid; align-content: center; min-height: 44px; }
 .zx-corp .footer-products img { width: 52px; height: 52px; object-fit: contain; border-radius: 10px; }
