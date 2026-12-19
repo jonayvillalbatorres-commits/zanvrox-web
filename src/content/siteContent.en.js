@@ -1590,7 +1590,7 @@ const siteContentEn = {
           'A browser-based workspace for initial product review with fictional sample data.',
         accessTitle: 'Explore the ERP',
         accessIntro:
-          'The 60-minute self-service demo is currently unavailable. You can explore the ERP screenshots below.',
+          'Try free for 14 days · One trial per new customer. No card, commitment or automatic charge.',
         emailLabel: 'Workspace user',
         emailValue: 'Use your work email',
         passwordLabel: 'Access code',

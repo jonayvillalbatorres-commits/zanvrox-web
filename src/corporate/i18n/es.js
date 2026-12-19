@@ -102,7 +102,7 @@ export default {
     wfNote: 'Capturas reales de Workforce. Pulsa cualquier imagen para ampliarla.',
     erpEyebrow: '02 / SOFTWARE EMPRESARIAL',
     erpBody: 'Descubre una plataforma empresarial integrada para pymes canadienses: finanzas, operaciones, inventario y gestión de equipos.',
-    erpBody2: 'Explora la interfaz a tu ritmo con credenciales privadas de demostración cuando esté disponible el acceso.',
+    erpBody2: 'Una prueba por cliente nuevo. Sin tarjeta, sin compromiso y sin cobros automáticos.',
     erpCta: 'Solicita una prueba gratuita y sin compromiso →',
     erpSite: 'Visita la web oficial ↗',
     erpNote: 'Visuales promocionales basados en capturas del producto; algunos módulos están en desarrollo.',
@@ -134,7 +134,7 @@ export default {
   trial: {
     eyebrow: 'ACCESO PRIVADO AL PRODUCTO',
     title: 'Experimenta con nuestro software.',
-    body: 'Acceso gratuito y sin compromiso. Recibe un enlace privado por correo y explora el producto elegido durante 60 minutos desde tu primer acceso, sin contraseña ni llamadas comerciales.',
+    body: 'Probar gratis 14 días · Una prueba por cliente nuevo. Sin tarjeta, sin compromiso y sin cobros automáticos.',
     email: 'Correo electrónico',
     product: 'Producto',
     both: 'Ambos productos',
@@ -145,7 +145,7 @@ export default {
     sent: 'Si esta dirección puede recibir correo, tu enlace privado va en camino. Funciona una sola vez y tus 60 minutos empiezan solo cuando pulses Empezar en la página.',
     errorEmail: 'Introduce un correo electrónico válido.',
     errorRateLimited: 'Demasiadas solicitudes desde esta conexión. Inténtalo más tarde.',
-    errorUnavailable: 'La demo automática de 60 minutos aún no está disponible. Puedes ver las capturas del ERP.',
+    errorUnavailable: 'Explorar el ERP',
     errorNetwork: 'No hemos podido conectar con el servidor. Revisa tu conexión e inténtalo de nuevo.',
   },
   demoStart: {

@@ -220,6 +220,22 @@ export function QuoteForm({ copy, money, language, currency, country, projectTyp
   );
 }
 
+export function ErpPlanPicker({ copy, language, href }) {
+  const c = useProductCopy(language);
+  return (
+    <div className="form">
+      <label>{copy.trial.product}
+        <select name="trial-product" defaultValue="ERP">
+          <option value="ERP">ZANVROX ERP</option>
+          <option value="Vyralzo" disabled>Vyralzo — {c.inDevelopment.status}</option>
+          <option value="GloryLeap" disabled>GloryLeap — {c.inDevelopment.status}</option>
+        </select>
+      </label>
+      <SiteLink className="btn" href={href}>{c.ui.seePlans}</SiteLink>
+    </div>
+  );
+}
+
 // Demo access request: emails a private one-time link (api/demo-access.js).
 // The answer is the same whether or not an email is sent (no enumeration).
 export function TrialForm({ copy, product, language, fixedProduct = false, available = DEMO_ACCESS_LIVE, tourHref = '#work' }) {

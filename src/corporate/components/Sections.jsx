@@ -1,12 +1,12 @@
-import { exploreErp } from '../../commercial/billingCopy';
+import { enrollmentCopy, trialTitle } from '../../commercial/billingCopy';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { useProductCopy, PRODUCT_LOGOS } from '../../commercial/copy';
-import { DEMO_ACCESS_LIVE, PRODUCT_SITES } from '../config';
+import { PRODUCT_SITES } from '../config';
 import { ERP_SHOTS, WORKFORCE_SHOTS } from '../data/portfolio';
 import { MANAGED_FROM_MONTHLY, STUDIO_PRICING } from '../data/studioPricing';
 import { format } from '../i18n';
 import { ErpGallery, WorkforceGallery } from './Gallery';
-import { QuoteForm, TrialForm } from './Forms';
+import { QuoteForm, ErpPlanPicker } from './Forms';
 import { SiteLink } from './CorporateChrome';
 import StoreButtons from '../../commercial/StoreButtons';
 
@@ -180,7 +180,7 @@ export function Products({ copy }) {
 
 export function Work({ copy, language }) {
   const w = copy.work;
-  const t = copy.trial;
+  const [, trialTerms] = enrollmentCopy(language);
   return (
     <section className="section" id="work">
       <div className="wrap">
@@ -219,11 +219,10 @@ export function Work({ copy, language }) {
                 <span className="eyebrow">{w.erpEyebrow}</span>
                 <h3>ZANVROX ERP</h3>
                 <p>{w.erpBody}</p>
-                <p>{w.erpBody2}</p>
               </div>
               <div className="wf-actions">
                 <a className="btn" href="#trial">
-                  {DEMO_ACCESS_LIVE ? w.erpCta : exploreErp(language)}
+                  {trialTitle(language)}
                 </a>
                 <SiteLink href={PRODUCT_SITES.erp} className="wf-site">
                   {w.erpSite}
@@ -237,11 +236,11 @@ export function Work({ copy, language }) {
 
         <div className="wf-request" id="trial">
           <div>
-            <span className="eyebrow">{DEMO_ACCESS_LIVE ? t.eyebrow : 'ZANVROX'}</span>
-            <h3>{DEMO_ACCESS_LIVE ? t.title : exploreErp(language)}</h3>
-            {DEMO_ACCESS_LIVE && <p>{t.body}</p>}
+            <span className="eyebrow">ZANVROX ERP</span>
+            <h3>{trialTitle(language)}</h3>
+            <p>{trialTerms}</p>
           </div>
-          <TrialForm copy={copy} language={language} product="ERP" tourHref="#erp-portfolio" />
+          <ErpPlanPicker copy={copy} language={language} href={`${PRODUCT_SITES.erp}?lang=${language}#plans`} />
         </div>
       </div>
     </section>

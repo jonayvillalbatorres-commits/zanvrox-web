@@ -103,7 +103,7 @@ export default {
     wfNote: 'Actual Workforce product screenshots. Select any image to enlarge it.',
     erpEyebrow: '02 / ENTERPRISE SOFTWARE',
     erpBody: 'Explore a unified business platform designed for Canadian SMBs: finance, operations, inventory and connected workforce workflows.',
-    erpBody2: 'Explore the interface at your own pace with private demo credentials, once trial access is available.',
+    erpBody2: 'One trial per new customer. No card, commitment or automatic charge.',
     erpCta: 'Request a free, no-obligation trial →',
     erpSite: 'Visit product website ↗',
     erpNote: 'Marketing visuals based on product screenshots; some modules are in development.',
@@ -135,7 +135,7 @@ export default {
   trial: {
     eyebrow: 'PRIVATE PRODUCT ACCESS',
     title: 'Experience our software.',
-    body: 'Free, no-obligation access. Receive a private link by email and explore your selected product for 60 minutes from your first login, without a password or sales calls.',
+    body: 'Try free for 14 days · One trial per new customer. No card, commitment or automatic charge.',
     email: 'Email address',
     product: 'Product',
     both: 'Both products',
@@ -146,7 +146,7 @@ export default {
     sent: 'If this address can receive email, your private link is on its way. It works once, and your 60 minutes start only when you press Start on the page.',
     errorEmail: 'Enter a valid email address.',
     errorRateLimited: 'Too many requests from this connection. Please try again later.',
-    errorUnavailable: 'The 60-minute self-service demo is currently unavailable. You can explore the ERP screenshots below.',
+    errorUnavailable: 'Explore the ERP',
     errorNetwork: 'We could not reach our server. Check your connection and try again.',
   },
   demoStart: {

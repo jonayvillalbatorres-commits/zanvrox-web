@@ -33,6 +33,14 @@ export function erpSubscriptionUrl(slug, annual, language) {
   return url.href;
 }
 
+export function erpTrialUrl(slug, annual, language) {
+  const target = erpSubscriptionUrl(slug, annual, language);
+  if (!target) return null;
+  const url = new URL(target);
+  url.searchParams.set('trial', '1');
+  return url.href;
+}
+
 const buildDemoUrl = (path = '/login', params = {}) => {
   const url = new URL(path, PUBLIC_APP_URL.endsWith('/') ? PUBLIC_APP_URL : `${PUBLIC_APP_URL}/`);
   url.searchParams.set('demo', '1');

@@ -1362,7 +1362,7 @@ const siteContentFr = {
           'Un espace navigateur pour une premiere revue produit avec des donnees d exemple fictives.',
         accessTitle: 'Découvrir l’ERP',
         accessIntro:
-          'La démo en libre-service de 60 minutes est indisponible. Découvrez les captures d’écran de l’ERP.',
+          'Essayer gratuitement pendant 14 jours · Un essai par nouveau client. Sans carte ni prélèvement automatique.',
         emailLabel: 'Utilisateur de l espace',
         emailValue: 'Use your work email',
         passwordLabel: 'Code d acces',

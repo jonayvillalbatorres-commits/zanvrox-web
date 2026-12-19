@@ -4,11 +4,12 @@ import { useLanguage } from '../contexts/LanguageContext';
 import { useLocalization } from '../corporate/useLocalization';
 import { CORPORATE_PREVIEW } from '../corporate/config';
 import { useCorporateCopy } from '../corporate/i18n';
-import { TrialForm } from '../corporate/components/Forms';
+import { ErpPlanPicker } from '../corporate/components/Forms';
 import { SiteLink } from '../corporate/components/CorporateChrome';
 import SeoManager from '../components/seo/SeoManager';
 import { CONTACT_PROMOS, createContactDemoLink } from '../utils/contactDemo';
-import { billingCopy, exploreErp, subscriptionsPaused } from './billingCopy';
+import { erpTrialUrl } from '../utils/publicApp';
+import { billingCopy, enrollmentCopy, exploreErp, subscriptionsPaused, trialEnabled, trialTitle } from './billingCopy';
 import StoreButtons from './StoreButtons';
 import { organizationSchema, softwareSchema, workforceSoftwareSchema } from '../content/schema';
 import { Screenshot, ImageViewer } from './Components';
@@ -57,6 +58,8 @@ export function Plans({ product }) {
   const { plans: p, ui } = useProductCopy(language);
   const [annual, setAnnual] = useState(false);
   const [monthlyLabel, annualLabel, year, savings, stores] = billingCopy(language);
+  const trialLive = product === 'erp' && trialEnabled();
+  const [trialLabel, trialTerms] = enrollmentCopy(language);
   const unit = annual ? year : p.month;
   const descriptions = {
     finance: p.finance,
@@ -71,6 +74,7 @@ export function Plans({ product }) {
     <section id="plans" className="commercial-section plans-section">
       <div className="commercial-wrap">
         <h2>{p.heading}</h2>
+        {product === 'erp' && <p><strong>{trialTitle(language)}</strong> · {trialTerms}</p>}
         {product === 'workforce' && <p>{stores}</p>}
         <div className="billing-options">
           <div role="group" aria-label={ui.plans}>
@@ -113,7 +117,11 @@ export function Plans({ product }) {
               )}
               <p>{descriptions[plan.slug]}</p>
               {product === 'erp' && plan.monthlyCad !== null && (
-                <button type="button" className="purchase-paused" disabled>{subscriptionsPaused(language)}</button>
+                trialLive ? (
+                  <a className="commercial-button" href={erpTrialUrl(plan.slug, annual, language)}>{trialLabel}</a>
+                ) : (
+                  <button type="button" className="purchase-paused" disabled>{subscriptionsPaused(language)}</button>
+                )
               )}
               {product === 'erp' && (
                 <SiteLink className="commercial-button" href={contactPlanUrl(plan.slug, annual)}>
@@ -121,7 +129,7 @@ export function Plans({ product }) {
                 </SiteLink>
               )}
               {product === 'erp' && plan.monthlyCad !== null && (
-                <SiteLink className="plan-trial-link" href={`${productHome(product)}#trial`}>
+                <SiteLink className="plan-trial-link" href={`${productHome(product)}#tour`}>
                   {exploreErp(language)}
                 </SiteLink>
               )}
@@ -140,15 +148,8 @@ function ErpTrial() {
     <section id="trial" className="commercial-section">
       <span id="demo-environment" aria-hidden="true" />
       <div className="commercial-wrap trial-panel zx-corp">
-        <h2>
-          {exploreErp(language)} · ZANVROX ERP
-        </h2>
-        <TrialForm
-          copy={copy}
-          product="ERP"
-          language={language}
-          tourHref={`${productHome('erp')}?lang=${language}#tour`}
-        />
+        <div><h2>{trialTitle(language)}</h2><p>{enrollmentCopy(language)[1]}</p></div>
+        <ErpPlanPicker copy={copy} language={language} href="#plans" />
       </div>
     </section>
   );

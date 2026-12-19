@@ -33,3 +33,32 @@ const exploreLabels = {
   tl: 'Tuklasin ang ERP',
 };
 export const exploreErp = language => exploreLabels[language] || exploreLabels.en;
+
+// Independent self-service ERP trial.
+const enrollment = {
+  en: ['Try free for 14 days', 'One trial per new customer. No card, commitment or automatic charge.'],
+  es: ['Probar gratis 14 días', 'Una prueba por cliente nuevo. Sin tarjeta, sin compromiso y sin cobros automáticos.'],
+  fr: ['Essayer gratuitement pendant 14 jours', 'Un essai par nouveau client. Sans carte ni prélèvement automatique.'],
+  de: ['14 Tage kostenlos testen', 'Ein Test pro Neukunde. Keine Karte, keine automatische Abbuchung.'],
+  pt: ['Experimentar grátis por 14 dias', 'Um teste por novo cliente. Sem cartão nem cobranças automáticas.'],
+  zh: ['免费试用 14 天', '每位新客户仅可试用一次。无需银行卡，不会自动扣费。'],
+  ar: ['جرّب مجانًا لمدة 14 يومًا', 'تجربة واحدة لكل عميل جديد. لا حاجة إلى بطاقة ولا خصم تلقائي.'],
+  pa: ['14 ਦਿਨ ਮੁਫ਼ਤ ਅਜ਼ਮਾਓ', 'ਹਰੇਕ ਨਵੇਂ ਗਾਹਕ ਲਈ ਸਿਰਫ਼ ਇੱਕ ਵਾਰ। ਕਾਰਡ ਦੀ ਲੋੜ ਨਹੀਂ। ਆਪਣੇ ਆਪ ਪੈਸੇ ਨਹੀਂ ਕੱਟੇ ਜਾਣਗੇ।'],
+  tl: ['Subukan nang libre sa loob ng 14 na araw', 'Isang pagsubok bawat bagong customer. Walang kailangang card o awtomatikong singil.'],
+};
+export const enrollmentCopy = language => enrollment[language] || enrollment.en;
+
+const upcomingTrial = {
+  "en": "Coming soon · 14-day free trial",
+  "es": "Próximamente · 14 días gratis",
+  "fr": "Bientôt disponible · 14 jours gratuits",
+  "de": "Demnächst · 14 Tage kostenlos",
+  "pt": "Em breve · 14 dias grátis",
+  "zh": "即将推出 · 免费试用 14 天",
+  "ar": "قريبًا · تجربة مجانية لمدة 14 يومًا",
+  "pa": "ਜਲਦੀ ਆ ਰਿਹਾ ਹੈ · 14 ਦਿਨ ਮੁਫ਼ਤ",
+  "tl": "Malapit na · 14 na araw na libreng pagsubok"
+};
+export const trialEnabled = () => import.meta.env.VITE_ERP_TRIAL_ENABLED !== 'false';
+export const trialTitle = language => trialEnabled()
+  ? enrollmentCopy(language)[0] : upcomingTrial[language] || upcomingTrial.en;

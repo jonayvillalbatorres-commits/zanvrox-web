@@ -6,7 +6,6 @@ import { PRODUCT_SUBDOMAINS_LIVE } from './corporate/config';
 import { hostRedirect, siteOfHost } from './utils/siteHosts';
 
 const CorporateHomePage = lazy(() => import('./corporate/CorporateHomePage'));
-const DemoStartPage = lazy(() => import('./corporate/DemoStartPage'));
 const ProductCommercialPage = lazy(() => import('./commercial/ProductCommercialPage'));
 const ProductPricingPage = lazy(() => import('./commercial/ProductCommercialPage').then(m=>({default:m.ProductPricingPage})));
 const DevelopmentPage = lazy(() => import('./commercial/DevelopmentPage'));
@@ -69,7 +68,7 @@ export default function App() {
     <Suspense fallback={<RouteFallback />}>
       <Routes>
         {erp || workforce || development ? null : <Route path="/" element={<CorporateHomePage />} />}
-        <Route path="/demo/start" element={<DemoStartPage />} />
+        <Route path="/demo/start" element={<Navigate to="/erp/overview#plans" replace />} />
         <Route element={<MainLayout />}>
           {hostRoute("/vyralzo",<DevelopmentPage product="vyralzo"/>)}
           {hostRoute("/gloryleap",<DevelopmentPage product="gloryleap"/>)}

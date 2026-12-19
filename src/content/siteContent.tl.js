@@ -1715,7 +1715,7 @@ const siteContentTl = {
           'Kapaligirang gumagana sa browser para sa paunang pagsusuri ng produkto gamit ang kathang-isip na halimbawang datos.',
         accessTitle: 'Tuklasin ang ERP',
         accessIntro:
-          'Hindi pa magagamit ang 60 minutong pagsubok. Tingnan ang mga larawan ng ERP.',
+          'Subukan nang libre sa loob ng 14 na araw · Isang pagsubok bawat bagong customer. Walang kailangang card o awtomatikong singil.',
         emailLabel: 'Gumagamit ng kapaligiran',
         emailValue: 'Use your work email',
         passwordLabel: 'Kodigo sa pagpasok',

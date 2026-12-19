@@ -102,7 +102,7 @@ export default {
     wfNote: 'Totoong screenshot ng Workforce. Pumili ng anumang larawan para palakihin ito.',
     erpEyebrow: '02 / ENTERPRISE SOFTWARE',
     erpBody: 'Tuklasin ang pinag-isang business platform na idinisenyo para sa mga SMB sa Canada: finance, operations, inventory at magkakonektang workforce workflow.',
-    erpBody2: 'Suriin ang interface sa sarili mong bilis gamit ang pribadong demo credentials, kapag available na ang trial access.',
+    erpBody2: 'Isang pagsubok bawat bagong customer. Walang kailangang card o awtomatikong singil.',
     erpCta: 'Humiling ng libre at walang obligasyong trial →',
     erpSite: 'Bisitahin ang website ng produkto ↗',
     erpNote: 'Mga marketing visual batay sa screenshot ng produkto; may ilang module na dine-develop pa.',
@@ -134,7 +134,7 @@ export default {
   trial: {
     eyebrow: 'PRIBADONG ACCESS SA PRODUKTO',
     title: 'Subukan ang aming software.',
-    body: 'Libre at walang obligasyong access. Makatanggap ng pribadong link sa email at suriin ang napiling produkto nang 60 minuto mula sa unang pag-login, nang walang password o sales call.',
+    body: 'Subukan nang libre sa loob ng 14 na araw · Isang pagsubok bawat bagong customer. Walang kailangang card o awtomatikong singil.',
     email: 'Email address',
     product: 'Produkto',
     both: 'Parehong produkto',
@@ -145,7 +145,7 @@ export default {
     sent: 'Kung nakakatanggap ng email ang address na ito, papunta na ang iyong pribadong link. Isang beses lang itong gumagana, at magsisimula lang ang iyong 60 minuto kapag pinindot mo ang Simulan sa page.',
     errorEmail: 'Maglagay ng wastong email address.',
     errorRateLimited: 'Masyadong maraming request mula sa koneksyong ito. Subukan muli mamaya.',
-    errorUnavailable: 'Hindi pa magagamit ang 60 minutong pagsubok. Tingnan ang mga larawan ng ERP.',
+    errorUnavailable: 'Tuklasin ang ERP',
     errorNetwork: 'Hindi maabot ang aming server. Suriin ang iyong koneksyon at subukan muli.',
   },
   demoStart: {
