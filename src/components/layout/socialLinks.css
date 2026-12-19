@@ -1,0 +1,25 @@
+footer .zx-social-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+footer .zx-social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: inherit;
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  border-radius: 50%;
+}
+footer .zx-social-links a:hover,
+footer .zx-social-links a:focus-visible {
+  color: #fff;
+  background: #126998;
+  border-color: #70cfff;
+}
+footer .zx-social-links a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
