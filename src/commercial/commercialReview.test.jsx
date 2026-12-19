@@ -63,6 +63,7 @@ beforeEach(() => {
   );
 });
 afterEach(() => {
+  vi.unstubAllEnvs();
   vi.unstubAllGlobals();
   vi.restoreAllMocks();
   clearRateCache();
@@ -74,6 +75,7 @@ const probe = () =>
     </LanguageProvider>
   );
 test.each(['erp', 'workforce'])('%s annual prices save two months and only ERP has sales links', async (product) => {
+  vi.stubEnv('VITE_ERP_TRIAL_ENABLED', 'false');
   const { container } = render(
     <LanguageProvider>
       <MemoryRouter><Plans product={product} /></MemoryRouter>
@@ -101,7 +103,7 @@ test.each(['erp', 'workforce'])('%s annual prices save two months and only ERP h
     expect(getContactDemoContext(url.search)).toMatchObject({
       plan: slug, billing: 'annual', promo: monthlyCad === null ? '' : 'erp-annual-2-months-free',
     });
-    expect(Boolean(card.querySelector('a[href$="#trial"]'))).toBe(monthlyCad !== null);
+    expect(Boolean(card.querySelector('a[href$="#tour"]'))).toBe(monthlyCad !== null);
   }
   await userEvent.click(toggles[0]);
   expect(container.querySelector('[data-price]').dataset.price).toBe(String(COMMERCIAL_PRICES[product][0].monthlyCad));
@@ -331,3 +333,25 @@ test.each(['de', 'pt'])(
     );
   }
 );
+
+test.each(['erp', 'workforce'])('trial flag only links eligible ERP plans for %s', async product => {
+  vi.stubEnv('VITE_ERP_TRIAL_ENABLED', 'true');
+  try {
+    const { container } = render(<LanguageProvider><MemoryRouter><Plans product={product} /></MemoryRouter></LanguageProvider>);
+    await waitFor(() => expect(container.querySelectorAll('[data-plan]')).toHaveLength(4));
+    for (const period of ['monthly', 'annual']) {
+      if (period === 'annual') await userEvent.click(container.querySelectorAll('.billing-options button')[1]);
+      const links = [...container.querySelectorAll('a[href*="trial=1"]')];
+      expect(links).toHaveLength(product === 'erp' ? 3 : 0);
+      for (const link of links) {
+        const url = new URL(link.href);
+        expect(url.pathname).toBe('/erp/subscription');
+        expect(url.searchParams.get('plan')).toBe(link.closest('article').dataset.plan);
+        expect(url.searchParams.get('period')).toBe(period);
+      }
+      expect(container.querySelector('[data-plan="enterprise"] a[href*="trial=1"]')).toBeNull();
+    }
+  } finally {
+    vi.unstubAllEnvs();
+  }
+});

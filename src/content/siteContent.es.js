@@ -1379,7 +1379,7 @@ const siteContentEs = {
           'Un espacio basado en navegador para revisión inicial del producto con datos ficticios de muestra.',
         accessTitle: 'Explorar el ERP',
         accessIntro:
-          'La demo automática de 60 minutos aún no está disponible. Puedes ver las capturas del ERP.',
+          'Probar gratis 14 días · Una prueba por cliente nuevo. Sin tarjeta, sin compromiso y sin cobros automáticos.',
         emailLabel: 'Usuario del espacio',
         emailValue: 'Use your work email',
         passwordLabel: 'Código de acceso',

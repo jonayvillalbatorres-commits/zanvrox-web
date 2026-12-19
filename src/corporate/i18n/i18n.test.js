@@ -29,10 +29,10 @@ describe('corporate i18n', () => {
     expect(shape(dict).sort()).toEqual(shape(en).sort());
   });
 
-  test.each(Object.keys(raw))('%s keeps the {date} placeholder and the "60 minutes" demo term', async (code) => {
+  test.each(Object.keys(raw))('%s keeps the {date} placeholder and the 14-day trial term', async (code) => {
     const copy = await loadCorporateCopy(code);
     expect(copy.pricing.fxConverted).toContain('{date}');
-    expect(copy.trial.body).toMatch(/60/);
+    expect(copy.trial.body).toMatch(/14/);
   });
 
   test('no locale mentions products that are not public yet', async () => {

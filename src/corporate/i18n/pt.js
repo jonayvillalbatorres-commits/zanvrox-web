@@ -102,7 +102,7 @@ export default {
     wfNote: 'Capturas de tela reais do Workforce. Selecione uma imagem para ampliá-la.',
     erpEyebrow: '02 / SOFTWARE EMPRESARIAL',
     erpBody: 'Conheça uma plataforma empresarial unificada para PMEs canadenses: finanças, operações, estoque e gestão de equipes conectada.',
-    erpBody2: 'Explore a interface no seu ritmo com credenciais privadas de demonstração, assim que o acesso de teste estiver disponível.',
+    erpBody2: 'Um teste por novo cliente. Sem cartão nem cobranças automáticas.',
     erpCta: 'Solicite um teste gratuito e sem compromisso →',
     erpSite: 'Visitar o site do produto ↗',
     erpNote: 'Visuais promocionais baseados em capturas do produto; alguns módulos estão em desenvolvimento.',
@@ -134,7 +134,7 @@ export default {
   trial: {
     eyebrow: 'ACESSO PRIVADO AO PRODUTO',
     title: 'Experimente o nosso software.',
-    body: 'Acesso gratuito e sem compromisso. Receba um link privado por e-mail e explore o produto escolhido durante 60 minutos a partir do primeiro acesso, sem senha nem chamadas comerciais.',
+    body: 'Experimentar grátis por 14 dias · Um teste por novo cliente. Sem cartão nem cobranças automáticas.',
     email: 'Endereço de e-mail',
     product: 'Produto',
     both: 'Ambos os produtos',
@@ -145,7 +145,7 @@ export default {
     sent: 'Se este endereço puder receber e-mail, o seu link privado está a caminho. Funciona uma única vez e os seus 60 minutos só começam quando premir Começar na página.',
     errorEmail: 'Introduza um endereço de e-mail válido.',
     errorRateLimited: 'Demasiados pedidos a partir desta ligação. Tente novamente mais tarde.',
-    errorUnavailable: 'A demo automática de 60 minutos ainda não está disponível. Veja as capturas de ecrã do ERP.',
+    errorUnavailable: 'Explorar o ERP',
     errorNetwork: 'Não foi possível contactar o servidor. Verifique a ligação e tente novamente.',
   },
   demoStart: {

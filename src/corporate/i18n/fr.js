@@ -102,7 +102,7 @@ export default {
     wfNote: "Captures d'écran réelles de Workforce. Sélectionnez une image pour l'agrandir.",
     erpEyebrow: "02 / LOGICIEL D'ENTREPRISE",
     erpBody: 'Découvrez une plateforme de gestion unifiée conçue pour les PME canadiennes : finances, opérations, inventaire et gestion du personnel connectée.',
-    erpBody2: "Explorez l'interface à votre rythme avec des identifiants de démonstration privés, dès que l'accès d'essai sera disponible.",
+    erpBody2: 'Un essai par nouveau client. Sans carte ni prélèvement automatique.',
     erpCta: 'Demander un essai gratuit et sans engagement →',
     erpSite: 'Visiter le site du produit ↗',
     erpNote: "Visuels promotionnels basés sur des captures d'écran du produit ; certains modules sont en développement.",
@@ -134,7 +134,7 @@ export default {
   trial: {
     eyebrow: 'ACCÈS PRIVÉ AU PRODUIT',
     title: 'Essayez nos logiciels.',
-    body: 'Accès gratuit et sans engagement. Recevez un lien privé par courriel et explorez le produit choisi pendant 60 minutes à partir de votre première connexion, sans mot de passe ni appels commerciaux.',
+    body: 'Essayer gratuitement pendant 14 jours · Un essai par nouveau client. Sans carte ni prélèvement automatique.',
     email: 'Adresse courriel',
     product: 'Produit',
     both: 'Les deux produits',
@@ -145,7 +145,7 @@ export default {
     sent: 'Si cette adresse peut recevoir des e-mails, votre lien privé est en route. Il ne fonctionne qu’une fois et vos 60 minutes ne commencent que lorsque vous appuyez sur Commencer sur la page.',
     errorEmail: 'Saisissez une adresse e-mail valide.',
     errorRateLimited: 'Trop de demandes depuis cette connexion. Réessayez plus tard.',
-    errorUnavailable: 'La démo en libre-service de 60 minutes est indisponible. Découvrez les captures d’écran de l’ERP.',
+    errorUnavailable: 'Découvrir l’ERP',
     errorNetwork: 'Impossible de joindre notre serveur. Vérifiez votre connexion et réessayez.',
   },
   demoStart: {

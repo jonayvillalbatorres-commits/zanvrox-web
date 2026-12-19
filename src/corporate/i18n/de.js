@@ -102,7 +102,7 @@ export default {
     wfNote: 'Echte Workforce-Produktscreenshots. Wählen Sie ein Bild, um es zu vergrößern.',
     erpEyebrow: '02 / UNTERNEHMENSSOFTWARE',
     erpBody: 'Entdecken Sie eine einheitliche Unternehmensplattform für kanadische KMU: Finanzen, Betrieb, Lager und vernetzte Personalprozesse.',
-    erpBody2: 'Erkunden Sie die Oberfläche in Ihrem Tempo mit privaten Demo-Zugangsdaten, sobald der Testzugang verfügbar ist.',
+    erpBody2: 'Ein Test pro Neukunde. Keine Karte, keine automatische Abbuchung.',
     erpCta: 'Kostenlosen, unverbindlichen Test anfordern →',
     erpSite: 'Produktwebsite besuchen ↗',
     erpNote: 'Werbevisuals auf Basis von Produktscreenshots; einige Module befinden sich in Entwicklung.',
@@ -134,7 +134,7 @@ export default {
   trial: {
     eyebrow: 'PRIVATER PRODUKTZUGANG',
     title: 'Erleben Sie unsere Software.',
-    body: 'Kostenloser, unverbindlicher Zugang. Sie erhalten einen privaten Link per E-Mail und können das gewählte Produkt ab der ersten Anmeldung 60 Minuten lang erkunden, ohne Passwort und ohne Verkaufsanrufe.',
+    body: '14 Tage kostenlos testen · Ein Test pro Neukunde. Keine Karte, keine automatische Abbuchung.',
     email: 'E-Mail-Adresse',
     product: 'Produkt',
     both: 'Beide Produkte',
@@ -145,7 +145,7 @@ export default {
     sent: 'Wenn diese Adresse E-Mails empfangen kann, ist Ihr privater Link unterwegs. Er funktioniert einmal, und Ihre 60 Minuten beginnen erst, wenn Sie auf der Seite auf Starten drücken.',
     errorEmail: 'Geben Sie eine gültige E-Mail-Adresse ein.',
     errorRateLimited: 'Zu viele Anfragen von dieser Verbindung. Bitte versuchen Sie es später erneut.',
-    errorUnavailable: 'Die 60-minütige Demo ist derzeit nicht verfügbar. Sehen Sie sich die ERP-Screenshots an.',
+    errorUnavailable: 'ERP entdecken',
     errorNetwork: 'Unser Server ist nicht erreichbar. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.',
   },
   demoStart: {

@@ -126,7 +126,9 @@ describe('ZANVROX Technologies corporate home (V7)', () => {
     const picker = container.querySelector('#trial select[name="trial-product"]');
     expect(picker).toHaveValue('ERP');
     expect(container.querySelector('#trial')).not.toHaveTextContent(/guided demo|support@/i);
-    expect(container.querySelector('#trial')).toHaveTextContent('60-minute');
+    expect(container.querySelector('#trial')).toHaveTextContent('14 days');
+    expect(container.querySelector('#trial')).not.toHaveTextContent(/60.min/i);
+    expect(container.querySelector('#trial a[href$="#plans"]')).toBeTruthy();
     expect(container.querySelector('#trial a[href^="mailto:"]')).toBeNull();
     expect([...picker.options].map(o => o.value)).toEqual(['ERP', 'Vyralzo', 'GloryLeap']);
     expect([...picker.options].filter(o => !o.disabled)).toHaveLength(1);

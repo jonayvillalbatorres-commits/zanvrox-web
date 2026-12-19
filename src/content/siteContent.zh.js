@@ -1148,7 +1148,7 @@ const siteContentZh = {
         subtitle: '用于初步产品评估的浏览器工作区，包含虚构样例数据。',
         accessTitle: '探索 ERP',
         accessIntro:
-          '60 分钟自助演示暂未开放。您可以查看 ERP 截图。',
+          '免费试用 14 天 · 每位新客户仅可试用一次。无需银行卡，不会自动扣费。',
         emailLabel: '工作区用户',
         emailValue: 'Use your work email',
         passwordLabel: '访问码',
