@@ -1,3 +1,4 @@
+import { useProductCopy } from '../commercial/copy';
 import { Link } from 'react-router';
 import SeoManager from '../components/seo/SeoManager';
 import PageHero from '../components/sections/PageHero';
@@ -7,7 +8,8 @@ import { organizationSchema, websiteSchema, workforceSoftwareSchema } from '../c
 import { useLanguage } from '../contexts/LanguageContext';
 
 export default function WorkforceRestaurantsPage() {
-  const { content } = useLanguage();
+  const { content, language } = useLanguage();
+  const productText = useProductCopy(language);
   const page = content?.pages?.workforceRestaurants || {};
 
   return (
@@ -24,7 +26,8 @@ export default function WorkforceRestaurantsPage() {
         secondaryCta={page.heroSecondaryCta}
         preview={{
           title: page.heroPreview?.title,
-          type: page.heroPreview?.type || 'workforce',
+          imageSrc: '/products/capturas/workforce/06-manager-dashboard.webp',
+          imageAlt: productText.workforce.screens['06'].caption,
           caption: page.heroPreview?.caption,
           callouts: page.heroPreview?.callouts || [],
         }}

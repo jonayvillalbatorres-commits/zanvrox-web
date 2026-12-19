@@ -1,17 +1,6 @@
-// Local canonical copy of the commercial facts (plan slugs, CAD prices,
-// employee limits, annual policies, ERP/Workforce bundle meaning) used by
-// this standalone public site.
-//
-// zanvrox-web deploys independently of the ERP and cannot import
-// `packages/commercial-config` from outside its own root, so this file is
-// the web's own source of truth for the values below.
-//
-// The ERP's canonical copy lives at `packages/commercial-config/index.js`.
-// The two MUST stay identical. While both live in the same monorepo, drift
-// is caught automatically by `tests/unit/commercialConfigSync.test.js` at
-// the repo root, which deep-compares this file against the ERP's copy and
-// fails CI if they diverge. If this file is ever edited, update the ERP
-// copy (or vice versa) in the same change.
+// New subscriptions, CAD before taxes. ERP introductory rates cover the first
+// 12 months. Renewal amounts are explicit. Annual billing keeps 10 paid
+// months for ERP/Workforce. Existing Stripe contracts are managed separately.
 const fixedPlan = ({ slug, name, monthlyCad, annualCad, employeeLimit = null, popular = false }) =>
   Object.freeze({
     slug,
@@ -28,23 +17,23 @@ export const WORKFORCE_PLANS = Object.freeze({
   starter: fixedPlan({
     slug: 'starter',
     name: 'Starter',
-    monthlyCad: 29,
-    annualCad: 290,
+    monthlyCad: 19.99,
+    annualCad: 199.9,
     employeeLimit: 10,
   }),
   team: fixedPlan({
     slug: 'team',
     name: 'Team',
-    monthlyCad: 49,
-    annualCad: 490,
+    monthlyCad: 39.99,
+    annualCad: 399.9,
     employeeLimit: 25,
     popular: true,
   }),
   business: fixedPlan({
     slug: 'business',
     name: 'Business',
-    monthlyCad: 79,
-    annualCad: 790,
+    monthlyCad: 69.99,
+    annualCad: 699.9,
     employeeLimit: 50,
   }),
   multiLocation: Object.freeze({
@@ -58,7 +47,10 @@ export const WORKFORCE_PLANS = Object.freeze({
 
 export const ERP_PLANS = Object.freeze({
   finance: Object.freeze({
-    ...fixedPlan({ slug: 'finance', name: 'Finance', monthlyCad: 179, annualCad: 1969 }),
+    ...fixedPlan({ slug: 'finance', name: 'Finance', monthlyCad: 49, annualCad: 490 }),
+    introMonths: 12,
+    afterCad: 59,
+    afterAnnualCad: 590,
     workforceRule: 'standalone_standard_price',
     workforceDiscountPercent: 0,
   }),
@@ -66,15 +58,21 @@ export const ERP_PLANS = Object.freeze({
     ...fixedPlan({
       slug: 'business',
       name: 'Business',
-      monthlyCad: 349,
-      annualCad: 3839,
+      monthlyCad: 99,
+      annualCad: 990,
       popular: true,
     }),
+    introMonths: 12,
+    afterCad: 129,
+    afterAnnualCad: 1290,
     workforceRule: 'eligible_plan_discount',
     workforceDiscountPercent: 50,
   }),
   operations: Object.freeze({
-    ...fixedPlan({ slug: 'operations', name: 'Operations', monthlyCad: 649, annualCad: 7139 }),
+    ...fixedPlan({ slug: 'operations', name: 'Operations', monthlyCad: 189, annualCad: 1890 }),
+    introMonths: 12,
+    afterCad: 249,
+    afterAnnualCad: 2490,
     workforceRule: 'included_for_covered_scope',
     workforceDiscountPercent: null,
   }),
@@ -89,7 +87,7 @@ export const ERP_PLANS = Object.freeze({
 
 export const COMMERCIAL_POLICIES = Object.freeze({
   workforce: Object.freeze({ annualFreeMonths: 2, locationBasis: 'per_location' }),
-  erp: Object.freeze({ annualFreeMonths: 1 }),
+  erp: Object.freeze({ annualFreeMonths: 2 }),
 });
 
 export const PAYROLL_ADD_ON = Object.freeze({

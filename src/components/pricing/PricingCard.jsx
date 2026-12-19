@@ -1,7 +1,6 @@
 import { Link } from 'react-router';
 import Card from '../ui/Card';
 import { BILLING_PERIODS, CONTACT_PROMOS, createContactDemoLink } from '../../utils/contactDemo';
-import { createWorkforceCheckoutUrl } from '../../utils/publicApp';
 
 function CheckIcon({ className = '' }) {
   return (
@@ -25,7 +24,7 @@ const LOCALE_BY_LANGUAGE = {
   zh: 'zh-CN',
   pa: 'pa-IN',
   ar: 'ar',
-  tl: 'tl-PH',
+  tl: 'fil',de:'de',pt:'pt',
 };
 
 const formatPrice = (value, language = 'en') => {
@@ -33,7 +32,9 @@ const formatPrice = (value, language = 'en') => {
   return new Intl.NumberFormat(locale, {
     style: 'currency',
     currency: 'CAD',
-    maximumFractionDigits: 0,
+    currencyDisplay: 'code',
+    minimumFractionDigits: Number.isInteger(Number(value)) ? 0 : 2,
+    maximumFractionDigits: 2,
   }).format(Number(value || 0));
 };
 
@@ -53,7 +54,9 @@ export default function PricingCard({
   pricing,
   language = 'en',
   billingPeriod = BILLING_PERIODS.monthly,
+  headingLevel = 3,
 }) {
+  const Heading = headingLevel === 2 ? 'h2' : 'h3';
   const isPopular = Boolean(tier?.isPopular);
   const isAnnual = billingPeriod === BILLING_PERIODS.annual;
   const activePricing = isAnnual ? tier?.annual : tier?.monthly;
@@ -85,16 +88,7 @@ export default function PricingCard({
   const visualTone = ['starter', 'team', 'business', 'multi-location'].includes(workforceSlug)
     ? workforceSlug
     : 'default';
-  const selfServeCheckoutUrl =
-    pricing?.locationBasis === 'per_location' &&
-    ['starter', 'team', 'business'].includes(workforceSlug)
-      ? createWorkforceCheckoutUrl({
-          plan: workforceSlug,
-          period: billingPeriod,
-          language,
-          source: 'workforce-pricing',
-        })
-      : null;
+  const storeOnly = pricing?.locationBasis === 'per_location';
 
   return (
     <Card
@@ -112,7 +106,8 @@ export default function PricingCard({
       </div>
 
       <div className="mt-4">
-        <h3 className="font-heading text-2xl font-semibold text-zx-text">{tier?.name}</h3>
+        {/* Same look at any level; pages without a section h2 pass headingLevel={2}. */}
+        <Heading className="font-heading text-2xl font-semibold text-zx-text">{tier?.name}</Heading>
         <p className="mt-2 text-sm text-zx-text-muted">{tier?.summary}</p>
       </div>
 
@@ -171,14 +166,7 @@ export default function PricingCard({
       </div>
 
       <div className="mt-6 pt-2">
-        {selfServeCheckoutUrl ? (
-          <a
-            href={selfServeCheckoutUrl}
-            className={`zx-button w-full justify-center ${isPopular ? 'zx-button-primary' : 'zx-button-secondary'}`}
-          >
-            {tier?.ctaLabel}
-          </a>
-        ) : (
+        {!storeOnly && (
           <Link
             to={ctaPath}
             className={`zx-button w-full justify-center ${isPopular ? 'zx-button-primary' : 'zx-button-secondary'}`}

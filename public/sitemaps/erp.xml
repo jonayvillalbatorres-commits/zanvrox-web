@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://erp.zanvrox.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://erp.zanvrox.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://erp.zanvrox.com/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://erp.zanvrox.com/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://erp.zanvrox.com/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://erp.zanvrox.com/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://erp.zanvrox.com/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://erp.zanvrox.com/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://erp.zanvrox.com/?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://erp.zanvrox.com/?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erp.zanvrox.com/" />
+  </url>
+  <url>
+    <loc>https://erp.zanvrox.com/product</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://erp.zanvrox.com/product" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://erp.zanvrox.com/product?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://erp.zanvrox.com/product?lang=es" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://erp.zanvrox.com/product?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://erp.zanvrox.com/product?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://erp.zanvrox.com/product?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://erp.zanvrox.com/product?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erp.zanvrox.com/product" />
+  </url>
+  <url>
+    <loc>https://erp.zanvrox.com/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://erp.zanvrox.com/pricing" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://erp.zanvrox.com/pricing?lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://erp.zanvrox.com/pricing?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://erp.zanvrox.com/pricing?lang=de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://erp.zanvrox.com/pricing?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://erp.zanvrox.com/pricing?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://erp.zanvrox.com/pricing?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://erp.zanvrox.com/pricing?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://erp.zanvrox.com/pricing?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erp.zanvrox.com/pricing" />
+  </url>
+</urlset>

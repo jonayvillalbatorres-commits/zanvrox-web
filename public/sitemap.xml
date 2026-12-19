@@ -1,48 +1,195 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://zanvrox.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://zanvrox.com/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zanvrox.com/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/" />
+  </url>
+  <url>
+    <loc>https://zanvrox.com/erp/overview</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/erp/overview" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/erp/overview?lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/erp/overview?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://zanvrox.com/erp/overview?lang=de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zanvrox.com/erp/overview?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/erp/overview?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/erp/overview?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/erp/overview?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/erp/overview?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/erp/overview" />
   </url>
   <url>
     <loc>https://zanvrox.com/erp</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/erp" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/erp?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/erp?lang=es" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/erp?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/erp?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/erp?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/erp?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/erp" />
   </url>
   <url>
     <loc>https://zanvrox.com/erp/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/erp/pricing" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/erp/pricing?lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/erp/pricing?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://zanvrox.com/erp/pricing?lang=de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zanvrox.com/erp/pricing?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/erp/pricing?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/erp/pricing?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/erp/pricing?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/erp/pricing?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/erp/pricing" />
   </url>
   <url>
     <loc>https://zanvrox.com/workforce</loc>
-  </url>
-  <url>
-    <loc>https://zanvrox.com/workforce/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/workforce" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/workforce?lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/workforce?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://zanvrox.com/workforce?lang=de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zanvrox.com/workforce?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/workforce?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/workforce?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/workforce?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/workforce?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/workforce" />
   </url>
   <url>
     <loc>https://zanvrox.com/workforce/restaurants</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/workforce/restaurants" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/workforce/restaurants?lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/workforce/restaurants?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://zanvrox.com/workforce/restaurants?lang=de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zanvrox.com/workforce/restaurants?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/workforce/restaurants?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/workforce/restaurants?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/workforce/restaurants?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/workforce/restaurants?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/workforce/restaurants" />
   </url>
   <url>
     <loc>https://zanvrox.com/workforce/beta</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/workforce/beta" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/workforce/beta?lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/workforce/beta?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://zanvrox.com/workforce/beta?lang=de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zanvrox.com/workforce/beta?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/workforce/beta?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/workforce/beta?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/workforce/beta?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/workforce/beta?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/workforce/beta" />
+  </url>
+  <url>
+    <loc>https://zanvrox.com/workforce/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/workforce/pricing" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/workforce/pricing?lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/workforce/pricing?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://zanvrox.com/workforce/pricing?lang=de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zanvrox.com/workforce/pricing?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/workforce/pricing?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/workforce/pricing?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/workforce/pricing?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/workforce/pricing?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/workforce/pricing" />
   </url>
   <url>
     <loc>https://zanvrox.com/pricing</loc>
-  </url>
-  <url>
-    <loc>https://zanvrox.com/resources</loc>
-  </url>
-  <url>
-    <loc>https://zanvrox.com/security</loc>
-  </url>
-  <url>
-    <loc>https://zanvrox.com/about</loc>
-  </url>
-  <url>
-    <loc>https://zanvrox.com/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/pricing" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/pricing?lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/pricing?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://zanvrox.com/pricing?lang=de" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://zanvrox.com/pricing?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/pricing?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/pricing?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/pricing?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/pricing?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/pricing" />
   </url>
   <url>
     <loc>https://zanvrox.com/legal/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/legal/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/legal/privacy?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/legal/privacy?lang=es" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/legal/privacy?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/legal/privacy?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/legal/privacy?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/legal/privacy?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/legal/privacy" />
   </url>
   <url>
     <loc>https://zanvrox.com/legal/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/legal/terms" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/legal/terms?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/legal/terms?lang=es" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/legal/terms?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/legal/terms?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/legal/terms?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/legal/terms?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/legal/terms" />
   </url>
   <url>
     <loc>https://zanvrox.com/account-deletion</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/account-deletion" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/account-deletion?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/account-deletion?lang=es" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/account-deletion?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/account-deletion?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/account-deletion?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/account-deletion?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/account-deletion" />
+  </url>
+  <url>
+    <loc>https://zanvrox.com/about</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/about" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/about?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/about?lang=es" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/about?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/about?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/about?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/about?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/about" />
+  </url>
+  <url>
+    <loc>https://zanvrox.com/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/contact" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/contact?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/contact?lang=es" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/contact?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/contact?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/contact?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/contact?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/contact" />
+  </url>
+  <url>
+    <loc>https://zanvrox.com/resources</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/resources" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/resources?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/resources?lang=es" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/resources?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/resources?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/resources?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/resources?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/resources" />
+  </url>
+  <url>
+    <loc>https://zanvrox.com/security</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://zanvrox.com/security" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://zanvrox.com/security?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://zanvrox.com/security?lang=es" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://zanvrox.com/security?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="pa" href="https://zanvrox.com/security?lang=pa" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zanvrox.com/security?lang=ar" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://zanvrox.com/security?lang=tl" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zanvrox.com/security" />
   </url>
 </urlset>

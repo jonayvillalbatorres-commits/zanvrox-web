@@ -47,7 +47,7 @@ describe('BetaForm', () => {
 
     expect(await screen.findByText(formContent.errors.consent)).toBeInTheDocument();
     expect(submitBetaLead).not.toHaveBeenCalled();
-  });
+  }, 20000); // types every field with userEvent: slow under full-suite load
 
   test('rejects an invalid business email', async () => {
     const user = userEvent.setup();
@@ -82,5 +82,5 @@ describe('BetaForm', () => {
 
     await waitFor(() => expect(submitBetaLead).toHaveBeenCalledTimes(1));
     expect(await screen.findByText(formContent.confirmation)).toBeInTheDocument();
-  });
+  }, 20000); // real 1.6 s anti-spam wait + typing every field
 });

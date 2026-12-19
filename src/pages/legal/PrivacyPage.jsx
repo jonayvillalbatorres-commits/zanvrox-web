@@ -1,3 +1,4 @@
+import { AdConsentButton } from '../../components/analytics/MetaPixel';
 import SeoManager from '../../components/seo/SeoManager';
 import PageHero from '../../components/sections/PageHero';
 import Card from '../../components/ui/Card';
@@ -17,6 +18,9 @@ export default function PrivacyPage() {
           {(page.paragraphs || []).map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
+          <p>
+            <AdConsentButton />
+          </p>
         </Card>
       </section>
     </>

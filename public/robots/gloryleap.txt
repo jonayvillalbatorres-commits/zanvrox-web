@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /demo/
+
+Sitemap: https://gloryleap.zanvrox.com/sitemap.xml

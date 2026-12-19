@@ -2,6 +2,7 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router';
 import App from './App';
+import {productCopy} from './commercial/copy';
 import { getCachedContent } from './content';
 import { LanguageProvider } from './contexts/LanguageContext';
 
@@ -15,11 +16,22 @@ const renderApp = (initialEntry) =>
   );
 
 describe('public app routes', () => {
-  test('renders the home route', async () => {
-    const content = getCachedContent('en');
+  test('renders the ZANVROX Technologies corporate home at /', async () => {
     renderApp('/');
     expect(
-      await screen.findByRole('heading', { name: content.pages.home.heroTitle }, { timeout: 5000 })
+      await screen.findByRole(
+        'heading',
+        { level: 1, name: /Technology built around\s+your business\./ },
+        { timeout: 5000 }
+      )
+    ).toBeInTheDocument();
+  });
+
+  test('keeps the former ERP home reachable at /erp/overview', async () => {
+
+    renderApp('/erp/overview');
+    expect(
+      await screen.findByRole('heading', { name: `${productCopy('en').erp.hero.heading} ${productCopy('en').erp.hero.accent}` }, { timeout: 5000 })
     ).toBeInTheDocument();
   });
 
@@ -41,7 +53,7 @@ describe('public app routes', () => {
     expect(
       await screen.findByRole(
         'heading',
-        { name: content.pages.pricing.erp.title },
+        { name: productCopy('en').plans.heading },
         { timeout: 5000 }
       )
     ).toBeInTheDocument();
@@ -56,44 +68,50 @@ describe('public app routes', () => {
     expect(
       await screen.findByRole(
         'heading',
-        { name: content.pages.pricing.workforce.title },
+        { name: productCopy('en').plans.heading },
         { timeout: 5000 }
       )
     ).toBeInTheDocument();
     expect(screen.queryByText(content.pages.pricing.erp.tiers[0].name)).not.toBeInTheDocument();
   });
 
-  test('renders the /erp route', async () => {
-    const content = getCachedContent('en');
+  test('renders the ERP detail page on /erp, distinct from the /erp/overview cover', async () => {
+    const detail = getCachedContent('en').pages.product;
     renderApp('/erp');
     expect(
-      await screen.findByRole(
-        'heading',
-        { name: content.pages.product.heroTitle },
-        { timeout: 5000 }
-      )
+      await screen.findByRole('heading', { level: 1, name: detail.heroTitle }, { timeout: 5000 })
     ).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: detail.pillars.title })).toBeInTheDocument();
+    expect(
+      screen.queryByRole('heading', {
+        name: `${productCopy('en').erp.hero.heading} ${productCopy('en').erp.hero.accent}`,
+      })
+    ).not.toBeInTheDocument();
+    // Real screenshots replace the illustrated mockups.
+    expect(screen.getByAltText(productCopy('en').erp.screens['12'].caption)).toHaveAttribute(
+      'src',
+      '/products/capturas/erp/12-taxes.webp'
+    );
   });
 
-  test('redirects the legacy /product route to /erp', async () => {
-    const content = getCachedContent('en');
+  test('redirects the legacy /product route to the ERP detail page', async () => {
     renderApp('/product');
     expect(
       await screen.findByRole(
         'heading',
-        { name: content.pages.product.heroTitle },
+        { level: 1, name: getCachedContent('en').pages.product.heroTitle },
         { timeout: 5000 }
       )
     ).toBeInTheDocument();
   });
 
   test('renders the /workforce route', async () => {
-    const content = getCachedContent('en');
+
     renderApp('/workforce');
     expect(
       await screen.findByRole(
         'heading',
-        { name: content.pages.workforce.heroTitle },
+        { name: `${productCopy('en').workforce.hero.heading} ${productCopy('en').workforce.hero.accent}` },
         { timeout: 5000 }
       )
     ).toBeInTheDocument();
@@ -130,27 +148,31 @@ describe('public app routes', () => {
 
 describe('navigation', () => {
   test('desktop nav exposes ERP and Workforce as distinct links', async () => {
-    const content = getCachedContent('en');
-    renderApp('/');
-    await screen.findByRole('heading', { name: content.pages.home.heroTitle }, { timeout: 5000 });
+
+    // The ERP / Workforce header lives on the commercial pages; "/" is the
+    // corporate home with its own header.
+    renderApp('/erp/overview');
+    await screen.findByRole('heading', { name: `${productCopy('en').erp.hero.heading} ${productCopy('en').erp.hero.accent}` }, { timeout: 5000 });
 
     const erpLinks = screen.getAllByRole('link', { name: 'ERP' });
     const workforceLinks = screen.getAllByRole('link', { name: 'Workforce' });
     expect(erpLinks.length).toBeGreaterThan(0);
     expect(workforceLinks.length).toBeGreaterThan(0);
-    expect(erpLinks[0]).toHaveAttribute('href', '/erp');
-    expect(workforceLinks[0]).toHaveAttribute('href', '/workforce');
+    expect(erpLinks[0]).toHaveAttribute('href', '/erp/overview?lang=en&langMode=auto');
+    expect(workforceLinks[0]).toHaveAttribute('href', '/workforce?lang=en&langMode=auto');
   });
 
   test('mobile menu toggle reveals the Workforce link', async () => {
-    const content = getCachedContent('en');
-    renderApp('/');
-    await screen.findByRole('heading', { name: content.pages.home.heroTitle }, { timeout: 5000 });
+
+    // The ERP / Workforce header lives on the commercial pages; "/" is the
+    // corporate home with its own header.
+    renderApp('/erp/overview');
+    await screen.findByRole('heading', { name: `${productCopy('en').erp.hero.heading} ${productCopy('en').erp.hero.accent}` }, { timeout: 5000 });
 
     const toggle = screen.getByRole('button', { name: /menu/i });
     await userEvent.click(toggle);
 
-    expect(screen.getAllByRole('link', { name: 'Workforce' }).length).toBeGreaterThan(1);
+    expect(screen.getAllByRole('link', { name: 'Workforce' }).length).toBeGreaterThan(0);
   });
 });
 

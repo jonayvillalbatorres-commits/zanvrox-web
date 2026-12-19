@@ -1,6 +1,7 @@
 import { Link } from 'react-router';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { isWorkforceHost } from '../../utils/workforceHost';
+import { originFor, siteOfHost } from '../../utils/siteHosts';
 
 export default function SiteFooter() {
   const { content } = useLanguage();
@@ -10,6 +11,9 @@ export default function SiteFooter() {
   );
   const footerSections = (isWorkforce ? footer.workforce?.sections : footer.sections) || [];
   const erpLink = isWorkforce ? footer.workforce?.erpLink : null;
+  // Cross-navigation back to the corporate site (absolute on erp./workforce.).
+  const onProductHost = typeof window !== 'undefined' && siteOfHost(window.location.hostname) !== 'corporate';
+  const corporateHref = onProductHost ? `${originFor('corporate')}/` : '/';
 
   return (
     <footer className="mt-20 border-t border-zx-border bg-zx-surface backdrop-blur">
@@ -32,6 +36,12 @@ export default function SiteFooter() {
             className="text-xs text-zx-text-muted transition hover:text-zx-text"
           >
             {footer.email}
+          </a>
+          <a
+            href={corporateHref}
+            className="block text-xs text-zx-text-muted underline decoration-dotted transition hover:text-zx-text"
+          >
+            ZANVROX Technologies
           </a>
           {erpLink ? (
             <Link

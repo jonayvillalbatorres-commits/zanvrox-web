@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { trackMetaStandardEvent } from '../../utils/metaPixel';
+import { TRACKED_EVENTS, trackEvent } from '../../utils/tagManager';
 import { submitContactLead } from '../../utils/contactLead';
 import { reportFormFailure } from '../../utils/errorReporting';
 import {
@@ -57,6 +58,7 @@ export default function DemoForm({ formContent, leadContext = null }) {
         context: leadContext,
       });
       trackMetaStandardEvent('Lead', { content_name: 'demo_request' });
+      trackEvent(TRACKED_EVENTS.contactForm, { form_name: 'demo_request' });
       setSubmitted(true);
       setForm(createLeadInitialState());
       setErrors({});

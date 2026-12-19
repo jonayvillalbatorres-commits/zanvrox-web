@@ -52,3 +52,6 @@ Thumbs.db
 *.sw?
 
 .vercel
+
+# Owner-supplied design references (V7 HTML, image archives). Never commit or publish.
+_reference/

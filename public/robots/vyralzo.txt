@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /demo/
+
+Sitemap: https://vyralzo.zanvrox.com/sitemap.xml

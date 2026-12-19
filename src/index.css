@@ -401,8 +401,14 @@
     background: linear-gradient(145deg, rgb(var(--plan-accent) / 0.09), rgba(255, 255, 255, 0.88));
   }
 
+  /* Light boxes only inside the light Workforce pricing band; on the dark ERP
+     pricing cards they made the light text unreadable (contrast 1.1:1). */
   .zx-price-meta {
-    border-color: rgb(var(--plan-accent) / 0.25);
+    border-color: rgb(var(--plan-accent, 120 160 220) / 0.25);
+    background: rgba(255, 255, 255, 0.04);
+  }
+
+  .zx-pricing-band .zx-price-meta {
     background: rgba(255, 255, 255, 0.72);
   }
 
@@ -596,3 +602,12 @@
     display: none;
   }
 }
+
+/* Advertising consent (Meta Pixel loads only after "Accept"). Equal-weight choices. */
+.zx-consent { position: fixed; inset: auto 1rem 1rem 1rem; z-index: 60; max-width: 40rem; margin-inline: auto; padding: 1rem 1.25rem;
+  background: #0f1b2b; color: #f1f5f9; border-radius: 0.75rem; box-shadow: 0 10px 30px rgb(0 0 0 / 0.3); font-size: 0.875rem; line-height: 1.45; }
+.zx-consent a { color: #9fd3ff; text-decoration: underline; }
+.zx-consent-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: flex-end; margin-top: 0.75rem; }
+.zx-consent-actions button { min-width: 7.5rem; min-height: 2.75rem; padding: 0.5rem 1rem; border-radius: 0.5rem; border: 1px solid #f1f5f9;
+  background: #f1f5f9; color: #0f1b2b; font-weight: 600; cursor: pointer; }
+.zx-consent-link { text-decoration: underline; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; }

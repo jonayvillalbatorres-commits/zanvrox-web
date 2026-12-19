@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { Link } from 'react-router';
+import { Link, useLocation } from 'react-router';
 import SeoManager from '../components/seo/SeoManager';
 import PageHero from '../components/sections/PageHero';
 import ProductVideo from '../components/sections/ProductVideo';
@@ -23,8 +23,13 @@ const IMAGE_BY_KEY = {
 
 export default function HomePage() {
   const { content } = useLanguage();
+  const location = useLocation();
   const page = content?.pages?.home || {};
   const homeFaqSchema = useMemo(() => createFaqSchema(page?.faq?.items), [page?.faq?.items]);
+  const seoMeta = useMemo(
+    () => (content?.seo?.home ? { ...content.seo.home, path: location.pathname } : undefined),
+    [content, location.pathname]
+  );
   const heroSecondaryHref = resolvePublicAppLink(page.heroSecondaryCta?.path);
   const heroSecondaryIsExternal = /^https?:\/\//i.test(heroSecondaryHref);
   const demoWorkspaceHref = resolvePublicAppLink(page.demoEnvironment?.cta?.path);
@@ -34,7 +39,7 @@ export default function HomePage() {
   return (
     <>
       <SeoManager
-        meta={content?.seo?.home}
+        meta={seoMeta}
         schema={[organizationSchema, websiteSchema, softwareSchema, homeFaqSchema]}
       />
 
@@ -42,7 +47,13 @@ export default function HomePage() {
         kicker={page.heroKicker}
         title={page.heroTitle}
         subtitle={page.heroSubtitle}
-        primaryCta={page.heroPrimaryCta}
+        primaryCta={
+          // Anchors written as "/#id" target this page itself, which may now be
+          // served at /erp/overview (zanvrox.com) or / (erp.* host).
+          page.heroPrimaryCta?.path?.startsWith('/#')
+            ? { ...page.heroPrimaryCta, path: `${location.pathname}${page.heroPrimaryCta.path.slice(1)}` }
+            : page.heroPrimaryCta
+        }
         secondaryCta={
           heroSecondaryIsExternal
             ? { ...page.heroSecondaryCta, path: heroSecondaryHref }

@@ -59,7 +59,8 @@ export default function PricingComparison({ pricing, billingPeriod = BILLING_PER
         <SectionHeading title={comparison?.title} subtitle={comparison?.subtitle} />
         <div className="mt-7 grid gap-5 lg:grid-cols-[1.35fr_0.65fr]">
           <div className="overflow-hidden rounded-2xl border border-zx-border bg-zx-surface-strong/70">
-            <div className="overflow-x-auto">
+            {/* Keyboard users can scroll the table horizontally on small screens. */}
+            <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={comparison?.title || undefined}>
               <table className="min-w-full border-collapse text-sm">
                 <thead>
                   <tr className="border-b border-zx-border text-left">
