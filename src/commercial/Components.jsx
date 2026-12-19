@@ -96,13 +96,14 @@ export function ProductHeader({ product }) {
     </header>
   );
 }
-export function ProductFooter() {
+export function ProductFooter({ product }) {
   const { language, automaticLanguage } = useLanguage();
   const copy = useCorporateCopy(language);
   const loc = useLocalization();
   return (
     <div className="zx-corp commercial-footer">
       <CorporateFooter
+        product={product}
         copy={copy}
         language={language}
         region={loc.override}

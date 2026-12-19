@@ -1,3 +1,4 @@
+import SocialLinks from '../../components/layout/SocialLinks';
 import { useMemo, useState } from 'react';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { useLocalization } from '../useLocalization';
@@ -94,7 +95,7 @@ const displayNames = (language) => {
   }
 };
 
-export function CorporateFooter({ copy, language, region, onRegionChange, sectionRoot = '' }) {
+export function CorporateFooter({ product, copy, language, region, onRegionChange, sectionRoot = '' }) {
   const regions = useMemo(() => {
     const names = displayNames(language);
     return Object.keys(REGION_CURRENCIES)
@@ -116,7 +117,10 @@ export function CorporateFooter({ copy, language, region, onRegionChange, sectio
     <footer className="footer">
       <div className="wrap">
         <div className="footgrid">
-          <Brand copy={copy} homeHref={sectionRoot || "#home"} />
+          <div>
+            <Brand copy={copy} homeHref={sectionRoot || "#home"} />
+            <SocialLinks product={product} />
+          </div>
           <div className="footlinks">
             {links.map(([href, label]) => (
               <a key={href} href={`${sectionRoot}${href}`}>

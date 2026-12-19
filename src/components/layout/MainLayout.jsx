@@ -43,7 +43,7 @@ export default function MainLayout() {
       <main>
         <Outlet />
       </main>
-      {product ? <ProductFooter/> : <SiteFooter />}
+      {product ? <ProductFooter product={product} /> : <SiteFooter />}
     </div>
   );
 }

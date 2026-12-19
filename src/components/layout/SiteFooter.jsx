@@ -1,3 +1,4 @@
+import SocialLinks from './SocialLinks';
 import { Link } from 'react-router';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { isWorkforceHost } from '../../utils/workforceHost';
@@ -30,6 +31,7 @@ export default function SiteFooter() {
             <p className="font-heading text-lg font-semibold text-zx-text">ZANVROX</p>
           </div>
           <p className="max-w-md text-sm text-zx-text-muted">{footer.companyDescription}</p>
+          <SocialLinks />
           <p className="text-xs text-zx-text-muted">{footer.headquarters}</p>
           <a
             href={`mailto:${footer.email || 'support@zanvrox.com'}`}
