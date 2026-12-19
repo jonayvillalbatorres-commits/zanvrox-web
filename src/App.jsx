@@ -15,7 +15,6 @@ const ProductPage = lazy(() => import('./pages/ProductPage'));
 
 
 const WorkforceRestaurantsPage = lazy(() => import('./pages/WorkforceRestaurantsPage'));
-const WorkforceBetaPage = lazy(() => import('./pages/WorkforceBetaPage'));
 
 
 const PricingPage = lazy(() => import('./pages/PricingPage'));
@@ -81,7 +80,7 @@ export default function App() {
           {erp ? <Route path="/pricing" element={<ProductPricingPage product="erp" />} /> : null}
           {workforce ? <Route path="/" element={<ProductCommercialPage product="workforce" />} /> : null}
           {workforce ? <Route path="/restaurants" element={<WorkforceRestaurantsPage />} /> : null}
-          {workforce ? <Route path="/beta" element={<WorkforceBetaPage />} /> : null}
+          {workforce ? <Route path="/beta" element={<LegacyRedirect to="/" />} /> : null}
           {workforce ? <Route path="/pricing" element={<ProductPricingPage product="workforce" />} /> : null}
 
           {/* Long paths (zanvrox.com today). */}
@@ -90,7 +89,7 @@ export default function App() {
           {hostRoute('/erp/pricing', <ProductPricingPage product="erp" />)}
           {hostRoute('/workforce', <ProductCommercialPage product="workforce" />)}
           {hostRoute('/workforce/restaurants', <WorkforceRestaurantsPage />)}
-          {hostRoute('/workforce/beta', <WorkforceBetaPage />)}
+          <Route path="/workforce/beta" element={<LegacyRedirect to={workforce ? "/" : "/workforce"} />} />
           {hostRoute('/workforce/pricing', <ProductPricingPage product="workforce" />)}
           {workforce ? null : <Route path="/restaurants" element={<NotFoundPage />} />}
           {workforce ? null : <Route path="/beta" element={<NotFoundPage />} />}

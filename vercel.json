@@ -233,6 +233,22 @@
   ],
   "redirects": [
     {
+      "source": "/workforce/beta",
+      "destination": "https://workforce.zanvrox.com/",
+      "permanent": true
+    },
+    {
+      "source": "/beta",
+      "has": [
+        {
+          "type": "host",
+          "value": "workforce.zanvrox.com"
+        }
+      ],
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/erp/overview",
       "has": [
         {
@@ -692,72 +708,6 @@
         }
       ],
       "destination": "https://workforce.zanvrox.com/restaurants",
-      "permanent": true
-    },
-    {
-      "source": "/workforce/beta",
-      "has": [
-        {
-          "type": "host",
-          "value": "zanvrox.com"
-        }
-      ],
-      "destination": "https://workforce.zanvrox.com/beta",
-      "permanent": true
-    },
-    {
-      "source": "/workforce/beta",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.zanvrox.com"
-        }
-      ],
-      "destination": "https://workforce.zanvrox.com/beta",
-      "permanent": true
-    },
-    {
-      "source": "/workforce/beta",
-      "has": [
-        {
-          "type": "host",
-          "value": "workforce.zanvrox.com"
-        }
-      ],
-      "destination": "/beta",
-      "permanent": true
-    },
-    {
-      "source": "/workforce/beta",
-      "has": [
-        {
-          "type": "host",
-          "value": "erp.zanvrox.com"
-        }
-      ],
-      "destination": "https://workforce.zanvrox.com/beta",
-      "permanent": true
-    },
-    {
-      "source": "/workforce/beta",
-      "has": [
-        {
-          "type": "host",
-          "value": "vyralzo.zanvrox.com"
-        }
-      ],
-      "destination": "https://workforce.zanvrox.com/beta",
-      "permanent": true
-    },
-    {
-      "source": "/workforce/beta",
-      "has": [
-        {
-          "type": "host",
-          "value": "gloryleap.zanvrox.com"
-        }
-      ],
-      "destination": "https://workforce.zanvrox.com/beta",
       "permanent": true
     },
     {

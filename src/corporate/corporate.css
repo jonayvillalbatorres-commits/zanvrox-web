@@ -168,6 +168,10 @@
 /* Portfolio */
 .zx-corp .wf-showcase { background: #0b1322; color: #f4f7fc; padding: clamp(20px, 4vw, 48px); border: 1px solid #26364d; border-radius: 4px; scroll-margin-top: 100px; }
 .zx-corp .wf-intro { display: flex; justify-content: space-between; gap: 28px; align-items: end; margin-bottom: 32px; }
+.zx-corp .wf-downloads { display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; margin: 12px 0; }
+.zx-corp .wf-intro .wf-downloads h3 { margin: 0; }
+.zx-corp .wf-downloads .zx-store { margin: 0; padding-block: 11px; }
+.zx-corp #workforce-portfolio .wf-intro { flex-wrap: wrap; align-items: center; }
 .zx-corp .wf-intro h3 { font-size: clamp(29px, 4vw, 46px); letter-spacing: -.045em; margin: 12px 0; }
 .zx-corp .wf-intro p, .zx-corp .wf-note { color: #b7c8db; max-width: 650px; }
 .zx-corp .wf-intro p + p { margin-top: 12px; }
@@ -189,14 +193,6 @@
 .zx-corp .erp-gallery .erp-shot.lead { grid-column: 1 / -1; }
 .zx-corp .erp-gallery .erp-shot.lead img { aspect-ratio: 1672 / 941; }
 .zx-corp .erp-gallery .erp-shot span { display: block; padding: 10px 0; }
-.zx-corp .wf-request { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 32px; padding: 32px; background: #f3f6f8; border: 1px solid var(--line); scroll-margin-top: 130px; }
-.zx-corp .wf-request h3 { font-size: 30px; margin: 12px 0; }
-.zx-corp .wf-request .form { background: white; color: var(--ink); padding: 24px; }
-.zx-corp .wf-request .form label { color: var(--ink); }
-.zx-corp .wf-request .form input, .zx-corp .wf-request .form select { color: var(--ink); background: white; border: 1px solid #b5c0cc; }
-.zx-corp .wf-request .btn { background: #0d263d; color: white; }
-.zx-corp .wf-request output.show { color: var(--ink); background: #e8f1f7; }
-.zx-corp .wf-request .note { color: #526678; }
 
 /* Lightbox (rendered inside .zx-corp) */
 .zx-corp .wf-dialog { position: fixed; inset: 0; margin: auto; background: #0b1322; color: white; border: 1px solid #42536c; padding: 18px 56px; max-width: 96vw; max-height: 94vh; overflow: auto; border-radius: 12px; text-align: center; }
@@ -255,7 +251,6 @@
   .zx-corp .wf-intro { flex-direction: column; align-items: start; }
   .zx-corp .wf-feature { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; }
   .zx-corp .wf-feature .wf-shot { flex: 0 0 72%; scroll-snap-align: start; }
-  .zx-corp .wf-request { grid-template-columns: 1fr; padding: 20px; gap: 15px; }
   .zx-corp .wf-actions { flex-shrink: 1; }
   .zx-corp .wf-rail { gap: 12px; }
   .zx-corp .erp-gallery { grid-template-columns: 1fr; }

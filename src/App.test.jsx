@@ -129,20 +129,10 @@ describe('public app routes', () => {
     ).toBeInTheDocument();
   });
 
-  test('renders the Canada-wide Workforce beta application', async () => {
-    const content = getCachedContent('en');
+  test('the former beta page opens the Workforce downloads', async () => {
     renderApp('/workforce/beta');
-    expect(
-      await screen.findByRole(
-        'heading',
-        { name: content.pages.workforceBeta.heroTitle },
-        { timeout: 5000 }
-      )
-    ).toBeInTheDocument();
-    expect(
-      screen.getByRole('heading', { name: content.pages.workforceBeta.form.title })
-    ).toBeInTheDocument();
-    expect(document.querySelector('main')?.textContent).not.toMatch(/Ontario/i);
+    expect(await screen.findByRole('link', { name: /Google Play/i }, {timeout: 5000})).toBeInTheDocument();
+    expect(document.querySelector('main form')).toBeNull();
   });
 });
 

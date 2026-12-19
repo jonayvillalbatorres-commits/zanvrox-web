@@ -27,19 +27,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://workforce.zanvrox.com/restaurants" />
   </url>
   <url>
-    <loc>https://workforce.zanvrox.com/beta</loc>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://workforce.zanvrox.com/beta" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://workforce.zanvrox.com/beta?lang=es" />
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://workforce.zanvrox.com/beta?lang=fr" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://workforce.zanvrox.com/beta?lang=de" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://workforce.zanvrox.com/beta?lang=pt" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://workforce.zanvrox.com/beta?lang=zh" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://workforce.zanvrox.com/beta?lang=ar" />
-    <xhtml:link rel="alternate" hreflang="pa" href="https://workforce.zanvrox.com/beta?lang=pa" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://workforce.zanvrox.com/beta?lang=tl" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://workforce.zanvrox.com/beta" />
-  </url>
-  <url>
     <loc>https://workforce.zanvrox.com/pricing</loc>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://workforce.zanvrox.com/pricing" />
     <xhtml:link rel="alternate" hreflang="es" href="https://workforce.zanvrox.com/pricing?lang=es" />

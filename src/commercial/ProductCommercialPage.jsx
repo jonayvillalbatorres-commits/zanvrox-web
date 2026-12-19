@@ -133,26 +133,22 @@ export function Plans({ product }) {
     </section>
   );
 }
-// storeLinks=false where the page already shows the App Store badge (Apple: one badge per page).
-export function ProductTrial({ product, storeLinks = true }) {
+function ErpTrial() {
   const { language } = useLanguage();
   const copy = useCorporateCopy(language);
   return (
     <section id="trial" className="commercial-section">
-      {product==='erp'&&<span id="demo-environment" aria-hidden="true"/>}
+      <span id="demo-environment" aria-hidden="true" />
       <div className="commercial-wrap trial-panel zx-corp">
         <h2>
-          {guidedDemo(language)} · ZANVROX {product === 'erp' ? 'ERP' : 'Workforce'}
+          {guidedDemo(language)} · ZANVROX ERP
         </h2>
         <TrialForm
-          key={product}
           copy={copy}
-          product={product === 'erp' ? 'ERP' : 'Workforce'}
+          product="ERP"
           language={language}
-          fixedProduct
-          tourHref={`${productHome(product)}?lang=${language}#tour`}
+          tourHref={`${productHome('erp')}?lang=${language}#tour`}
         />
-        {product === 'workforce' && storeLinks ? <StoreButtons language={language} showTitle tone="light" /> : null}
       </div>
     </section>
   );
@@ -179,8 +175,8 @@ export function ProductPricingPage({ product }) {
         </h1>
       </div>
       <Plans product={product} />
-      {product === 'erp' ? <ProductTrial product={product} /> : (
-        <section id="trial" className="commercial-wrap commercial-section">
+      {product === 'erp' ? <ErpTrial /> : (
+        <section id="download" className="commercial-wrap commercial-section">
           <StoreButtons language={language} showTitle tone="light" />
         </section>
       )}
@@ -234,7 +230,7 @@ export default function ProductCommercialPage({ product = 'erp', detail = false 
                 {c.ui.seePlans}
               </a>
             </div>
-            {product === 'workforce' ? <div id="trial"><StoreButtons language={language} tone="dark" /></div> : null}
+            {product === 'workforce' ? <div id="download"><StoreButtons language={language} tone="dark" /></div> : null}
             <p className="screenshot-note">{c.ui.screenshotTag}</p>
           </div>
           <div className={`commercial-hero-visual ${product}`}>
@@ -383,7 +379,7 @@ export default function ProductCommercialPage({ product = 'erp', detail = false 
           </SiteLink>
         </div>
       </section>
-      {product === 'erp' && <ProductTrial product={product} />}
+      {product === 'erp' && <ErpTrial />}
       {viewer && (
         <ImageViewer
           key={viewer.screen?.asset || 'tour'}

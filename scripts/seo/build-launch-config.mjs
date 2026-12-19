@@ -7,7 +7,11 @@ import { PRODUCT_PATHS, SITE_ORIGINS } from '../../src/utils/siteHosts.js';
 
 const host = (site) => new URL(SITE_ORIGINS[site]).hostname;
 const has = (site) => [{ type: 'host', value: host(site) }];
-const redirects = [];
+// Existing beta bookmarks now lead to the released app and both stores.
+const redirects = [
+  { source: '/workforce/beta', destination: SITE_ORIGINS.workforce + '/', permanent: true },
+  { source: '/beta', has: has('workforce'), destination: '/', permanent: true },
+];
 for (const [site, paths] of Object.entries(PRODUCT_PATHS)) {
   for (const [long, short] of Object.entries(paths)) {
     // zanvrox.com long path → product host short path.
