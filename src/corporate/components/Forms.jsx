@@ -222,7 +222,7 @@ export function QuoteForm({ copy, money, language, currency, country, projectTyp
 
 // Demo access request: emails a private one-time link (api/demo-access.js).
 // The answer is the same whether or not an email is sent (no enumeration).
-export function TrialForm({ copy, product, language, onProductChange, fixedProduct = false, available = DEMO_ACCESS_LIVE, tourHref = '#work' }) {
+export function TrialForm({ copy, product, language, available = DEMO_ACCESS_LIVE, tourHref = '#work' }) {
   const t = copy.trial;
   const [status, setStatus] = useState({ kind: 'idle', text: '' });
   const startedAt = useRef(0);
@@ -235,7 +235,7 @@ export function TrialForm({ copy, product, language, onProductChange, fixedProdu
 
   const onSubmit = async (event) => {
     event.preventDefault();
-    if (busy || submitting.current || !available || !['ERP','Workforce'].includes(product)) return;
+    if (busy || submitting.current || !available || product !== 'ERP') return;
     submitting.current = true;
     const submittedProduct = product;
     const form = event.currentTarget;
@@ -274,7 +274,8 @@ export function TrialForm({ copy, product, language, onProductChange, fixedProdu
     } finally { submitting.current = false; }
   };
 
-  const productControl = fixedProduct ? <p>{t.product}: ZANVROX {product}</p> : <label>{t.product}<select disabled={busy} value={product} onChange={(e) => onProductChange(e.target.value)} name="trial-product"><option value="Workforce">ZANVROX Workforce</option><option value="ERP">ZANVROX ERP</option><option value="Vyralzo" disabled>Vyralzo — {c.inDevelopment.status}</option><option value="GloryLeap" disabled>GloryLeap — {c.inDevelopment.status}</option></select></label>;
+  if (product !== 'ERP') return null;
+  const productControl = <p>{t.product}: ZANVROX ERP</p>;
   if (!available) return <div className="form trial-unavailable">{productControl}<p role="status">{t.errorUnavailable}</p><SiteLink className="btn" href={tourHref}>{c.ui.seeTour}</SiteLink></div>;
   return (
     <form

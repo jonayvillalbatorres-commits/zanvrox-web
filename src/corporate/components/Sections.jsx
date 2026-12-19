@@ -1,12 +1,12 @@
 import { guidedDemo } from '../../commercial/billingCopy';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { useProductCopy, PRODUCT_LOGOS } from '../../commercial/copy';
-import { DEMO_ACCESS_LIVE, PRODUCT_SITES } from '../config';
+import { PRODUCT_SITES } from '../config';
 import { ERP_SHOTS, WORKFORCE_SHOTS } from '../data/portfolio';
 import { MANAGED_FROM_MONTHLY, STUDIO_PRICING } from '../data/studioPricing';
 import { format } from '../i18n';
 import { ErpGallery, WorkforceGallery } from './Gallery';
-import { QuoteForm, TrialForm } from './Forms';
+import { QuoteForm } from './Forms';
 import { SiteLink } from './CorporateChrome';
 import StoreButtons from '../../commercial/StoreButtons';
 
@@ -177,9 +177,8 @@ export function Products({ copy }) {
   );
 }
 
-export function Work({ copy, language, trialProduct, onTrialProductChange }) {
+export function Work({ copy, language }) {
   const w = copy.work;
-  const t = copy.trial;
   return (
     <section className="section" id="work">
       <div className="wrap">
@@ -189,13 +188,13 @@ export function Work({ copy, language, trialProduct, onTrialProductChange }) {
           <div className="wf-intro">
             <div>
               <span className="eyebrow">{w.wfEyebrow}</span>
-              <h3>ZANVROX Workforce</h3>
+              <div className="wf-downloads">
+                <h3>ZANVROX Workforce</h3>
+                <StoreButtons language={language} />
+              </div>
               <p>{w.wfBody}</p>
             </div>
             <div className="wf-actions">
-              <a className="btn" href="#trial" onClick={() => onTrialProductChange('Workforce')}>
-                {DEMO_ACCESS_LIVE ? w.requestAccess : guidedDemo(language)}
-              </a>
               <SiteLink href={PRODUCT_SITES.workforce} className="wf-site">
                 {w.productWebsite}
               </SiteLink>
@@ -221,9 +220,9 @@ export function Work({ copy, language, trialProduct, onTrialProductChange }) {
                 <p>{w.erpBody2}</p>
               </div>
               <div className="wf-actions">
-                <a className="btn" href="#trial" onClick={() => onTrialProductChange('ERP')}>
-                  {DEMO_ACCESS_LIVE ? w.erpCta : guidedDemo(language)}
-                </a>
+                <SiteLink className="btn" href={`${PRODUCT_SITES.erp}#trial`}>
+                  {guidedDemo(language)}
+                </SiteLink>
                 <SiteLink href={PRODUCT_SITES.erp} className="wf-site">
                   {w.erpSite}
                 </SiteLink>
@@ -232,16 +231,6 @@ export function Work({ copy, language, trialProduct, onTrialProductChange }) {
             <ErpGallery shots={ERP_SHOTS} labels={w.erpShots} brand="ZANVROX ERP" dialogCopy={w.dialog} />
             <p className="wf-note">{w.erpNote}</p>
           </article>
-        </div>
-
-        <div className="wf-request" id="trial">
-          <div>
-            <span className="eyebrow">{DEMO_ACCESS_LIVE ? t.eyebrow : 'ZANVROX'}</span>
-            <h3>{DEMO_ACCESS_LIVE ? t.title : guidedDemo(language)}</h3>
-            {DEMO_ACCESS_LIVE && <p>{t.body}</p>}
-            {trialProduct === 'Workforce' ? <StoreButtons language={language} showTitle tone="light" /> : null}
-          </div>
-          <TrialForm copy={copy} language={language} product={trialProduct} onProductChange={onTrialProductChange} />
         </div>
       </div>
     </section>

@@ -26,7 +26,7 @@ describe('ZANVROX Technologies corporate home (V7)', () => {
   test('renders every V7 section and the main navigation', async () => {
     const { container } = renderPage();
     expect(await screen.findByRole('heading', { level: 1 })).toHaveTextContent('Technology built around your business.');
-    for (const id of ['studio', 'pricing', 'products', 'work', 'trial', 'process', 'managed', 'ownership', 'launch', 'terms', 'about', 'faq', 'quote']) {
+    for (const id of ['studio', 'pricing', 'products', 'work', 'process', 'managed', 'ownership', 'launch', 'terms', 'about', 'faq', 'quote']) {
       expect(container.querySelector(`#${id}`)).not.toBeNull();
     }
     const nav = screen.getByRole('navigation', { name: 'Main navigation' });
@@ -117,13 +117,14 @@ describe('ZANVROX Technologies corporate home (V7)', () => {
     expect(screen.getByRole('combobox', { name: 'Project type' })).toHaveValue('Custom ERP');
   });
 
-  test('blocked demos explain unavailability before collecting email, with only individual products selectable', async () => {
-    renderPage();
-    const select=await screen.findByRole('combobox',{name:'Product'});
-    expect(Array.from(select.options).map(o=>[o.value,o.disabled])).toEqual([['Workforce',false],['ERP',false],['Vyralzo',true],['GloryLeap',true]]);
-    const panel=select.closest('.trial-unavailable');
-    expect(within(panel).queryByRole('textbox')).not.toBeInTheDocument();
-    expect(within(panel).getByRole('status')).toHaveTextContent('support@zanvrox.com');
+  test('the Workforce gallery heading has both stores and no demo picker', async () => {
+    const { container } = renderPage();
+    await screen.findByRole('heading', { level: 1 });
+    const row = container.querySelector('#workforce-portfolio .wf-downloads');
+    expect(row.querySelector('h3')).toHaveTextContent('ZANVROX Workforce');
+    expect([...row.querySelectorAll('a')].map(a => a.dataset.store)).toEqual(['app_store', 'google_play']);
+    expect(container.querySelector('#trial,.wf-request,[name="trial-product"]')).toBeNull();
+    expect(container.querySelector('#workforce-portfolio a[href*="trial"]')).toBeNull();
     expect(globalThis.fetch.mock.calls.some(([url])=>url==='/api/demo-access')).toBe(false);
   });
 

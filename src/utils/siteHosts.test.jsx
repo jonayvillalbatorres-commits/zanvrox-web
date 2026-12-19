@@ -57,7 +57,7 @@ describe('host map', () => {
 
   test('per-host sitemaps list only the pages each host owns', () => {
     expect(sitemapPaths('erp')).toEqual(['/', '/product', '/pricing']);
-    expect(sitemapPaths('workforce')).toEqual(['/', '/restaurants', '/beta', '/pricing']);
+    expect(sitemapPaths('workforce')).toEqual(['/', '/restaurants', '/pricing']);
     expect(sitemapPaths('corporate')).toContain('/legal/privacy');
     expect(sitemapPaths('corporate').some((p) => p.startsWith('/erp'))).toBe(false);
   });
@@ -100,9 +100,9 @@ describe('routing per host (rendered)', () => {
     await waitFor(() => expect(screen.getByTestId('path').textContent).toBe('/pricing'), { timeout: 5000 });
   });
 
-  test('workforce. host: /workforce/beta becomes /beta; legal pages render in place', async () => {
+  test('workforce. host: old beta link leads to the released app', async () => {
     await renderOn('workforce.localhost', '/workforce/beta');
-    await waitFor(() => expect(screen.getByTestId('path').textContent).toBe('/beta'), { timeout: 5000 });
+    await waitFor(() => expect(screen.getByTestId('path').textContent).toBe('/'), { timeout: 5000 });
   });
 
   test('workforce. host keeps /legal/privacy', async () => {

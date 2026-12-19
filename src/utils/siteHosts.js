@@ -25,7 +25,6 @@ export const PRODUCT_PATHS = Object.freeze({
   workforce: Object.freeze({
     '/workforce': '/',
     '/workforce/restaurants': '/restaurants',
-    '/workforce/beta': '/beta',
     '/workforce/pricing': '/pricing',
   }),
 });

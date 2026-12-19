@@ -39,7 +39,6 @@ export default function CorporateHomePage() {
   const copy = useCorporateCopy(language);
   const loc = useLocalization(language);
   const [projectType, setProjectType] = useState('Not sure yet');
-  const [trialProduct, setTrialProduct] = useState('Workforce');
 
   // ?lang=xx deep links, as on the rest of the site. Applied when the URL
   // changes only, so the language selector still works on a ?lang= URL.
@@ -71,7 +70,7 @@ export default function CorporateHomePage() {
         <Studio copy={copy} />
         <Pricing copy={copy} loc={loc} onChooseProject={setProjectType} />
         <Products copy={copy} />
-        <Work copy={copy} language={language} trialProduct={trialProduct} onTrialProductChange={setTrialProduct} />
+        <Work copy={copy} language={language} />
         <Process copy={copy} />
         <Managed copy={copy} loc={loc} />
         <Ownership copy={copy} />

@@ -1,3 +1,4 @@
+import StoreButtons from '../commercial/StoreButtons';
 import { useProductCopy } from '../commercial/copy';
 import { Link } from 'react-router';
 import SeoManager from '../components/seo/SeoManager';
@@ -77,7 +78,7 @@ export default function WorkforceRestaurantsPage() {
       <section className="section-shell pb-16">
         <div className="zx-cta-panel rounded-3xl border border-zx-border p-8 shadow-panel">
           <h2 className="font-heading text-2xl font-semibold text-zx-text">{page.cta?.title}</h2>
-          <p className="mt-3 max-w-2xl text-sm text-zx-text-muted">{page.cta?.subtitle}</p>
+          <StoreButtons language={language} showTitle tone="light" />
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
               to={page.cta?.primary?.path || '/pricing'}

@@ -183,7 +183,7 @@ export default function DemoForm({ formContent, leadContext = null }) {
             aria-invalid={Boolean(errors.interestArea)}
           >
             <option value="">{placeholders.interestArea}</option>
-            {(options.interestAreas || []).map((option) => (
+            {(options.interestAreas || []).filter(option => !/workforce/i.test(option)).map((option) => (
               <option key={option} value={option}>
                 {option}
               </option>
